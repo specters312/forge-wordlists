@@ -1,0 +1,15 @@
+/v1/sys/config/cors
+/v1/sys/config/state/sanitized
+/v1/sys/plugins/catalog/auth
+/v1/sys/plugins/catalog/database
+/v1/sys/audit
+/v1/sys/health
+/v1/sys/init
+/v1/sys/leader
+/v1/sys/leases
+/v1/sys/metrics
+/v1/sys/plugins/catalog
+/v1/sys/plugins/catalog/secret
+/v1/sys/policies/acl
+/v1/sys/rotate
+/v1/sys/seal-status

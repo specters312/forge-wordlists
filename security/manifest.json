@@ -8,7 +8,7 @@
     "official_source"
   ],
   "date": "2026-11-01",
-  "at": 1797109845,
+  "at": 1797110016,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33369,6 +33369,22 @@
       "count": 13,
       "sources": [
         "official_docs"
+      ]
+    },
+    {
+      "tech": "RabbitMQ",
+      "file": "RabbitMQ.txt",
+      "count": 103,
+      "sources": [
+        "official_docs"
+      ]
+    },
+    {
+      "tech": "Vault",
+      "file": "Vault.txt",
+      "count": 15,
+      "sources": [
+        "official_source"
       ]
     }
   ]
