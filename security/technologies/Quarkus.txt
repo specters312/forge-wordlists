@@ -1,0 +1,13 @@
+/q/openapi
+/q/health
+/q/health-ui/
+/q/health/group
+/q/health/live
+/q/health/ready
+/q/health/started
+/q/health/well
+/q/info
+/q/metrics
+/q/metrics/
+/q/metrics/json
+/q/metrics/prometheus

@@ -7,7 +7,7 @@
     "official_docs"
   ],
   "date": "2026-11-01",
-  "at": 1797105677,
+  "at": 1797106654,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33294,6 +33294,30 @@
         "desktop_origins": 1,
         "mobile_origins": 3
       }
+    },
+    {
+      "tech": "Dropwizard",
+      "file": "Dropwizard.txt",
+      "count": 4,
+      "sources": [
+        "official_docs"
+      ]
+    },
+    {
+      "tech": "Micronaut",
+      "file": "Micronaut.txt",
+      "count": 13,
+      "sources": [
+        "official_docs"
+      ]
+    },
+    {
+      "tech": "Quarkus",
+      "file": "Quarkus.txt",
+      "count": 13,
+      "sources": [
+        "official_docs"
+      ]
     }
   ]
 }

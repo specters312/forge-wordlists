@@ -1,0 +1,4 @@
+/healthcheck
+/tasks/gc
+/tasks/log-level
+/tasks/ssl-reload

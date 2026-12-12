@@ -1,0 +1,13 @@
+/threaddump
+/beans
+/env
+/health
+/health/liveness
+/health/readiness
+/info
+/loggers
+/metrics
+/refresh
+/routes
+/stop
+/metrics/jvm.memory.used
