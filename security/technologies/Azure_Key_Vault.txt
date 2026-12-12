@@ -1,0 +1,7 @@
+/subscriptions/{subscriptionId}/providers/Microsoft.KeyVault/deletedManagedHSMs
+/subscriptions/{subscriptionId}/providers/Microsoft.KeyVault/managedHSMs
+/providers/Microsoft.KeyVault/operations
+/subscriptions/{subscriptionId}/providers/Microsoft.KeyVault/checkMhsmNameAvailability
+/subscriptions/{subscriptionId}/providers/Microsoft.KeyVault/checkNameAvailability
+/subscriptions/{subscriptionId}/providers/Microsoft.KeyVault/deletedVaults
+/subscriptions/{subscriptionId}/providers/Microsoft.KeyVault/vaults

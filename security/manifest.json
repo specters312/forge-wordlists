@@ -9,7 +9,7 @@
     "official_spec"
   ],
   "date": "2026-11-01",
-  "at": 1797111081,
+  "at": 1797111757,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33327,11 +33327,51 @@
       }
     },
     {
+      "tech": "Azure Compute",
+      "file": "Azure_Compute.txt",
+      "count": 16,
+      "sources": [
+        "official_spec"
+      ]
+    },
+    {
+      "tech": "Azure Key Vault",
+      "file": "Azure_Key_Vault.txt",
+      "count": 7,
+      "sources": [
+        "official_spec"
+      ]
+    },
+    {
+      "tech": "Azure Network",
+      "file": "Azure_Network.txt",
+      "count": 26,
+      "sources": [
+        "official_spec"
+      ]
+    },
+    {
       "tech": "Dropwizard",
       "file": "Dropwizard.txt",
       "count": 4,
       "sources": [
         "official_docs"
+      ]
+    },
+    {
+      "tech": "Google Cloud Platform",
+      "file": "Google_Cloud_Platform.txt",
+      "count": 348,
+      "sources": [
+        "official_spec"
+      ]
+    },
+    {
+      "tech": "Google Compute Engine",
+      "file": "Google_Compute_Engine.txt",
+      "count": 348,
+      "sources": [
+        "official_spec"
       ]
     },
     {
@@ -33356,6 +33396,14 @@
       "count": 13,
       "sources": [
         "official_docs"
+      ]
+    },
+    {
+      "tech": "Microsoft Azure",
+      "file": "Microsoft_Azure.txt",
+      "count": 16,
+      "sources": [
+        "official_spec"
       ]
     },
     {

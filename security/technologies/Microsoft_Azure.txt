@@ -1,0 +1,16 @@
+/providers/Microsoft.Compute/operations
+/subscriptions/{subscriptionId}/providers/Microsoft.Compute/availabilitySets
+/subscriptions/{subscriptionId}/providers/Microsoft.Compute/capacityReservationGroups
+/subscriptions/{subscriptionId}/providers/Microsoft.Compute/hostGroups
+/subscriptions/{subscriptionId}/providers/Microsoft.Compute/images
+/subscriptions/{subscriptionId}/providers/Microsoft.Compute/interconnectBlocks
+/subscriptions/{subscriptionId}/providers/Microsoft.Compute/locations/{location}/publishers
+/subscriptions/{subscriptionId}/providers/Microsoft.Compute/locations/{location}/runCommands
+/subscriptions/{subscriptionId}/providers/Microsoft.Compute/locations/{location}/usages
+/subscriptions/{subscriptionId}/providers/Microsoft.Compute/locations/{location}/virtualMachines
+/subscriptions/{subscriptionId}/providers/Microsoft.Compute/locations/{location}/vmSizes
+/subscriptions/{subscriptionId}/providers/Microsoft.Compute/proximityPlacementGroups
+/subscriptions/{subscriptionId}/providers/Microsoft.Compute/restorePointCollections
+/subscriptions/{subscriptionId}/providers/Microsoft.Compute/sshPublicKeys
+/subscriptions/{subscriptionId}/providers/Microsoft.Compute/virtualMachineScaleSets
+/subscriptions/{subscriptionId}/providers/Microsoft.Compute/virtualMachines
