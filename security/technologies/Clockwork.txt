@@ -1,0 +1,10 @@
+/__clockwork/auth
+/__clockwork
+/__clockwork/app
+/__clockwork/{id}
+/__clockwork/{id}/extended
+/__clockwork/{id}/{direction}/{count}
+/__clockwork/{path}
+/clockwork
+/clockwork/app
+/clockwork/{path}
