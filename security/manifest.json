@@ -9,7 +9,7 @@
     "official_spec"
   ],
   "date": "2026-11-01",
-  "at": 1797112771,
+  "at": 1797113239,
   "lists": [
     {
       "tech": "Open Graph",
@@ -32225,9 +32225,10 @@
     {
       "tech": "Gitea",
       "file": "Gitea.txt",
-      "count": 5,
+      "count": 373,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_spec"
       ],
       "adoption": {
         "month": "2026-11-01",
@@ -33315,6 +33316,19 @@
       }
     },
     {
+      "tech": "Gogs",
+      "file": "Gogs.txt",
+      "count": 71,
+      "sources": [
+        "official_spec"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 1,
+        "mobile_origins": 2
+      }
+    },
+    {
       "tech": "CouchDB",
       "file": "CouchDB.txt",
       "count": 38,
@@ -33365,6 +33379,14 @@
       "count": 3,
       "sources": [
         "official_docs"
+      ]
+    },
+    {
+      "tech": "Forgejo",
+      "file": "Forgejo.txt",
+      "count": 349,
+      "sources": [
+        "official_spec"
       ]
     },
     {
