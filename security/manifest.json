@@ -10,7 +10,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797118110,
+  "at": 1797118724,
   "lists": [
     {
       "tech": "Open Graph",
@@ -30770,9 +30770,10 @@
     {
       "tech": "Pterodactyl Panel",
       "file": "Pterodactyl_Panel.txt",
-      "count": 8,
+      "count": 197,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",
