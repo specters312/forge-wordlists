@@ -10,7 +10,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797117750,
+  "at": 1797118110,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33383,6 +33383,19 @@
       }
     },
     {
+      "tech": "gitweb",
+      "file": "gitweb.txt",
+      "count": 1,
+      "sources": [
+        "official_docs"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 6,
+        "mobile_origins": 3
+      }
+    },
+    {
       "tech": "Artifactory",
       "file": "Artifactory.txt",
       "count": 6,
@@ -33688,6 +33701,14 @@
       "tech": "Vault",
       "file": "Vault.txt",
       "count": 15,
+      "sources": [
+        "official_source"
+      ]
+    },
+    {
+      "tech": "gitlist",
+      "file": "gitlist.txt",
+      "count": 17,
       "sources": [
         "official_source"
       ]

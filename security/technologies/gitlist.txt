@@ -1,0 +1,17 @@
+/{repository}
+/{repository}/blame/{commitish}
+/{repository}/blob/{commitish}
+/{repository}/branches
+/{repository}/commit/{commitish}
+/{repository}/commits/{commitish}
+/{repository}/compare
+/{repository}/graph
+/{repository}/history/{commitish}
+/{repository}/metadata/{commitish}
+/{repository}/raw/{commitish}
+/{repository}/search/commits/{commitish}
+/{repository}/tags
+/{repository}/tree/{commitish}
+/{repository}/archive/{commitish}.{format}
+/{repository}/compare/{base}...{head}
+/{repository}/feed/{commitish}.{format}
