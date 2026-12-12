@@ -1,0 +1,16 @@
+/cart/x5cart.php
+/analytics/wsx5analytics.php
+/index.php
+/captcha/x5captcha.php
+/pluginAppObj/pluginAppObj_143/lib.php
+/manifest.json
+/pluginAppObj/pluginAppObj_761/lib.php
+/pluginAppObj/pluginAppObj_569/lib.php
+/pluginAppObj/pluginAppObj_228/lib.php
+/pluginAppObj/pluginAppObj_3_68/lib.php
+/gallery/
+/cdn-cgi/rum
+/index.html
+/app.webmanifest
+/home.html
+/site.webmanifest

@@ -1,0 +1,2 @@
+/opensearch.xml
+/cdn-cgi/rum

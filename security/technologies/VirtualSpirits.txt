@@ -1,0 +1,11 @@
+/wp-admin/admin-ajax.php
+/factory.asp
+/services/cartservices.asp
+/siteservices.asp
+/cdn-cgi/rum
+/.well-known/shopify/monorail/unstable/produce_batch
+/wp-json/pys-facebook/v1/event
+/.well-known/shopify/fec/produce
+/ScriptResource.axd
+/static/iframe_bn.html
+/WebResource.axd

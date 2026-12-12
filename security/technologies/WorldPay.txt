@@ -1,0 +1,7 @@
+/.well-known/shopify/monorail/unstable/produce_batch
+/mi/aerial-photo-hi-res
+/_next/image
+/cdn-cgi/rum
+/_Incapsula_Resource
+/ScriptResource.axd
+/WebResource.axd

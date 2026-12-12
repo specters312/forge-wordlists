@@ -1,0 +1,4 @@
+/r/kappa/api/v2/reader/integration_proxy
+/api/event
+/manifest.json
+/res/find_and_replace/customizations

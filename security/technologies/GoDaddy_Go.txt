@@ -1,0 +1,7 @@
+/wp-admin/admin-ajax.php
+/wp-content/plugins/burst-statistics/endpoint.php
+/cdn-cgi/rum
+/contact/
+/_jb_static/
+/wp-json/pys-facebook/v1/event
+/about/

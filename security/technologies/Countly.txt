@@ -1,0 +1,8 @@
+/api/fetch-api/jwt/check-session
+/api/fetch-api/jwt/token
+/_nuxt/builds/latest.json
+/manifest.json
+/i
+/o/sdk
+/_next/image
+/manifest.webmanifest

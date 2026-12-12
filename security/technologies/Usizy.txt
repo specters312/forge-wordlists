@@ -1,0 +1,8 @@
+/api/2026-07/graphql.json
+/api/collect
+/services/login_with_shop/authorize
+/.well-known/shopify/monorail/unstable/produce_batch
+/.well-known/shopify/fec/produce
+/amasty_label/ajax/label/
+/shopify_pay/accelerated_checkout
+/module/facebookconversiontrackingplus/AjaxConversion

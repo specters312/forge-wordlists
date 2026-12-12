@@ -1,0 +1,10 @@
+/api/rsps/chat
+/api/discussions
+/api/datlechin-link-preview
+/api/ad-track/impression
+/cdn-cgi/rum
+/sw
+/webmanifest
+/offline
+/cdn-cgi/speculation
+/pwa/dclkr-guest-posting.enabled

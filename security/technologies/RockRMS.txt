@@ -1,0 +1,16 @@
+/api/Interactions/RegisterPageInteraction
+/Scripts/Bundles/RockJQueryLatest
+/api/v2/Controls/PhoneNumberBoxGetConfiguration
+/GetImage.ashx
+/GetFile.ashx
+/Scripts/Bundles/RockLibs
+/Scripts/Bundles/RockUi
+/Scripts/Bundles/RockValidation
+/cdn-cgi/rum
+/privacy
+/home
+/page/3
+/locations
+/page/207
+/ScriptResource.axd
+/WebResource.axd

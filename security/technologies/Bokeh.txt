@@ -1,0 +1,15 @@
+/api/census/render-batch
+/api/popup-overlay/render
+/api/block/render
+/api/ui-extensions/script-registrations
+/api/1/website-component-definitions
+/.within.website/x/cmd/anubis/api/pass-challenge
+/api/census/overlay
+/api/census/form-render
+/.within.website/x/cmd/anubis/static/locales/en.json
+/portfolio
+/projects
+/cdn-cgi/rum
+/java/kiosque
+/work
+/programs

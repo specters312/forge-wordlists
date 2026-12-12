@@ -1,0 +1,6 @@
+/website/Includes/AjaxFunctions/WebsiteAjaxHandler.php
+/website/stats.php
+/website/index.php
+/g/collect
+/nl/
+/_/set_cookie

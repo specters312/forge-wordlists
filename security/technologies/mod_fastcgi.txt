@@ -1,0 +1,5 @@
+/erd/getimage.php
+/fastthumb.php
+/wp-content/plugins/user-avatar/user-avatar-pic.php
+/index.php
+/v2024/termine.prg

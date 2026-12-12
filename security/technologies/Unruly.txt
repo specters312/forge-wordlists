@@ -1,0 +1,13 @@
+/login
+/manifest.json
+/improvedsearch.xml
+/ajax/webpush_register.php
+/images
+/forum
+/dx
+/undefined
+/memberlist
+/discover
+/search
+/cdn-cgi/rum
+/profile

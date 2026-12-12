@@ -1,0 +1,13 @@
+/api/health-check
+/docs
+/reference
+/docs/getting-started
+/dd/metrics
+/docs/introduction
+/cdn-cgi/rum
+/docs/overview
+/reference/introduction
+/password
+/reference/get_new-endpoint
+/reference/new-endpoint
+/site.webmanifest

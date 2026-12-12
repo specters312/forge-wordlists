@@ -1,0 +1,3 @@
+/min/
+/opensearch
+/cms/public/image/default/bip_v4/favicon/site.webmanifest

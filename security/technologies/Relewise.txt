@@ -1,0 +1,13 @@
+/.within.website/x/cmd/anubis/api/pass-challenge
+/.within.website/x/cmd/anubis/static/locales/en.json
+/cdn-cgi/rum
+/customer/section/load/
+/pricelookup/productlist/
+/promotionbar
+/ajaxcms/block/get
+/datalayer/customerData/
+/punchout/script/
+/g/collect
+/relewise/recommendations-slider
+/widgets/checkout/info
+/.well-known/shopify/monorail/unstable/produce_batch

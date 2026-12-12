@@ -1,0 +1,4 @@
+/log.php
+/cart
+/cookie_alert
+/shop/rating-widget

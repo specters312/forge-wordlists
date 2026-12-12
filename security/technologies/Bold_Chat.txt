@@ -1,0 +1,5 @@
+/api/graphql
+/signin.html
+/myaccount.html
+/.well-known/shopify/monorail/unstable/produce_batch
+/rss

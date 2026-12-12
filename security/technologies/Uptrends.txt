@@ -1,0 +1,7 @@
+/webruntime/api/apex/execute
+/auth/challenge_presence.php
+/shop/LINPageHeirView
+/cdn-cgi/rum
+/_next/image
+/application/label/refresh
+/journals/publisher

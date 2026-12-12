@@ -1,0 +1,8 @@
+/json/departamentos_categorias.php
+/json/paginas_internas.php
+/json/consulta2.php
+/json/banner_produtos.php
+/inc_layout/vitrine5_css.php
+/inc_layout/produto_tab_parcelamento.php
+/json/key.php
+/inc_layout/vitrine6_css.php

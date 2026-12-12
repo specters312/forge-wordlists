@@ -1,0 +1,9 @@
+/pf/api/v3/content/fetch/site-service-hierarchy
+/pf/api/v3/content/fetch/google-ad-section
+/pf/api/v3/content/fetch/ad-unit-override-navigation
+/pf/api/v3/content/fetch/section-api-content-source
+/api-gateway/v1/ds/impressionPlain
+/default.aspx
+/iframe.php
+/cdn-cgi/rum
+/cdn-cgi/speculation

@@ -1,0 +1,15 @@
+/manifest.json
+/home
+/privacy
+/kontakt
+/contact
+/impressum
+/newpage
+/galerie
+/impressum-datenschutz/
+/contacto
+/speisekarte
+/%C3%B6ffnungszeiten/
+/undefined
+/datenschutz
+/shop

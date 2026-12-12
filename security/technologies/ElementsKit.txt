@@ -1,0 +1,4 @@
+/wp-admin/admin-ajax.php
+/index.php
+/.cloud/rum/otel-rum-collector
+/cdn-cgi/rum

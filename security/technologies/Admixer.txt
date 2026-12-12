@@ -1,0 +1,13 @@
+/wp-admin/admin-ajax.php
+/api/menu/
+/api/restql/article/
+/image.php
+/file.php
+/www/delivery/lg.php
+/manifest.json
+/cdn-cgi/rum
+/_next/image
+/s
+/ranok/
+/captcha_mod
+/hls/palitratv/index.m3u8

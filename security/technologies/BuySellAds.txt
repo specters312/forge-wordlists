@@ -1,0 +1,12 @@
+/api/user-image/
+/wp-admin/admin-ajax.php
+/manifest.json
+/cdn-cgi/rum
+/_next/image
+/_blazor
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/speculation
+/docs
+/about
+/manifest.webmanifest
+/site.webmanifest

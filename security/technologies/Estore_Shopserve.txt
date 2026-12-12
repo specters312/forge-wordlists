@@ -1,0 +1,3 @@
+/CART/member-api.php
+/TRACKING/tracking.php
+/cgi/cate_colortip/main.cgi

@@ -1,0 +1,10 @@
+/api/collect
+/services/login_with_shop/authorize
+/api/event/collect
+/cart.json
+/cdn/shopifycloud/storefront/assets/storefront/storefronts.moderate.specrules-eb468f32.json
+/browsing_context_suggestions.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/.well-known/shopify/fec/produce
+/shopify_pay/accelerated_checkout
+/cart

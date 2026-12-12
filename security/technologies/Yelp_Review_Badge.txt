@@ -1,0 +1,8 @@
+/api/census/render-batch
+/ajax/api/JsonRPC/CustomerAccounts/
+/wp-admin/admin-ajax.php
+/api/collect
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/rum
+/_next/image
+/.well-known/shopify/fec/produce

@@ -1,0 +1,16 @@
+/-/x-api/v1/public/
+/-/shop2-api/
+/manifest.json
+/magazin/cart
+/offline
+/magazin
+/shop/cart
+/gr-form
+/about
+/buy-one-click
+/d/
+/kontakty
+/internet-magazin/cart
+/assets/site/highslide-4.1.13/graphics/zoomout.cur
+/assets/site/highslide/graphics/zoomin.cur
+/assets/site/highslide-4.1.13/graphics/zoomin.cur

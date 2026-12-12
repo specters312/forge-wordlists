@@ -1,0 +1,4 @@
+/wp-admin/admin-ajax.php
+/cdn-cgi/rum
+/_next/image
+/cdn-cgi/speculation

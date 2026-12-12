@@ -1,0 +1,14 @@
+/chat_api.php
+/api/collect
+/live_ingest.php
+/cpu_temp.php
+/404.php
+/redaxo/index.php
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/rum
+/tileserver/mvt/cache
+/_static/
+/.well-known/shopify/fec/produce
+/ScriptResource.axd
+/error.html
+/WebResource.axd

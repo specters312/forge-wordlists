@@ -1,0 +1,17 @@
+/wp-admin/admin-ajax.php
+/wp-content/uploads/fbrfg/site.webmanifest
+/wp-content/plugins/burst-statistics/endpoint.php
+/wp-content/plugins/translatepress-multilingual/includes/trp-ajax.php
+/wp-content/plugins/matomo/app/matomo.php
+/wp-content/plugins/litespeed-cache/guest.vary.php
+/cdn-cgi/rum
+/contact/
+/cdn-cgi/speculation
+/wp-json/wp-statistics/v2/hit
+/wp-json/pys-facebook/v1/event
+/et/
+/wp-json/complianz/v1/banner
+/_static/
+/wp-json/iawp/search
+/contact-us/
+/about/

@@ -1,0 +1,10 @@
+/wp-admin/admin-ajax.php
+/api/event
+/global_engine/ajax/BreadCrumbService.aspx
+/pulse.asp
+/pulse.aspx
+/cdn-cgi/rum
+/_next/image
+/ScriptResource.axd
+/WebResource.axd
+/Telerik.Web.UI.WebResource.axd

@@ -1,0 +1,6 @@
+/graphql
+/wp-admin/admin-ajax.php
+/assets/plugins/translatepress-multilingual/includes/trp-ajax.php
+/cdn-cgi/rum
+/_static/
+/contact

@@ -1,0 +1,7 @@
+/assets/motions/plus-minus.json
+/assets/motions/plus-minus-black.json
+/g/collect
+/_/set_cookie
+/.well-known/shopify/monorail/unstable/produce_batch
+/_next/image
+/_/service_worker/6al0/sw_iframe.html

@@ -1,0 +1,11 @@
+/api/v1/custom_session
+/v1/organizations/authentication_methods/
+/api/public/resources
+/login
+/Assets/Uploaded-Photos/cf-chat-message.wav
+/assets/webapi/templates/alpinejs/journey-notification-modal.html
+/manifest.json
+/assets/scripts/tinymce/tinymce.gzip.ashx
+/users/permissions
+/v1/users/permissions
+/ScriptResource.axd

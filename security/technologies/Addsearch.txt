@@ -1,0 +1,17 @@
+/wp-admin/admin-ajax.php
+/Templates/modules/presse_arc_inc.php
+/_/set_cookie
+/cdn-cgi/rum
+/g/collect
+/combo/
+/combo
+/medias/
+/_Incapsula_Resource
+/cdn-cgi/speculation
+/analytics-v1/
+/wp-json/sliderrevolution/sliders/6
+/analytics
+/site.webmanifest
+/WebResource.axd
+/ScriptResource.axd
+/_/service_worker/6al0/sw_iframe.html

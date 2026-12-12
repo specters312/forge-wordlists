@@ -1,0 +1,4 @@
+/_Incapsula_Resource
+/pl/cookies/form,dok.html
+/kat/batony/strefa13,Akcja-wszystkie-jednostki.html
+/kat/batony/strefa6,Akcja-gora.html

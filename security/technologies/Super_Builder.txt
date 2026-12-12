@@ -1,0 +1,3 @@
+/api/view
+/_next/image
+/cdn-cgi/rum

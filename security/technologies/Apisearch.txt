@@ -1,0 +1,6 @@
+/admin/handlers/cookiesregistro.ashx
+/modules/apisearch/prices.php
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/rum
+/.well-known/shopify/fec/produce
+/modules/cache/getSiteMenu

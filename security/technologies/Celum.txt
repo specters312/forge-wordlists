@@ -1,0 +1,8 @@
+/search/suggest.json
+/notepad
+/btnt
+/_/set_cookie
+/navigation/primary
+/g/collect
+/_next/image
+/customer-info

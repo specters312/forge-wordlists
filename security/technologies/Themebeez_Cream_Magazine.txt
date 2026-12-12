@@ -1,0 +1,7 @@
+/wp-admin/admin-ajax.php
+/wp-content/plugins/litespeed-cache/guest.vary.php
+/cdn-cgi/rum
+/_static/
+/wp-json/wp-statistics/v2/hit
+/cdn-cgi/speculation
+/cdn-cgi/zaraz/t

@@ -1,0 +1,16 @@
+/User/Login
+/Content/css/bundle
+/Scripts/js/bundle
+/bundles/js/jquery-signalr
+/signalr/hubs
+/Scripts/js/pageevents
+/Home/GetCustomCss/1
+/image/getthumbnail/1018
+/image/getthumbnail/1015
+/image/getthumbnail/1016
+/image/getthumbnail/1753
+/image/getthumbnail/2904
+/Home/GetCustomCss/9
+/image/getthumbnail/1269
+/image/getthumbnail/9020
+/image/getthumbnail/1007

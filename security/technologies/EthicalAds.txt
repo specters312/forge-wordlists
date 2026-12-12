@@ -1,0 +1,12 @@
+/en/latest/
+/_/api/v2/analytics/
+/en/latest/search/search_index.json
+/en/latest/installation.html
+/en/latest/sitemap.xml
+/en/stable/search/search_index.json
+/manifest.json
+/search/search_index.json
+/_/addons/
+/en/stable/
+/_next/image
+/cdn-cgi/rum

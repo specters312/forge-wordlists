@@ -1,0 +1,7 @@
+/api/collect
+/DX-Analytics/responsive/serverComponent.php
+/.well-known/shopify/monorail/unstable/produce_batch
+/_blazor
+/web/
+/i
+/privacy/v1/b/b.rnc

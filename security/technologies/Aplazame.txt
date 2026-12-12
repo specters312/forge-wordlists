@@ -1,0 +1,11 @@
+/wp-admin/admin-ajax.php
+/index.php
+/modules/leofeature/psajax.php
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/rum
+/module/productcomments/CommentGrade
+/es/
+/cdn-cgi/speculation
+/wp-json/complianz/v1/banner
+/en/
+/wp-json/pys-facebook/v1/event

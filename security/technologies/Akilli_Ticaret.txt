@@ -1,0 +1,3 @@
+/ajax_sepet.asp
+/ajax_sepet_mobil.asp
+/ajax-category-page.asp

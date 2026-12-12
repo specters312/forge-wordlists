@@ -1,0 +1,8 @@
+/wp-admin/admin-ajax.php
+/cdn-cgi/rum
+/wp-json/bricks/v1/load_query_page
+/wp-json/ws-form/v1/form/stat/add-view/
+/wp-json/iawp/search
+/wp-json/complianz/v1/banner
+/contact/
+/cdn-cgi/speculation

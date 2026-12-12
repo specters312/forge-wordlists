@@ -1,0 +1,11 @@
+/wp-admin/admin-ajax.php
+/includes/image.php
+/index.php
+/services.php
+/g/collect
+/cdn-cgi/rum
+/_/set_cookie
+/en/
+/_next/image
+/manifest.webmanifest
+/min/b=css&f=styles_global.css,styles.css,links.css&1800

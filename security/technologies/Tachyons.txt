@@ -1,0 +1,6 @@
+/tim.php
+/manifest.json
+/cdn-cgi/rum
+/.well-known/shopify/monorail/unstable/produce_batch
+/dat-ve-truc-tuyen
+/site.webmanifest

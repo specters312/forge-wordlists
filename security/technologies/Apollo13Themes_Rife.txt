@@ -1,0 +1,9 @@
+/wp-admin/admin-ajax.php
+/wp-content/uploads/fbrfg/site.webmanifest
+/cdn-cgi/rum
+/wydarzenie/
+/wp-json/wp-statistics/v2/hit
+/_static/
+/wp-json/pys-facebook/v1/event
+/wp-json/complianz/v1/banner
+/_jb_static/

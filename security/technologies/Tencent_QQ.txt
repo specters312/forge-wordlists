@@ -1,0 +1,14 @@
+/Account/WaitMyStoreScanLoginAuthorization
+/loginCheck
+/api/get_comp
+/console/
+/ajax/Industry.Vivian,Industry.ashx
+/uc_server/avatar.php
+/wp-content/themes/Git-alpha-rIB8kB/timthumb.php
+/plugin.php
+/home.php
+/forum.php
+/index.php
+/cdn-cgi/rum
+/jpweb/img/getimg/
+/zh-cn/tools/weibo

@@ -1,0 +1,13 @@
+/api/js/servers
+/wp-admin/admin-ajax.php
+/api/webchat/updates/14b8e60e-5f8d-475b-a496-8020d8541a24
+/_next/image
+/cdn-cgi/rum
+/rb_bf72526xwo
+/_vti_bin/client.svc/ProcessQuery
+/.well-known/shopify/monorail/unstable/produce_batch
+/contact
+/assets/favicon/manifest.webmanifest
+/async/getUrlParms.ajax
+/static/release_12bda328fd22d4112c3c2336a9dd85dec8c6d063/js/dojo/resources/iframe_history.html
+/async/getBrandingMediaResourceImage.ajax

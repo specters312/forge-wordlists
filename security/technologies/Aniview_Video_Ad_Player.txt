@@ -1,0 +1,12 @@
+/wp-admin/admin-ajax.php
+/pf/api/v3/content/fetch/generate-hmac
+/www/delivery/lg.php
+/www/delivery/ajs.php
+/radio/playlistversion.php
+/radio/songversion.php
+/css.php
+/manifest.json
+/delivery/lg.php
+/cdn-cgi/rum
+/tncms/csrf/token/
+/tncms/dmp/segment_audiences/

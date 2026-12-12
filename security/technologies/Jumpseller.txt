@@ -1,0 +1,17 @@
+/api/analytics/page_view
+/api/cart.json
+/api/widget/messages/590db6ca-a4b1-4d39-85d6-e9f6d443048b
+/api/widget/messages/7c4a0c10-f7aa-4d8a-98dc-84b3d362d205
+/api/widget/heartbeat
+/api/products.json
+/customer/login
+/manifest.json
+/instagram-app/media
+/undefined
+/cdn-cgi/rum
+/contact
+/search
+/busca-tu-repuesto
+/all
+/catalogo
+/cart

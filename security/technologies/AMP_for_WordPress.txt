@@ -1,0 +1,4 @@
+/wp-admin/admin-ajax.php
+/_static/
+/cdn-cgi/rum
+/wp-global-styles-newstube.html

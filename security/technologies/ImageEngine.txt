@@ -1,0 +1,14 @@
+/api/proxy/graphql
+/assets/img/favicons/manifest.json
+/inc/modules/search/search-counter.aspx
+/wp-content/themes/Git-alpha-rIB8kB/timthumb.php
+/review/system/get_reviews.php
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/rum
+/it/
+/used-vehicles/
+/_Incapsula_Resource
+/js.axd
+/WebResource.axd
+/Telerik.Web.UI.WebResource.axd
+/ScriptResource.axd

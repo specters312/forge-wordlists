@@ -1,0 +1,5 @@
+/api/image.cgi
+/analytics
+/public
+/.well-known/shopify/monorail/unstable/produce_batch
+/_next/image

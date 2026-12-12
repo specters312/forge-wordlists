@@ -1,0 +1,5 @@
+/wp-admin/admin-ajax.php
+/cdn-cgi/rum
+/wp-content/plugins/mapplic/core/images/openhand.cur
+/wp-content/plugins/mapplic/images/openhand.cur
+/site.webmanifest

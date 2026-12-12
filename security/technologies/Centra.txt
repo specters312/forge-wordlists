@@ -1,0 +1,17 @@
+/api/centra/market/validate/7/33/en
+/manifest.json
+/_/set_cookie
+/g/collect
+/_next/image
+/cart/country
+/session/market
+/session/pricelist
+/session/language
+/__manifest
+/backend/ga/session
+/data
+/cart
+/session
+/cdn-cgi/rum
+/_/service_worker/6al0/sw_iframe.html
+/site.webmanifest

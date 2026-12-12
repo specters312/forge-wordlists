@@ -1,0 +1,12 @@
+/_next/image
+/products
+/cart
+/contact
+/favorites
+/help/faq
+/_img
+/blog
+/_vercel/insights/view
+/help/regulation
+/help/delivery
+/help/privacy-policy

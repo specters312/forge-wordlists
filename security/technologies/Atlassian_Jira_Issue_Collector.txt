@@ -1,0 +1,14 @@
+/auth/current-user-settings/format/json
+/api/graphql_pr
+/api/image
+/rest/csp/latest/csp-report
+/_next/data/pEc_M5nFDRYRuvfLOluBq/en.json
+/manifest.json
+/ImageRepository/Document
+/_next/image
+/_blazor
+/cdn-cgi/rum
+/.well-known/shopify/monorail/unstable/produce_batch
+/about
+/g/collect
+/rest/wrm/2.0/resources

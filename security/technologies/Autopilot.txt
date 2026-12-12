@@ -1,0 +1,17 @@
+/wp-admin/admin-ajax.php
+/api/census/render-batch
+/api/collect
+/index.php
+/text2speech.php
+/manifest.json
+/wp-content/plugins/phastpress/phast.php
+/wp-content/webpc-passthru.php
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/rum
+/g/collect
+/_next/image
+/csp-report
+/csp
+/.well-known/shopify/fec/produce
+/_/service_worker/6al0/sw_iframe.html
+/site.webmanifest

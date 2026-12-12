@@ -1,0 +1,5 @@
+/portal
+/portal/tool/!gateway-110
+/manifest.json
+/sakai-ws/rest/i18n/getI18nProperties
+/direct/pasystem/checkTimeZone

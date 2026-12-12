@@ -1,0 +1,4 @@
+/engine/lib/external/kcaptcha/index.php
+/search/opensearch/
+/tabun/ponies/
+/tarifs/

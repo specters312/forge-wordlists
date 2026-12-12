@@ -1,0 +1,10 @@
+/wp-admin/admin-ajax.php
+/api/collect
+/services/login_with_shop/authorize
+/cart.json
+/products.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/.well-known/shopify/fec/produce
+/cdn-cgi/rum
+/shopify_pay/accelerated_checkout
+/search

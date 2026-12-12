@@ -1,0 +1,3 @@
+/Data/HelpSystem.xml
+/en/Data/HelpSystem.xml
+/secure/0/alert

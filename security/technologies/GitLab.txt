@@ -1,0 +1,15 @@
+/api/graphql
+/.within.website/x/cmd/anubis/api/pass-challenge
+/auth
+/-/manifest.json
+/search/opensearch.xml
+/csp-report/report.jsp
+/.within.website/x/cmd/anubis/static/locales/en.json
+/-/emojis/4/emojis.json
+/users/sign_in
+/-/collect_events
+/users/password/new
+/explore
+/-/users/terms
+/cdn-cgi/rum
+/explore/projects

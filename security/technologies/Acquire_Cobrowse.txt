@@ -1,0 +1,6 @@
+/api/content
+/userinfo/myaudi/authenticated
+/wp-admin/admin-ajax.php
+/de/
+/de/service-im-autohaus/
+/de/audi-on-demand-rent/

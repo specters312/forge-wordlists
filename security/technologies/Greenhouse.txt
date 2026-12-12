@@ -1,0 +1,6 @@
+/api/census/render-batch
+/.well-known/shopify/monorail/unstable/produce_batch
+/analytics
+/cdn-cgi/rum
+/_next/image
+/careers/

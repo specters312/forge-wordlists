@@ -1,0 +1,5 @@
+/cdn-cgi/rum
+/ajax/
+/search/
+/jsTag
+/site.webmanifest

@@ -1,0 +1,9 @@
+/manifest.json
+/cdn-cgi/rum
+/cdn-cgi/speculation
+/count
+/guide/
+/manifest.webmanifest
+/site.webmanifest
+/404.html
+/index.html

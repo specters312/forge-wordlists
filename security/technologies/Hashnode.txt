@@ -1,0 +1,6 @@
+/api/track
+/api/translations
+/mobify/proxy/ocapi/s/LOE_USA/dw/shop/v22_8/content_search
+/_next/image
+/page/about
+/archive

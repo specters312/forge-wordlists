@@ -1,0 +1,10 @@
+/wp-admin/admin-ajax.php
+/wp-json/cf-api/v2/tokens/form
+/wp-content/uploads/fbrfg/site.webmanifest
+/cdn-cgi/rum
+/contact/
+/contact-us/
+/wp-json/pum/v1/analytics/
+/load-template-file/
+/wp-json/cleantalk-antispam/v1/alt_sessions
+/kontakt/

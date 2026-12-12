@@ -1,0 +1,13 @@
+/api/catalog/get
+/api/catalog/get/
+/api/catalog/product-check
+/api/catalog/product-check/
+/wp-admin/admin-ajax.php
+/index.php
+/components/com_virtuemart/show_image_in_imgtag.php
+/ngx_pagespeed_beacon
+/catalog/melume-skinscience/
+/_next/image
+/.well-known/shopify/monorail/unstable/produce_batch
+/ua/
+/site.webmanifest

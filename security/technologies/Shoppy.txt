@@ -1,0 +1,6 @@
+/api/collect
+/browsing_context_suggestions.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/.well-known/shopify/fec/produce
+/shopify_pay/accelerated_checkout
+/cdn/shop/t/75/assets/logo-white.avif

@@ -1,0 +1,17 @@
+/wp-admin/admin-ajax.php
+/getdata.php
+/gindex.php
+/index.php
+/manifest.json
+/cdn-cgi/rum
+/yp39/ga/g/c
+/yp39/
+/image/
+/i/611624
+/ptm/adverticum
+/i/569405
+/i/565456
+/i/611422
+/i/604034
+/i/418742
+/cmpSync.html

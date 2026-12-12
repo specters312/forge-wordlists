@@ -1,0 +1,5 @@
+/api/collect
+/services/login_with_shop/authorize
+/api/event/collect
+/.well-known/shopify/monorail/unstable/produce_batch
+/.well-known/shopify/fec/produce

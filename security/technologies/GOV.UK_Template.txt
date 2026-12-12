@@ -1,0 +1,3 @@
+/wp-content/themes/gds-blogs/build/govuk-assets/manifest.json
+/assets/rebrand/manifest.json
+/Home/CheckSpeed

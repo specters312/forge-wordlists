@@ -1,0 +1,12 @@
+/wp-admin/rest-proxy/
+/osd.xml
+/_static/
+/geo/
+/rest/v1/batch
+/about/
+/contact/
+/cdn-cgi/rum
+/blog/
+/wpcom/v2/mapkit
+/acerca-de/
+/contacto/

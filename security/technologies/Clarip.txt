@@ -1,0 +1,10 @@
+/api/collect
+/api/unstable/graphql.json
+/cart.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/_Incapsula_Resource
+/g/collect
+/_next/image
+/.well-known/shopify/fec/produce
+/cdn-cgi/challenge-platform/h/b/orchestrate/chl_page/v1
+/shopify_pay/accelerated_checkout

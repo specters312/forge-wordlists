@@ -1,0 +1,4 @@
+/login
+/upload
+/cdn-cgi/rum
+/webmanifest

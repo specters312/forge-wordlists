@@ -1,0 +1,4 @@
+/store/p/Controls/i/is.aspx
+/resize
+/Store/Controls/ScriptService.asmx/GetPriceWithOptions
+/ScriptResource.axd

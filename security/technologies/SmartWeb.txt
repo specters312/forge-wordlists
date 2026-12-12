@@ -1,0 +1,7 @@
+/_design/smartytemplates/store/template001/source/settings/cookies/cookies.list.json
+/core/imagemagick.php
+/_design/smartytemplates/common/modules/cookies/cookies.list.json
+/core/ajax/get_current_time.php
+/core/ajax/getBasketData.php
+/json/products
+/json/session

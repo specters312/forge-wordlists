@@ -1,0 +1,6 @@
+/cart.json
+/index.php
+/_fragment
+/g/collect
+/idosavok-756/atvetel-uzletben-772
+/cart

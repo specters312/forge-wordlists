@@ -1,0 +1,6 @@
+/api/pages
+/main/inc/ajax/session_clock.ajax.php
+/index.php
+/main/inc/ajax/chat.ajax.php
+/manifest.json
+/cdn-cgi/rum

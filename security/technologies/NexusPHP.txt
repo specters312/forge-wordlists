@@ -1,0 +1,6 @@
+/login.php
+/image.php
+/opensearch.php
+/confirm_resend.php
+/ajax.php
+/cdn-cgi/speculation

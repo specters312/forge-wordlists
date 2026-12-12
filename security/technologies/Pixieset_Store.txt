@@ -1,0 +1,4 @@
+/login/
+/client/loadphotos/
+/client/loadvideos/
+/store/cart/getitemcount/

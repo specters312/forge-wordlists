@@ -1,0 +1,13 @@
+/graphql
+/manifest.json
+/locales/en/catalog.json
+/locales/en/checkout.json
+/locales/en/common.json
+/locales/en/customer.json
+/locales/vi/catalog.json
+/locales/vi/checkout.json
+/locales/vi/common.json
+/locales/vi/customer.json
+/_next/image
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/rum

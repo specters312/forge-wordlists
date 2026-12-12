@@ -1,0 +1,16 @@
+/Services/JSONPRelay.svc/GetMapConfig
+/model.json
+/manifest.json
+/Services/JSONPRelay.svc/GetMapVehiclePoints
+/Services/JSONPRelay.svc/GetVehicleCapacities
+/Services/JSONPRelay.svc/GetStopArrivalTimes
+/w/ajax/realtime
+/cdn-cgi/rum
+/csp
+/set/tz/
+/Services/JSONPRelay.svc/GetRoutesForMapWithScheduleWithEncodedLine
+/Services/JSONPRelay.svc/GetTwitterJSON
+/static/1feff74faaf0efc6a044
+/index.html
+/WebResource.axd
+/ScriptResource.axd

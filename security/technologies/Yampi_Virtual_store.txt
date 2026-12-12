@@ -1,0 +1,15 @@
+/api/v1/presence-channel/join
+/manifest.json
+/cart/json
+/cart
+/g/collect
+/session
+/pixels/fb/events
+/g-metrics/
+/_/set_cookie
+/v1/hits
+/cdn-cgi/rum
+/ya-metrics/
+/ga-metrics/
+/ya-metrics/ga/g/c
+/_/service_worker/6al0/sw_iframe.html

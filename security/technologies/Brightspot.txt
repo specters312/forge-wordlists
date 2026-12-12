@@ -1,0 +1,10 @@
+/graphql/delivery/pga/v4/scoring
+/_track
+/baker
+/ajax/search
+/join-our-team
+/wsi-current-conditions-hat
+/wsi-homepage-forecast
+/chatGate
+/search
+/redirect

@@ -1,0 +1,16 @@
+/_debugbar/assets/javascript
+/_debugbar/assets/stylesheets
+/_debugbar/open
+/login
+/index.php
+/chat-post.php
+/bitrix/services/main/ajax.php
+/cikkkep/
+/cdn-cgi/rum
+/image/
+/index.php/pages/404-page
+/index.php/component/finder/search
+/component/finder/search
+/.well-known/shopify/monorail/unstable/produce_batch
+/page-stats/event-collection
+/hls/saltfm/aac_hifi.m3u8

@@ -1,0 +1,17 @@
+/api/DJ8D12EE3GIJ/0.7.4
+/index.php
+/dataLayer.php
+/validation.php
+/validation_token.php
+/metrics/gs/ccm/collect
+/g/collect
+/consent/tcfv2/vendor-list/categories
+/wrapper/v2/pv-data
+/cdn-cgi/rum
+/gtag/js
+/460xazxsmqssw
+/js/DJ8D12EE3GIJ
+/mms/v2/get_site_data
+/wrapper/v2/messages
+/wrapper/v2/meta-data
+/index.html

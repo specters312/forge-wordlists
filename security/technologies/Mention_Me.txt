@@ -1,0 +1,12 @@
+/api/collect
+/api/unstable/graphql.json
+/foro/arrowchat/includes/json/receive/receive_core.php
+/task.php
+/css.php
+/cart.json
+/search.php
+/.well-known/shopify/monorail/unstable/produce_batch
+/.well-known/shopify/fec/produce
+/cdn-cgi/rum
+/shopify_pay/accelerated_checkout
+/cart

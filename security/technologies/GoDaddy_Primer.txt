@@ -1,0 +1,5 @@
+/wp-admin/admin-ajax.php
+/cdn-cgi/rum
+/contact/
+/category/gssa-news/
+/wp-content/plugins/ultimate-responsive-image-slider/assets/css/images/openhand.cur

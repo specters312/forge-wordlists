@@ -1,0 +1,5 @@
+/wp-admin/admin-ajax.php
+/wp-content/justified-image-grid/jig-thumbs.php
+/cdn-cgi/rum
+/amon-casino-where-the-gods-dont-play-fair-and-neither-should-you-%f0%9f%8f%9b%ef%b8%8f%f0%9f%94%a5/
+/cdn-cgi/speculation

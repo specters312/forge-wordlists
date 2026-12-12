@@ -1,0 +1,7 @@
+/graphql
+/on/demandware.store/Sites-ovs-Site/it_IT/ProductApi-Tile
+/resizer/resizer.php
+/get-snippets
+/.well-known/shopify/monorail/unstable/produce_batch
+/js/routing
+/catalog/GetSlider

@@ -1,0 +1,17 @@
+/wp-admin/admin-ajax.php
+/api/collect
+/_v/segment/graphql/v1
+/api/commuting2/get-configuration
+/menu/tiki-download_file.php
+/manifest.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/_next/image
+/cdn-cgi/rum
+/GetCourses
+/csp_report
+/g/collect
+/data
+/_static/
+/estates-in-categoryaim
+/_/set_cookie
+/_/service_worker/6al0/sw_iframe.html

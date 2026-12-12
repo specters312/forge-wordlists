@@ -1,0 +1,17 @@
+/login/data
+/api/guest-replays/samples
+/ih5/app/user/mpLogin
+/manifest.json
+/images/level_preview.php
+/csp-report
+/cdn-cgi/rum
+/tools/branding
+/google-translate-widget
+/site/status
+/lobby
+/_vercel/image
+/.well-known/shopify/monorail/unstable/produce_batch
+/telemetry/event
+/manifest.webmanifest
+/index.html
+/site.webmanifest

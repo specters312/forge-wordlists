@@ -1,0 +1,6 @@
+/manifest.json
+/aktualu-tevams
+/getWeatherData
+/cdn-cgi/rum
+/tevams
+/site.webmanifest

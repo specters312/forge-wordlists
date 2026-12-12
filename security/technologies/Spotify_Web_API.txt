@@ -1,0 +1,15 @@
+/wp-admin/admin-ajax.php
+/oauth2/v2/auth
+/manifest.json
+/_next/image
+/cdn-cgi/rum
+/gabo-receiver-service/public/v3/events
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/speculation
+/__l5e/trackevents
+/_next/image/
+/blog
+/events
+/g/collect
+/manifest.webmanifest
+/site.webmanifest

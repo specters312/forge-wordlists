@@ -1,0 +1,2 @@
+/index.php
+/cdn-cgi/rum

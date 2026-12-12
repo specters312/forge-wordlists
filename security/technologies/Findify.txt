@@ -1,0 +1,13 @@
+/api/collect
+/ajax/webshop_session_config
+/graphql
+/cart.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/search
+/ajax/wishlist
+/ajax/ajax_loader
+/ajax/addtocart
+/.well-known/shopify/fec/produce
+/sv-se/search
+/shopify_pay/accelerated_checkout
+/ajax/recent_sales

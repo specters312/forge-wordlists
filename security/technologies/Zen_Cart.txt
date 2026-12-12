@@ -1,0 +1,10 @@
+/api/user_tracking_beacon.php
+/api/user_tracking_v3_score.php
+/index.php
+/outimg.php
+/images/raw.php
+/shop/index.php
+/cdn-cgi/rum
+/min/
+/cdn-cgi/speculation
+/site.webmanifest

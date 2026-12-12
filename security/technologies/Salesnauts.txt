@@ -1,0 +1,6 @@
+/metrics/ag/g/c
+/metrics/
+/cdn-cgi/rum
+/popups/index
+/metrics/ga/g/c
+/products

@@ -1,0 +1,16 @@
+/Images/ImageHandler.ashx
+/__data/assets/git_bridge/0020/735122/matrix/assets/img/favicon/manifest.json
+/squiz/index_eis.php
+/manifest.json
+/__dxp/us/datastore/us-9a30185f/alerts
+/squiz-dev/sup-138230/csp-report-endpoint
+/_Incapsula_Resource
+/home
+/_webservices/global-alerts/alert-list
+/g/collect
+/ping
+/widget/view
+/_designsystem/css/themes
+/_designsystem/css/themes/
+/__data/assets/file/0013/6610/site.webmanifest
+/site.webmanifest

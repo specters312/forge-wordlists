@@ -1,0 +1,5 @@
+/wp-admin/admin-ajax.php
+/animal_images.php
+/wp-json/rsssl/v1/csp
+/cdn-cgi/rum
+/geoserver/gwc/service/wms

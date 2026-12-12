@@ -1,0 +1,12 @@
+/rest/gtm/capi
+/rest/gtm/capi/
+/rest/io/session
+/rest/payment/payPal/smart_payment/handle_founding_sources
+/rest/payment/payPal/googlePay/handle_allowed_payment_methods
+/rest/io/session/
+/rest/payment/payPal/smart_payment/handle_founding_sources/
+/rest/io/item/last_seen
+/rest/io/categorytree/children
+/g/collect
+/rest/io/categorytree
+/rest/io/customer

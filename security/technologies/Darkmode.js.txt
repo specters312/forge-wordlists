@@ -1,0 +1,11 @@
+/graphql
+/wp-admin/admin-ajax.php
+/analytics/v2_upload
+/csp-report-endpoint.php
+/media/image
+/_static/
+/cdn-cgi/rum
+/cdn-cgi/speculation
+/feeds/posts/summary
+/report-csp-violation
+/resize

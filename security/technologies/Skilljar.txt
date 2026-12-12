@@ -1,0 +1,2 @@
+/session/check-session-timeout
+/domain/open-search

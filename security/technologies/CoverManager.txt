@@ -1,0 +1,14 @@
+/wp-admin/admin-ajax.php
+/api/census/render-batch
+/reservas/
+/.well-known/shopify/monorail/unstable/produce_batch
+/reservas
+/cdn-cgi/rum
+/reservar/
+/en/
+/reserva/
+/wp-json/complianz/v1/cookie_data
+/_next/image
+/wp-json/complianz/v1/banner
+/wp-json/pys-facebook/v1/event
+/reservar

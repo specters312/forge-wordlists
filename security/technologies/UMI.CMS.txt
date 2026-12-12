@@ -1,0 +1,6 @@
+/captcha.php
+/udata/emarket/basket.json
+/ajax/ajax3nd.php
+/js/cross-domain.php
+/ulang/ru/common/emarket/
+/site.webmanifest

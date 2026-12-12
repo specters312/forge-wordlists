@@ -1,0 +1,14 @@
+/api/v1/livechat/page.visited
+/api/v1/livechat/config
+/api/graph
+/wp-json/api/v1/banners/
+/api/ipp/config/services
+/searchnew.aspx
+/livechat
+/pixall/v2/event
+/csp_report
+/en/ajax/getPopupContent
+/adele/interoperabilidad/tp/reloj
+/pixall/v2/pageload
+/cdn-cgi/rum
+/__meteor__/dynamic-import/fetch

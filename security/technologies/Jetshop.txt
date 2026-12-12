@@ -1,0 +1,11 @@
+/Services/General.asmx/js
+/Services/CartInfoService.asmx/LoadCartInfo
+/bundle/jsbody
+/bundle/jshead
+/Services/Rest/v2/json/customstartpages
+/Services/Rest/v2/json/activestartpage
+/Services/Rest/v2/json/sv-SE/customstartpage/44
+/extrakampanj
+/Services/Rest/v2/json/products
+/ScriptResource.axd
+/WebResource.axd

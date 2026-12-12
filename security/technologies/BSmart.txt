@@ -1,0 +1,10 @@
+/home.aspx
+/bsmart/BSmartFreeHTMLs/BSmartFreeAJX.aspx
+/cart_iframe2.aspx
+/compare_data.aspx
+/home
+/cdn-cgi/rum
+/cart_iframe2
+/compare_data
+/WebResource.axd
+/Telerik.Web.UI.WebResource.axd

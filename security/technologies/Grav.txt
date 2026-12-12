@@ -1,0 +1,8 @@
+/page-stats/event-collection
+/cdn-cgi/rum
+/page-insights/event-collection
+/en
+/de
+/contact
+/user/assets/site.webmanifest
+/site.webmanifest

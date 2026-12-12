@@ -1,0 +1,15 @@
+/services/api/json/1.4.0/
+/api/v2!prefetch
+/api/v2!token
+/api/v2/catalog!vendors
+/com.snowplowanalytics.snowplow/tp2
+/metrics/gtag/js
+/css
+/browse/
+/browse
+/metrics/g/collect
+/l/font
+/2026-2027
+/2026
+/include/js/cookiemonster.mg
+/metrics/_/service_worker/6al0/sw_iframe.html

@@ -1,0 +1,9 @@
+/brightcare/config
+/api/collect
+/local-coordinator-sites/lco-sites/default.aspx
+/local-coordinator-sites/lco-sites/request-toys.aspx
+/.well-known/shopify/monorail/unstable/produce_batch
+/_next/image
+/.well-known/shopify/fec/produce
+/ScriptResource.axd
+/WebResource.axd

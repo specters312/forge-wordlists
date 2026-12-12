@@ -1,0 +1,3 @@
+/Info/Error
+/cdn-cgi/rum
+/Core/Script

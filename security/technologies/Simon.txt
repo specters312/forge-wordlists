@@ -1,0 +1,8 @@
+/api/collect
+/.well-known/shopify/monorail/unstable/produce_batch
+/g/collect
+/cdn-cgi/rum
+/.well-known/shopify/fec/produce
+/3/event
+/_/set_cookie
+/_/service_worker/6al0/sw_iframe.html

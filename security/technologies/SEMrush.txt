@@ -1,0 +1,8 @@
+/_sentry/api/195/envelope/
+/__static__/manifest.c126ad9aade5.json
+/smrwv/v1/webvitals
+/v2/rb
+/olaf
+/olaf/init
+/integrations
+/jsi18n/

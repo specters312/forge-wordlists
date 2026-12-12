@@ -1,0 +1,5 @@
+/skrypty.php
+/interaktywne.php
+/index.php
+/stylesheet.php
+/cdn-cgi/rum

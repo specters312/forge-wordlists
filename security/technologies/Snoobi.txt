@@ -1,0 +1,10 @@
+/api-sw/raster
+/lib/ajax/service-nologin.php
+/minify/
+/us-en/export/get-node/0
+/o/arena-portlet/portletResources
+/all-en/export/get-node/0
+/_next/image
+/combo/
+/g/collect
+/combo

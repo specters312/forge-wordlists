@@ -1,0 +1,6 @@
+/api/v2/translate
+/manifest.json
+/cdn-cgi/rum
+/contact/
+/assets/favicons/site.webmanifest
+/site.webmanifest

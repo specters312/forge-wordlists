@@ -1,0 +1,15 @@
+/wp-admin/admin-ajax.php
+/_events/api/setEvent
+/include/resize.php
+/include/3rdparty/PHPThumb/phpThumb.php
+/imagemake.inc.php
+/include/resizes.php
+/include/resizei.php
+/wp-content/themes/wp-clear/scripts/timthumb.php
+/manifest.json
+/index.php
+/cdn-cgi/rum
+/.well-known/shopify/monorail/unstable/produce_batch
+/carrinho/minicart
+/conta/status
+/ScriptResource.axd

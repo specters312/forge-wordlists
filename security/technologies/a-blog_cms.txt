@@ -1,0 +1,7 @@
+/js/locales/en/translation.json
+/js/locales/ja/translation.json
+/sys_lib/inc/timthumb.php
+/contact/
+/about/
+/recruit/
+/manifest.webmanifest

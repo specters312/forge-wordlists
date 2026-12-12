@@ -1,0 +1,16 @@
+/v1/track_capi
+/public/conversion_boosters/firebase_config.json
+/user_pages/api/v1/checkouts/feature_flags.json
+/cf_countries_states.json
+/cdn-cgi/rum
+/_cf/s
+/v1/lst/gusid
+/v1/lst/pcu
+/v1/lst/pc
+/v1/lst/universal-script
+/v1/lst/error
+/home
+/g/collect
+/none
+/cf_countries_states
+/_/service_worker/6al0/sw_iframe.html

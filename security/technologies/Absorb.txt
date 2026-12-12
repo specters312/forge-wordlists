@@ -1,0 +1,16 @@
+/api/rest/learner-discovery/conversations
+/api/rest/v2/branding/department-theme
+/api/rest/v2/features
+/api/rest/v2/learner
+/api/rest/v2/profiles/client-public
+/api/rest/v2/absorb-analytics/ui5
+/api/rest/v2/available-currencies
+/api/rest/v2/branding
+/api/rest/v2/my-profile
+/api/rest/v2/terms/en
+/api/rest/v2/learner/ecommerce
+/api/rest/v2/my-dashboard
+/api/rest/v2/profiles/sso-configuration
+/api/rest/v2/faqs
+/api/rest/v2/my-catalog
+/api/rest/v2/my-featured-courses/

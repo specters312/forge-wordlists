@@ -1,0 +1,8 @@
+/auth/password
+/auth/login
+/locales/locale.json
+/favicons/manifest.json
+/manifest.json
+/cdn-cgi/rum
+/cdn-cgi/speculation
+/offline.html

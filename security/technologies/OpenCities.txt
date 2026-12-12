@@ -1,0 +1,12 @@
+/Sign-in
+/Images/ImageHandler.ashx
+/Home
+/Telerik.Web.UI.WebResource.axd
+/ScriptResource.axd
+/WebResource.axd
+/files/ocfavicon/Public/site.webmanifest
+/files/ocfavicon/City/site.webmanifest
+/files/ocfavicon/Library/site.webmanifest
+/files/ocfavicon/Tourism/site.webmanifest
+/files/ocfavicon/Police/site.webmanifest
+/files/ocfavicon/County/site.webmanifest

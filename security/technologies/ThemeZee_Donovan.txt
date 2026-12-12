@@ -1,0 +1,4 @@
+/wp-admin/admin-ajax.php
+/wp-content/uploads/fbrfg/site.webmanifest
+/cdn-cgi/rum
+/_static/

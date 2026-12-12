@@ -1,0 +1,3 @@
+/thumb.php
+/e107_plugins/log/log.php
+/news.php

@@ -1,0 +1,13 @@
+/api-ucs-sso/auth/onecode/check
+/external/authenticate/wechat/authorizations
+/sso/qrstatus
+/repTw.json
+/repWd.json
+/_____tmd_____/report
+/_____tmd_____/punishTextFetch
+/ts
+/app/report
+/product-detail/Custom-Logo-Workout-Set-Full-Zip_1601689072900.html/_____tmd_____/report
+/search.htm/_____tmd_____/report
+/hotel
+/product-detail/Fall-Hot-Sell-Spring-Women-Clothes_1601926999239.html/_____tmd_____/report

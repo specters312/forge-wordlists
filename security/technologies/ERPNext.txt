@@ -1,0 +1,4 @@
+/login
+/socket.io/
+/cdn-cgi/rum
+/all-products

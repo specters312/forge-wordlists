@@ -1,0 +1,7 @@
+/oapi/1/play/v1/push
+/marketing/a.php
+/manifest.json
+/cdn-cgi/rum
+/assets-opt/_next/image
+/_next/image
+/_static/

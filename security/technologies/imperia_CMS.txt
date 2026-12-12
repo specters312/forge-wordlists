@@ -1,0 +1,5 @@
+/imperia/md/content/stmas/cookie/ajax_cookie.php
+/piwik/piwik.php
+/sa-result/mavis/sh.json
+/imperia/packages/fmp/external/highslide/graphics/zoomout.cur
+/imperia/packages/fmp/external/highslide/graphics/zoomin.cur

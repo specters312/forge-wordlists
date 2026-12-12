@@ -1,0 +1,11 @@
+/ue/config
+/tools/status.php
+/page-data/index/page-data.json
+/page-data/app-data.json
+/_next/image
+/cdn-cgi/rum
+/client
+/snipcart-templates.html
+/manifest.webmanifest
+/site.webmanifest
+/ScriptResource.axd

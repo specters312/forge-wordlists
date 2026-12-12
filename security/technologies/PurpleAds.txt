@@ -1,0 +1,9 @@
+/api/platforms/youtube/entity/UCX6OQ3DkcsbYNE6H8uQQuVA
+/api/poster
+/wp-admin/admin-ajax.php
+/assets/json/ads.json
+/assets/json/quotes.json
+/cdn-cgi/rum
+/_next/image/
+/_ads/i
+/_ads/serve

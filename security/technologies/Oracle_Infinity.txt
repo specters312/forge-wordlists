@@ -1,0 +1,12 @@
+/pac-api/consumer/gql
+/signin
+/ei/edge/apis/dsm-graphql-v1/cws/graphql
+/-/media/images/products/generic_bundle.ashx
+/-/media/images/products/generic_winebottle.ashx
+/-/media/images/products/generic_spiritbottle.ashx
+/cgi-bin/ncommerce3/GetApps
+/g/collect
+/ccstore/v1/images/
+/20200828/sendLogging
+/_/set_cookie
+/_/service_worker/6al0/sw_iframe.html

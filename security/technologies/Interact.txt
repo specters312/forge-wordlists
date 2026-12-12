@@ -1,0 +1,10 @@
+/api/census/render-batch
+/wp-admin/admin-ajax.php
+/api/collect
+/api/popup-overlay/render
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/rum
+/gtag/js
+/g/collect
+/.well-known/shopify/fec/produce
+/_jb_static/

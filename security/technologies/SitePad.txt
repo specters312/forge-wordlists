@@ -1,0 +1,6 @@
+/site-data/plugins/pagelayer/css/givecss.php
+/site-data/plugins/pagelayer/js/givejs.php
+/site-data/plugins/pagelayer-pro/css/givecss.php
+/site-data/plugins/pagelayer-pro/js/givejs.php
+/cdn-cgi/rum
+/contact/

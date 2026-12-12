@@ -1,0 +1,13 @@
+/api/collect
+/services/login_with_shop/authorize
+/api/event/collect
+/config
+/api/unstable/graphql.json
+/cart.json
+/public/locale/en-US.json
+/products.php
+/.well-known/shopify/monorail/unstable/produce_batch
+/.well-known/shopify/fec/produce
+/shopify_pay/accelerated_checkout
+/asset
+/cart

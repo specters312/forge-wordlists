@@ -1,0 +1,5 @@
+/user/login
+/assets/site-manifest.json
+/cdn-cgi/rum
+/explore/repos
+/user/sign_up

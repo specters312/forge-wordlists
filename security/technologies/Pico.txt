@@ -1,0 +1,5 @@
+/Admin/Public/GetImage.ashx
+/cart/session.json
+/visitors/read.json
+/cart/refresh.json
+/assets/favicon/default/site.webmanifest

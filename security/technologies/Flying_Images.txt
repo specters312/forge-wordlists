@@ -1,0 +1,5 @@
+/wp-admin/admin-ajax.php
+/wp-content/plugins/phastpress/phast.php
+/cdn-cgi/rum
+/contact/
+/privacy-policy/

@@ -1,0 +1,17 @@
+/wp-admin/admin-ajax.php
+/wp-content/uploads/fbrfg/site.webmanifest
+/wp-content/plugins/litespeed-cache/guest.vary.php
+/wp-content/plugins/translatepress-multilingual/includes/trp-ajax.php
+/cdn-cgi/rum
+/en/
+/_static/
+/s/socket.io/
+/wp-json/pys-facebook/v1/event
+/cdn-cgi/speculation
+/us/
+/contact/
+/contact-us/
+/en
+/wp-json/complianz/v1/banner
+/wp-json/pum/v1/analytics/
+/g/collect

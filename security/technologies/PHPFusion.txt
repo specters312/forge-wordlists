@@ -1,0 +1,3 @@
+/infusions/shoutbox_panel/shoutbox_result.php
+/news.php
+/images/favicons/site.webmanifest

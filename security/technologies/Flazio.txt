@@ -1,0 +1,14 @@
+/manager/includer.php
+/public/sfondo.xml
+/pages/templates/footer.xml
+/pages/templates/header.xml
+/pages/home.xml
+/manifest.json
+/public/componenti/3/it.xml
+/pages/cookie-policy.xml
+/public/componenti/4/en.xml
+/public/componenti/5/en.xml
+/en/
+/home
+/cookie-policy
+/cdn-cgi/rum

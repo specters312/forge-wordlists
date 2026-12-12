@@ -1,0 +1,15 @@
+/wp-admin/admin-ajax.php
+/wp-content/plugins/burst-statistics/endpoint.php
+/wp-content/plugins/litespeed-cache/guest.vary.php
+/wp-content/plugins/matomo/app/matomo.php
+/cdn-cgi/rum
+/wp-json/wp-statistics/v2/hit
+/wp-json/ws40/v1/current
+/_static/
+/en/
+/wp-json/pum/v1/analytics/
+/cdn-cgi/speculation
+/z0f76a1d14fd21a8fb5fd0d03e0fdc3d3cedae52f
+/_jb_static/
+/wp-json/iawp/search
+/wp-json/complianz/v1/cookie_data

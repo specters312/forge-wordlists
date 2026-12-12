@@ -1,0 +1,14 @@
+/api/product/bottomline.json
+/api/collect
+/dxl/graphql
+/api/variants
+/api/variants/
+/cart.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/search
+/shopify_pay/accelerated_checkout
+/.well-known/shopify/fec/produce
+/apps/cm/v1/load
+/_static/
+/p
+/apps/loggedincustomer

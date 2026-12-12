@@ -1,0 +1,4 @@
+/_api/v1/access-tokens
+/manifest.json
+/resetpassword
+/s/sfsites/aura

@@ -1,0 +1,15 @@
+/analytics/v2_upload
+/ssl/ptqrlogin
+/api/v3/login/qrcode/query
+/oauth/check
+/SaaS/Login/WXQrCode/DescribeAuthSession
+/api/v1/ip/risk
+/api/tools
+/collect
+/v1/cgi-bin/common/activity-dcreport
+/cdn-cgi/rum
+/xas/
+/speed
+/replay
+/file
+/manifest.webmanifest

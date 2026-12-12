@@ -1,0 +1,11 @@
+/api/i18n/locale/pt-BR
+/api/theme/features
+/api/i18n/list/active/
+/api/i18n/default
+/api/theme/footer
+/api/theme/login
+/api/theme/login-config
+/api/theme/palette
+/manifest.json
+/services/Artwork/img
+/clientRMD/DXR.axd

@@ -1,0 +1,2 @@
+/api/census/render-batch
+/wp-admin/admin-ajax.php

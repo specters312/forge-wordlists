@@ -1,0 +1,12 @@
+/connect/check-update/login/
+/manifest.json
+/temp/manifest.json
+/cdn-cgi/rum
+/_sulu_target_group_hit
+/en
+/de
+/fr
+/sk/_components/XenaProductTags
+/_form/token
+/nl
+/site.webmanifest

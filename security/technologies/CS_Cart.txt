@@ -1,0 +1,17 @@
+/support-chat/guest-api/messages
+/index.php
+/cls.php
+/manifest.json
+/e.php
+/csp-reports.php
+/cdn-cgi/rum
+/cdn-cgi/speculation
+/en/
+/var/cache/misc/assets/design/themes/responsive/media/fonts/font
+/_Incapsula_Resource
+/ngx_pagespeed_beacon
+/mtc/event
+/metrics/
+/cgi-bin/banner.cgi
+/site.webmanifest
+/design/themes/abt__unitheme2/css/addons/cp_pre_order/styles_none.less

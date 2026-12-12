@@ -1,0 +1,3 @@
+/index.php
+/__res/sop-captcha/captcha-image.php
+/_intern/manifest.json

@@ -1,0 +1,9 @@
+/wp-admin/admin-ajax.php
+/wp-content/uploads/fbrfg/site.webmanifest
+/wp/wp-admin/admin-ajax.php
+/wp-content/themes/goodnews481_/framework/scripts/timthumb.php
+/cdn-cgi/rum
+/cdn-cgi/speculation
+/_jb_static/
+/wp-json/wp-statistics/v2/hit
+/site.webmanifest

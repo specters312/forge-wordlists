@@ -1,0 +1,4 @@
+/wp-admin/admin-ajax.php
+/cdn-cgi/rum
+/wp-json/ws-form/v1/form/stat/add-view/
+/wp-json/complianz/v1/banner

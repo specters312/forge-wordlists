@@ -1,0 +1,10 @@
+/wp-admin/admin-ajax.php
+/lib/minigalnano/createthumb.php
+/index.php
+/wp-content/plugins/litespeed-cache/guest.vary.php
+/template/simple-news/timthumb.php
+/theme_asset/desa-batuah-u26-09
+/index.php/index/$$$call$$$/page/page/css
+/_vercel/image
+/index.php/home/$$$call$$$/page/page/css
+/z0f76a1d14fd21a8fb5fd0d03e0fdc3d3cedae52f

@@ -1,0 +1,4 @@
+/index.php
+/cdn-cgi/rum
+/wp-json/wc/store/v1/products
+/module/productcomments/CommentGrade

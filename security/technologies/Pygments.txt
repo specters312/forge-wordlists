@@ -1,0 +1,5 @@
+/en/latest/
+/_/api/v2/analytics/
+/_/addons/
+/cdn-cgi/rum
+/en/stable/

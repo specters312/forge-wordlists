@@ -1,0 +1,3 @@
+/wp-admin/admin-ajax.php
+/wp-content/themes/cocoon-master/lib/analytics/access.php
+/wp-json/wordpress-popular-posts/v1/popular-posts

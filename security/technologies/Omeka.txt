@@ -1,0 +1,3 @@
+/ms/csp-reports/api/violations/create
+/matomo.php
+/cdn-cgi/rum

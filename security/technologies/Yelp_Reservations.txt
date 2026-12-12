@@ -1,0 +1,4 @@
+/api/census/render-batch
+/_static/
+/cdn-cgi/rum
+/reservations

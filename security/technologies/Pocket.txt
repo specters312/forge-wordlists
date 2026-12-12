@@ -1,0 +1,17 @@
+/wp-admin/admin-ajax.php
+/wp-content/uploads/fbrfg/site.webmanifest
+/wp/wp-admin/admin-ajax.php
+/index.php
+/wp-content/themes/anti-aging-god/iwf/vendors/timthumb.php
+/script.php
+/track.php
+/counter.php
+/wp-content/themes/cocoon-master/lib/analytics/access.php
+/vi/load.php
+/cdn-cgi/rum
+/wp-json/wordpress-popular-posts/v2/widget
+/wp-json/wordpress-popular-posts/v1/popular-posts
+/mod_pagespeed_beacon/
+/contact/
+/wp-json/wp-statistics/v2/hit
+/track

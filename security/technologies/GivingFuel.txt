@@ -1,0 +1,9 @@
+/api/census/render-batch
+/wp-admin/admin-ajax.php
+/_api/v1/access-tokens
+/airo-media.json
+/services/adaptive_components.ashx
+/_static/
+/cdn-cgi/rum
+/.netlify/images
+/s/sfsites/aura

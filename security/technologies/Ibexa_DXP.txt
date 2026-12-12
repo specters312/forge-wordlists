@@ -1,0 +1,5 @@
+/manifest.json
+/translations
+/decouvrir
+/js/routing
+/bundles/app/images/kverneland/favicon/site.webmanifest

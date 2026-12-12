@@ -1,0 +1,16 @@
+/API/MVC/Dx1ShowroomAlgolia/Showroom/GetAlgoliaData
+/DesktopModules/Dominion/SEOContent/API/SEOContent/GetSeoWithUrl
+/API/TanLDVideoPlaylist/YoutubeVimeo/GetYoutubeVideo
+/desktopmodules/dx1brppromotion/api/module/getpromotions
+/desktopmodules/dx1polarisfeatured/api/module/GetWebSellableImages
+/API/MVC/Dx1ShowroomAlgolia/Showroom/GetSearchApiKey
+/desktopmodules/dominion/api/portalsettings/GetBrpOverlaySmartSiteSettings
+/desktopmodules/dx1brpinventory/api/module/GetWebSellableImages
+/desktopmodules/dx1brpinventory/api/module/getWebSellableItems
+/Financing
+/Inventory/All-Inventory-In-Stock
+/About/Location-Hours
+/Directions
+/Polaris/Polaris-Off-Road
+/ScriptResource.axd
+/WebResource.axd

@@ -1,0 +1,13 @@
+/api/kd-gdpr-cc
+/api/pwa/manifest
+/manifest.json
+/matomo.php
+/_Resources/Static/Packages/Servicebund.ServicebundDe/Favicons/manifest.json
+/hype
+/stampede/svgsprite
+/cdn-cgi/rum
+/csp-violation-report
+/en
+/de
+/cdn-cgi/speculation
+/site.webmanifest

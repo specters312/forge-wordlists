@@ -1,0 +1,9 @@
+/css/csspacker.jsp
+/js/jspacker.jsp
+/js/jalios/core/jalios-i18n-js.jsp
+/js/jalios/core/jalios-properties-js.jsp
+/plugins/JTranslatePlugin/jsp/translationContentTemplate.jsp
+/matomo.php
+/cms/c_6986/en/accueil-general
+/cms/c_7352427/en/accueil-general
+/plugins/CHUPlugin/assets/favicon/site.webmanifest

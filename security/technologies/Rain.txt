@@ -1,0 +1,13 @@
+/c/components/featured-product-categories.php
+/c/components/newproducts.php
+/c/components/onsale.php
+/c/components/topsellers.php
+/c/controls/range-slider/range-slider.template.html
+/c/js/website-facets/webSiteFacetsTemplate.html
+/contact-us.htm
+/index.htm
+/shop.htm
+/classes.htm
+/contact.htm
+/module/events.htm
+/shop-online.htm

@@ -1,0 +1,4 @@
+/swfiles/lib/privacycookie.php
+/contact/
+/404/
+/nl/home/

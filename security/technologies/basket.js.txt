@@ -1,0 +1,11 @@
+/piwik/piwik/piwik.php
+/_binalia/custom/medland/modules/Web2020/downloadPicture.php
+/__app__/controller.php
+/manifest.cfm
+/cms/images
+/eucookielaw
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/rum
+/gtag/js
+/leistungen/
+/_assets/f44580bd4e41956b76fbcd89cd0a4dc1/Images/favicon/site.webmanifest

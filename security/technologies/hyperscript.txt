@@ -1,0 +1,17 @@
+/login
+/manifest.json
+/cdn-cgi/rum
+/Home/HeaderCardPanel
+/Home/HeaderCardPanelLngs
+/MainPageCategory/GetActiveCategories
+/thumb
+/cart/contents
+/cdn-cgi/speculation
+/combo/
+/index
+/landing/index
+/.well-known/shopify/monorail/unstable/produce_batch
+/Stadium/Index
+/vendor/custom.4a0ba46ee0b6b964b44b2909b64ccbd5._hs
+/assets/favicons/site.webmanifest
+/site.webmanifest

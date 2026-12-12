@@ -1,0 +1,14 @@
+/graphql
+/api/56f41205-91c1-454e-a44c-5ecb0690fe4a/graphql
+/manifest.json
+/assets/manifest.json
+/venia-static/manifest.json
+/cdn-cgi/rum
+/g/collect
+/img/resize/309
+/metrics/ga/g/c
+/metrics/gs/ccm/collect
+/null
+/gtag/js
+/metrics/
+/_/service_worker/6al0/sw_iframe.html

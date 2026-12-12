@@ -1,0 +1,14 @@
+/api/alerts/banner/published_website_entity_for_page
+/api/alerts/v2/overlay/published_website_entity_for_page
+/alerts.drawerLogin.json
+/alerts.alertsList.json
+/alerts.callMeBack.json
+/promos.promosDetails.json
+/alerts.popup.json
+/c99a4269-161c-4242-a3f0-28d44fa6ce24
+/id
+/g/collect
+/en/
+/en/for-responsible-living/
+/ot-reservations/
+/search/costa_en_BZ/cruisesearch

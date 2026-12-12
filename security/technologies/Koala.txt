@@ -1,0 +1,16 @@
+/api/experiments
+/api/organization/preAuthData
+/api/ddMetric
+/auth/login
+/api/checkAuth
+/api/logout
+/api/organization/themeImages
+/api/user
+/auth/resetPassword
+/runtimeManifest.json
+/_next/image
+/v2/p
+/cdn-cgi/rum
+/pricing
+/contact
+/demo

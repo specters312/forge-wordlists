@@ -1,0 +1,10 @@
+/core/getapi.php
+/manifest.json
+/_/set_cookie
+/g/collect
+/_next/image
+/combo/
+/restauration
+/tourisme
+/o/js_resolve_modules
+/_/service_worker/6al0/sw_iframe.html

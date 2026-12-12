@@ -1,0 +1,7 @@
+/wp-admin/admin-ajax.php
+/manifest.json
+/_static/
+/cdn-cgi/rum
+/livewire-c4e8d5dc/update
+/wp-json/wp-statistics/v2/hit
+/.well-known/shopify/monorail/unstable/produce_batch

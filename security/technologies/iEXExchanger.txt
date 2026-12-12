@@ -1,0 +1,4 @@
+/backend-api/client-api/v1/tech
+/backend-api/client-api/v1/ping
+/backend-api/client-api/v1/home-components
+/en/

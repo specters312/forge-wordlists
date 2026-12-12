@@ -1,0 +1,9 @@
+/api/collect
+/api/unstable/graphql.json
+/wp-admin/admin-ajax.php
+/cart.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/.well-known/shopify/fec/produce
+/shopify_pay/accelerated_checkout
+/images
+/rb_bf46018rpv

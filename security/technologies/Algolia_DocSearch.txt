@@ -1,0 +1,14 @@
+/page-data/index/page-data.json
+/page-data/community/support.html/page-data.json
+/page-data/languages/page-data.json
+/page-data/tutorial/tutorial.html/page-data.json
+/page-data/versions/page-data.json
+/page-data/app-data.json
+/page-data/docs/getting-started.html/page-data.json
+/manifest.json
+/page-data/blog/page-data.json
+/page-data/docs/add-react-to-a-website.html/page-data.json
+/page-data/docs/cdn-links.html/page-data.json
+/page-data/docs/create-a-new-react-app.html/page-data.json
+/cdn-cgi/rum
+/manifest.webmanifest

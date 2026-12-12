@@ -1,0 +1,4 @@
+/log-report-uri/reportOnly
+/g/collect
+/_Incapsula_Resource
+/analytics

@@ -1,0 +1,17 @@
+/CmsSiteManager/callback.aspx
+/api/CspReportHandler.ashx
+/graphql
+/wp-admin/admin-ajax.php
+/CMSPages/GetResource.ashx
+/CmsPages/GetResource.ashx
+/CMSMessages/Error.aspx
+/floor-plans.aspx
+/Floor-plans.aspx
+/Contact.aspx
+/Floor-Plans.aspx
+/contact.aspx
+/Amenities.aspx
+/home
+/undefined
+/ScriptResource.axd
+/WebResource.axd

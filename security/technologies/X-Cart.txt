@@ -1,0 +1,12 @@
+/adaptive.php
+/image.php
+/store/image.php
+/home.php
+/skin/reboot/custom/glossary/glossary.json
+/get_block.php
+/shop/image.php
+/antibot_image.php
+/cdn-cgi/rum
+/cdn-cgi/speculation
+/store/
+/_/set_cookie

@@ -1,0 +1,16 @@
+/api/setting/theme
+/wp-admin/admin-ajax.php
+/login
+/manifest.json
+/index.php
+/showCtsImageCash.php
+/cmsdesigner/viewimg.php
+/cdn-cgi/rum
+/.well-known/shopify/monorail/unstable/produce_batch
+/_Incapsula_Resource
+/_next/image
+/g/collect
+/frontpage
+/image-main
+/flexpaper/view
+/site.webmanifest

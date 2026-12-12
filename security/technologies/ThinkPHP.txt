@@ -1,0 +1,14 @@
+/Yongsylogin/Ext/closeWeb.html
+/index.php
+/img.php
+/image.php
+/ip/ip.php
+/cart/getItemNum
+/cdn-cgi/rum
+/csp-report-endpoint
+/Ajaxtrade/get_market_one
+/KFSchatMessage/getChatList
+/Home/Tpl/default/Public/css/css
+/cdn-cgi/speculation
+/common/verify.html
+/Cn/Verifyip/judgeWeb.html

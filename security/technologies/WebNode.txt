@@ -1,0 +1,16 @@
+/servers/usot/
+/en/
+/kontakt/
+/cart/
+/contact/
+/cdn-cgi/rum
+/novinky/
+/en-us/
+/kapcsolat/
+/o-nas/
+/sluzby/
+/fotogalerie/
+/yhteystiedot/
+/sobre-nosotros/
+/szolgaltatasok/
+/menu/

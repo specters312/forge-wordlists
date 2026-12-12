@@ -1,0 +1,14 @@
+/wp-admin/admin-ajax.php
+/wp-json/custom/v1/generate-tcf-config
+/wp-content/uploads/fbrfg/site.webmanifest
+/cdn-cgi/rum
+/lodeljason
+/wp-json/pys-facebook/v1/event
+/wp-json/pum/v1/analytics/
+/wp-json/iawp/search
+/wp-json/sliderrevolution/sliders/1
+/wp-json/wp-statistics/v2/hit
+/contact/
+/wp-json/custom/v1/get-vendor-list
+/_/set_cookie
+/cdn-cgi/speculation

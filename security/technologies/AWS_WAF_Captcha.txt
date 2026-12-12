@@ -1,0 +1,8 @@
+/login/rewards
+/login
+/api/manifest
+/theme/images/webIcon
+/_next/image
+/theme/images/appIcon
+/theme/images/appIconForeground
+/theme/images/webSplitLayoutBanner

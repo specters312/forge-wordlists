@@ -1,0 +1,11 @@
+/login
+/kw/akademik_kadro_foto.php
+/recursos/agent.php
+/images/app-icons/manifest.json
+/custom/src/announcements.html
+/src/_includes/hero-section.html
+/src/_includes/home-main.html
+/src/_includes/site-footer.html
+/src/_includes/site-header.html
+/src/_includes/system-status.html
+/src/_includes/welcome-block.html

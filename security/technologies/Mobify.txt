@@ -1,0 +1,5 @@
+/controls/login/sts.ashx
+/exec/front/manage/async
+/ind-script/optimizer.php
+/ScriptResource.axd
+/WebResource.axd

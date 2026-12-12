@@ -1,0 +1,17 @@
+/inc/class/v_code.class.php
+/app/Request.php
+/action/request-handle
+/action/analytics-inquiry-view
+/products/
+/action/action/operation-show
+/pages/contact-us
+/cdn-cgi/rum
+/action/ajax-pixel-code
+/action/cart/get-freight-estimate
+/action/operation-show
+/ajax/requestHandle.html
+/ajax/request-handle.html
+/ajax/review_list.html
+/ajax/goods_detail_pic.html
+/ajax/get_review_flow_list.html
+/ajax/request_prod_attr.html

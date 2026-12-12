@@ -1,0 +1,11 @@
+/wp-admin/admin-ajax.php
+/manifest.json
+/_next/image
+/cdn-cgi/rum
+/cdn-cgi/speculation
+/livewire/update
+/_next/image/
+/resize/
+/stat
+/manifest.webmanifest
+/site.webmanifest

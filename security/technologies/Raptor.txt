@@ -1,0 +1,8 @@
+/wp-admin/admin-ajax.php
+/Admin/Public/GetImage.ashx
+/wp-content/plugins/cs-algolia-search/algolia-proxy.php
+/.well-known/shopify/monorail/unstable/produce_batch
+/gtag/js
+/cdn-cgi/rum
+/7p4vepyrwypf
+/jsTag

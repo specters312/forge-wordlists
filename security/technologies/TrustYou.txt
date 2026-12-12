@@ -1,0 +1,12 @@
+/api/accesslog
+/wp-admin/admin-ajax.php
+/addons/phpThump/phpThumb.php
+/index.php
+/en/Hotels/HotelsListItemPhotosPartial
+/en/
+/en
+/cdn-cgi/rum
+/g/collect
+/fr/Hotels/HotelsListItemPhotosPartial
+/site.webmanifest
+/ScriptResource.axd

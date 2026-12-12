@@ -1,0 +1,17 @@
+/wp-admin/admin-ajax.php
+/contact
+/about
+/services
+/cdn-cgi/rum
+/portfolio
+/blog
+/blog/
+/wp-json/kh/v1/booking
+/shop
+/home
+/v1/lst/gusid
+/contact-us
+/inquire
+/weddings
+/events
+/book

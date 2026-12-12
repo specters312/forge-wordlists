@@ -1,0 +1,5 @@
+/wp-admin/admin-ajax.php
+/wp-content/plugins/wordpress-gallery-plugin/timthumb.php
+/cdn-cgi/rum
+/wp-json/wp-statistics/v2/hit
+/wp-json/shariff/v1/share_counts

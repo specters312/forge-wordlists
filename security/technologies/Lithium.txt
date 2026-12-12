@@ -1,0 +1,10 @@
+/t5/s/api/2.1/graphql
+/sonyeu1/api/2.0/search
+/sonyeu1/api/2.0/ui/lang/ng-common
+/t5/custom/page/page-id/SsoRedirect
+/sonyeu1/api/2.0/ui/lang/ng-community
+/api/auth/token
+/api/redirect
+/t5/s/api/2.1/status/ping
+/t5/custom/page/page-id/custom-view-all-posts
+/t5/en/ct-p/en

@@ -1,0 +1,13 @@
+/game-library-api/getGamesInternalByIdMarketAndDevice.json
+/login-api/configuration
+/feeder-rest-api/game/mostPopular2.json
+/gamelistservice-rest-api/games/gamelist.json
+/kwp-config
+/feeder-rest-api/jackpot/currentJackpots.json
+/api/liveedit/enable
+/tp2
+/_static/
+/eum-collector/events
+/session-tracking/rest/secure/clientSync
+/kwp-lambda-service/lambda/broadcast-message.message
+/kwp-lambda-service/lambda/unsupported-browser.baseline

@@ -1,0 +1,3 @@
+/_api/json/v1/default/
+/cdn-cgi/rum
+/_Incapsula_Resource

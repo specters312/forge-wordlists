@@ -1,0 +1,7 @@
+/graphql
+/wp-admin/admin-ajax.php
+/cdn-cgi/rum
+/wp-json/wc/store/v1/cart
+/customer/section/load/
+/p
+/bld7/ag/g/c

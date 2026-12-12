@@ -1,0 +1,6 @@
+/api/stats
+/_hd/csrf
+/analytics/track
+/.well-known/shopify/monorail/unstable/produce_batch
+/l/en
+/_nuxt/images/market/default-yoopies/meta/site.webmanifest

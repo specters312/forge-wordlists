@@ -1,0 +1,11 @@
+/wp-admin/admin-ajax.php
+/timthumb/timthumb.php
+/wp-content/plugins/matomo/app/matomo.php
+/wp-content/plugins/burst-statistics/endpoint.php
+/health-information/appointments/
+/health-information/
+/cdn-cgi/rum
+/practice-information/appointments/
+/appointments/
+/_jb_static/
+/_static/

@@ -1,0 +1,8 @@
+/api/collect
+/apps/ssw/storefront-api/v3/nudges/getLastNudgeWithoutView
+/index.php
+/manifest.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/apps/ssw/events-collector-lambda/events/storefront
+/cdn-cgi/rum
+/search

@@ -1,0 +1,5 @@
+/backend/admin/frontend/web/index.php/template/cms-spaces
+/manifest.json
+/cdn-cgi/rum
+/mod_pagespeed_beacon
+/ScriptResource.axd

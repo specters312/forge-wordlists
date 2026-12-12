@@ -1,0 +1,12 @@
+/forapi/phplib/mthumb/mthumb.php
+/api/csrf-challenge
+/authorize
+/login
+/wp-admin/admin-ajax.php
+/_Incapsula_Resource
+/sign-up
+/other/mg2Tracking/
+/v1/hub/Translations/GetAllTranslations
+/address/getStates/US
+/baker
+/usernamepassword/challenge

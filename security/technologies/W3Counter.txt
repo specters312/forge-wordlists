@@ -1,0 +1,8 @@
+/cropw.php
+/thumb.php
+/wp-content/themes/vadihaberv3/inc/class/hisseler.php
+/wp-content/themes/mimbo/scripts/timthumb.php
+/cdn-cgi/rum
+/.well-known/shopify/monorail/unstable/produce_batch
+/.well-known/shopify/fec/produce
+/live/dhamma_low/playlist.m3u8

@@ -1,0 +1,10 @@
+/action/handsome-meting-api
+/joe/api
+/usr/themes/photograph/gallery-preview.php
+/usr/themes/Mirages/js/7.10.0/OwO.json
+/usr/themes/V3/favicon-proxy.php
+/usr/themes/Mirana/timthumb.php
+/usr/themes/handsome/usr/OwO.json
+/cdn-cgi/rum
+/cdn-cgi/speculation
+/index.php/action/zibtype-core

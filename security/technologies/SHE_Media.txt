@@ -1,0 +1,12 @@
+/api/honeypot/v1/feed
+/api/cyclone-comment-counts
+/wp-admin/admin-ajax.php
+/api
+/api/census/render-batch
+/w/load.php
+/_static/
+/cdn-cgi/rum
+/baker
+/_jb_static/
+/_next/image
+/cdn-cgi/speculation

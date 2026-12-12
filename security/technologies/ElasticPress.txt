@@ -1,0 +1,12 @@
+/wp-admin/admin-ajax.php
+/wp-content/plugins/elders-real-estate/ajax/chat/nonce.php
+/www/delivery/lg.php
+/_static/
+/cdn-cgi/rum
+/wp-json/complianz/v1/banner
+/actualites/
+/ee/va6/v1/interact
+/id
+/baker
+/cdn-cgi/speculation
+/site.webmanifest

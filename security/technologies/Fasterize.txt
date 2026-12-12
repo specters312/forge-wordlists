@@ -1,0 +1,14 @@
+/LoadMiniShopCart
+/jsdatabotmanager
+/fstrz/r/stats-scw-prod01.fzcdn.net/newsession
+/swatches/ajax/media/
+/MiniShopCartDisplayView
+/_/set_cookie
+/g/collect
+/_next/image
+/EspotCarouselView
+/on/demandware.store/Sites-nars_de-Site/de_DE/Bambuser-Product
+/intake/v2/rum/events
+/on/demandware.store/Sites-nars_be-Site/fr_BE/CQRecomm-Start
+/on/demandware.store/Sites-nars_it-Site/it_IT/CQRecomm-Start
+/_/service_worker/6al0/sw_iframe.html

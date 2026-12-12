@@ -1,0 +1,3 @@
+/api.php
+/cdn-cgi/rum
+/new-here/

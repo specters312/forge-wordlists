@@ -1,0 +1,16 @@
+/api/trackcdn/safe
+/api/v1/@apostrophecms/oembed/query
+/api/v1/@apostrophecms-pro/palette/stylesheet
+/favicon/manifest.json
+/g/collect
+/careers-home
+/cdn-cgi/rum
+/modules/apostrophe-assets/workflow-default-stylesheet
+/f3x5rC3rpOzycnH/
+/status-log
+/modules/b2b-marketing-tyre-pages/criteria
+/modules/apostrophe-global/palette-styles
+/modules/@dgad/kameleoon/kameleoon-iframe
+/_Incapsula_Resource
+/_/set_cookie
+/_/service_worker/6al0/sw_iframe.html

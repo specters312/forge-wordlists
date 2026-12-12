@@ -1,0 +1,12 @@
+/graphql
+/api/graphql
+/-/media/images/products/generic_bundle.ashx
+/-/media/images/products/generic_winebottle.ashx
+/-/media/images/products/generic_spiritbottle.ashx
+/-/media/images/products/generic_sparkling.ashx
+/_Incapsula_Resource
+/_next/image
+/g/collect
+/dynamic-product/search
+/customer/section/load/
+/_/service_worker/6al0/sw_iframe.html

@@ -1,0 +1,3 @@
+/login
+/getDeviceCount
+/_dash-update-component

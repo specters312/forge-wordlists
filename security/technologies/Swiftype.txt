@@ -1,0 +1,17 @@
+/wp-admin/admin-ajax.php
+/app/module/cookiesettings/getcookiesettingshtml
+/accounts.webSdkBootstrap
+/api/graphql/us
+/libs/granite/csrf/token.json
+/wp-content/plugins/justified-image-grid/timthumb.php
+/wp-content/themes/campbell/assets/favicons/manifest.json
+/bin/astra/search
+/g/collect
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/rum
+/_Incapsula_Resource
+/_/set_cookie
+/_/service_worker/6al0/sw_iframe.html
+/wp-content/themes/cesi-2022/img/favicon/site.webmanifest
+/ScriptResource.axd
+/WebResource.axd

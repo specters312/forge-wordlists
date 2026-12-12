@@ -1,0 +1,9 @@
+/wp-admin/admin-ajax.php
+/ImageGen.ashx
+/cdn-cgi/rum
+/_next/image
+/contact-us/
+/contact/
+/contact
+/contact-us
+/site.webmanifest

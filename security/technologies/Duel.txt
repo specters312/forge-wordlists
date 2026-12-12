@@ -1,0 +1,17 @@
+/api/collect
+/account/client-refresh
+/api/unstable/graphql.json
+/graphql
+/account/offline
+/api/2026-07/graphql.json
+/services/login_with_shop/authorize
+/account
+/account/login
+/account/reset-password
+/cart.json
+/browsing_context_suggestions.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/.well-known/shopify/fec/produce
+/g/collect
+/shopify_pay/accelerated_checkout
+/cdn-cgi/rum

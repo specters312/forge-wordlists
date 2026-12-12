@@ -1,0 +1,17 @@
+/logo.php
+/index.php
+/file.php
+/check-logout.php
+/view.php
+/load.php
+/scp/logo.php
+/open.php
+/ajax.php/i18n/es_ES/js
+/cdn-cgi/rum
+/ajax.php/i18n/es_MX/js
+/csp_report
+/cdn-cgi/speculation
+/ajax.php/i18n/en_GB/js
+/ajax.php/i18n/es_AR/js
+/ajax.php/i18n/it/js
+/ajax.php/i18n/pt_BR/js

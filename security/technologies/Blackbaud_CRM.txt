@@ -1,0 +1,8 @@
+/WebApi/Payment/SaveError
+/site/CRTeamraiserAPI
+/site/XFrameViolation
+/site/PageServer
+/ScriptResource.axd
+/view.image
+/WebResource.axd
+/document.doc

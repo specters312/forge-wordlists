@@ -1,0 +1,6 @@
+/account/login
+/client-ip.json
+/apps/rating/products/reviews
+/collections/all
+/apps/recently-view/products
+/cart

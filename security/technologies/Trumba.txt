@@ -1,0 +1,9 @@
+/wp-admin/admin-ajax.php
+/s.aspx
+/et.aspx
+/shared-assets/feed/proxy.php
+/_Incapsula_Resource
+/ping
+/cdn-cgi/rum
+/static/UW-Alert-Banner/alert/
+/ScriptResource.axd

@@ -1,0 +1,14 @@
+/dp-plugin/config/
+/searchpro-plugin/config/
+/wa-data/public/shop/plugins/ordercall/json/config.json
+/shop/captcha.php
+/mailer/captcha.php
+/shop_cityselect/set_city
+/shop_cityselect/show_notifier
+/shop_cityselect/dadata/detectAddressByIp
+/dp-plugin/calculate/
+/ecommerce_prepare_data/products_list/
+/plugin-delay/
+/autobadge/update/
+/ecommerce_prepare_data/sku_detail/
+/site.webmanifest

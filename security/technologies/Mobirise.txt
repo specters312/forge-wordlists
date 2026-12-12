@@ -1,0 +1,6 @@
+/index.php
+/manifest.json
+/cdn-cgi/rum
+/index.html
+/hotelal.html
+/WebResource.axd

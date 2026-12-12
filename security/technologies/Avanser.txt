@@ -1,0 +1,12 @@
+/wp-admin/admin-ajax.php
+/api/census/render-batch
+/api/collect
+/wp-content/plugins/pdfjs-viewer-shortcode/pdfjs/web/viewer.php
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/rum
+/_next/image
+/contact
+/contact-us/
+/contact/
+/.well-known/shopify/fec/produce
+/wp-json/pys-facebook/v1/event

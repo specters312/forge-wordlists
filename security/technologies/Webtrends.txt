@@ -1,0 +1,10 @@
+/content/global/favicon/manifest.json
+/_Incapsula_Resource
+/fft-thinglady-Skreepe-him-Thee-in-their-here-but
+/_next/image
+/TSPD/
+/Ticket/GetBranchQueueList
+/combo/
+/m2/aaanortheast/mbox/json
+/ScriptResource.axd
+/WebResource.axd

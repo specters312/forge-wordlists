@@ -1,0 +1,7 @@
+/wp-admin/admin-ajax.php
+/wp-content/uploads/fbrfg/site.webmanifest
+/wp-content/webpc-passthru.php
+/wp-content/plugins/burst-statistics/endpoint.php
+/cdn-cgi/rum
+/wp-json/wp-statistics/v2/hit
+/wp-content/themes/virtue/assets/css/skins/

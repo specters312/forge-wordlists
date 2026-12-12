@@ -1,0 +1,10 @@
+/Abp/ApplicationConfigurationScript
+/Account/Login
+/Account/ForgotPassword
+/Abp/ServiceProxyScript
+/Abp/ApplicationLocalizationScript
+/cdn-cgi/rum
+/Error
+/cms-kit/global-resources/style
+/cms-kit/global-resources/script
+/images/favicon/site.webmanifest

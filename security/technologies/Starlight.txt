@@ -1,0 +1,12 @@
+/cdn-cgi/rum
+/.netlify/images
+/cdn-cgi/speculation
+/dd/metrics
+/docs/
+/en/
+/getting-started/
+/_vercel/insights/view
+/e/
+/docs
+/site.webmanifest
+/manifest.webmanifest

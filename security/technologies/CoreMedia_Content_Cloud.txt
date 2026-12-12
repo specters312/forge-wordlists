@@ -1,0 +1,8 @@
+/identity/v1/config
+/identity/v1/config/consents
+/oauth/authorize
+/manifest.json
+/cdn-cgi/rum
+/_Incapsula_Resource
+/csp_report
+/g/collect

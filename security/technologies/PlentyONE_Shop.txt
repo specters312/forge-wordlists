@@ -1,0 +1,7 @@
+/_nuxt/builds/latest.json
+/_nuxt-plenty/editor/fonts.json
+/plentysystems/getSession
+/offline
+/offline/
+/plentysystems/getFacet
+/manifest.webmanifest

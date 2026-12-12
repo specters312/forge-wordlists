@@ -1,0 +1,12 @@
+/wp-admin/admin-ajax.php
+/api/census/render-batch
+/cdn-cgi/rum
+/wp-json/cleantalk-antispam/v1/alt_sessions
+/wp-json/aios-honeyblocker/v1/token
+/homes-for-sale-search/
+/contact/
+/communities/
+/wp-json/aios-optimize/v1/retrieve-and-update
+/wp-json/nggpro/v1/cart/items
+/wp-json/contact-form-7/v1/contact-forms/5/feedback/schema
+/_csp-report/thejamesmorganteam.com

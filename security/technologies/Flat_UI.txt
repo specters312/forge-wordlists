@@ -1,0 +1,10 @@
+/wp-admin/admin-ajax.php
+/7ddbafdc-ee33-46fb-968a-3011e2a0a825/b2c_1a_2_signuporsignin/v2.0/.well-known/openid-configuration
+/7ddbafdc-ee33-46fb-968a-3011e2a0a825/b2c_1a_2_signuporsignin/oauth2/v2.0/authorize
+/api/v2/bridge/session_id_fetch
+/thumbs.php
+/templates/rosasidan_pink/image.php
+/cdn-cgi/rum
+/azure_redirect
+/checkout-popup/
+/WebResource.axd

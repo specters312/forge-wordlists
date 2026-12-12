@@ -1,0 +1,4 @@
+/provinciaspa/webservice/getThumb.jsp
+/gazzettadelmezzogiorno/webservice/getThumb.jsp
+/vnp/webservice/getThumb.jsp
+/cdn-cgi/rum

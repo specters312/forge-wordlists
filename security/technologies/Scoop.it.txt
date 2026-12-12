@@ -1,0 +1,5 @@
+/wp-admin/admin-ajax.php
+/cms_vign.php
+/_static/
+/b/stats
+/cdn-cgi/rum

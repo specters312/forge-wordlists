@@ -1,0 +1,8 @@
+/WorkArea/FrameworkUI/js/ektron.javascript.ashx
+/WorkArea/FrameworkUI/css/ektron.stylesheet.ashx
+/Layouts/version.xml
+/TSPD/
+/rb_bf41073cvk
+/ScriptResource.axd
+/WebResource.axd
+/product.img

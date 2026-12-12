@@ -1,0 +1,12 @@
+/graphql
+/api/getOfferCars
+/manifest.json
+/_next/image
+/8yt2/
+/rest/V1/json-widget
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/rum
+/_next/image/
+/8yt2/ag/g/c
+/boo3/g/measurement/conversion
+/cms/v1/content

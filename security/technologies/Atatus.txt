@@ -1,0 +1,11 @@
+/custom/sds.php
+/index.php
+/_next/image
+/g/collect
+/cdn-cgi/rum
+/_next/image/
+/partials/directives/cookieMessageView.html
+/partials/template_1.3/slide_in_nav_search_1.html
+/partials/template_1.3/search_options_panel.html
+/partials/template_1.3/slide_in_nav_1.html
+/partials/template_1.3/header2.html

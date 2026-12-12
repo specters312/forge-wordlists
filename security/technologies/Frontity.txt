@@ -1,0 +1,7 @@
+/wp-json/wp/v2/widgets
+/wp-json/wp/v2/posts
+/wp-json/wp/v2/pages
+/wp-json/wp/v2/categories
+/wp-json/wp/v2/fotogallery
+/wp-json/wp/v2/banner
+/favicon/site.webmanifest

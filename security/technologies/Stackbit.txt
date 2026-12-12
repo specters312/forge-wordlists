@@ -1,0 +1,8 @@
+/api/user-ip
+/_payload.json
+/index.txt
+/g/collect
+/_/set_cookie
+/analytics/_/set_cookie
+/analytics/g/collect
+/_/service_worker/6al0/sw_iframe.html

@@ -1,0 +1,5 @@
+/getlogin.ajx
+/subcat.ajx
+/getcurrencyid.ajx
+/getlanguage.ajx
+/getmessage.ajx

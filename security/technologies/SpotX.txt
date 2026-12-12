@@ -1,0 +1,10 @@
+/tncms/csrf/token/
+/tncms/dmp/segment_audiences/
+/tncms/messaging/manifest/
+/tncms/messaging/service-worker/
+/baker
+/tncms/access/rules/
+/tncms/access/user/
+/tncms/tracking/business/block/
+/tncms/access/meter/
+/tncms/tracking/classifieds/featured/

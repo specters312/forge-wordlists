@@ -1,0 +1,17 @@
+/services/api/json/1.4.0/
+/tncms/csrf/token/
+/tncms/dmp/segment_audiences/
+/tncms/search/mlt/
+/_services/v1/client_ip_info/
+/tncms/tracking/bannerad/impressions/
+/tncms/access/rules/
+/tncms/access/user/
+/tncms/search/recommend/
+/tncms/messaging/manifest/
+/tncms/messaging/service-worker/
+/tncms/access/meter/
+/tncms/tracking/classifieds/featured/
+/baker
+/tncms/tracking/business/block/
+/tncms/subscription/check_ip/
+/id

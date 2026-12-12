@@ -1,0 +1,15 @@
+/admin/ImageHandler.ashx
+/.within.website/x/cmd/anubis/api/pass-challenge
+/wp-admin/admin-ajax.php
+/api/census/render-batch
+/_api/v1/access-tokens
+/_api/blog-settings-service/v2/blog-settings
+/_api/blog-frontend-adapter-public/v2/post-feed-page-metadata
+/.within.website/x/cmd/anubis/static/locales/en.json
+/cdn-cgi/rum
+/.within.website/
+/civicrm/file/imagefile
+/_static/
+/.well-known/shopify/monorail/unstable/produce_batch
+/Default.aspx/LoadDefaultPage_DataSectionHTML
+/civicrm/contact/imagefile

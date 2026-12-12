@@ -1,0 +1,3 @@
+/aplicacion.php
+/manifest.json
+/traffic/collect

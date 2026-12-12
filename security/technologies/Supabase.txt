@@ -1,0 +1,12 @@
+/_nuxt/builds/latest.json
+/api/i18n/bundle
+/login
+/api/products/image
+/_payload.json
+/offline-lite/manifest.json
+/_vercel/image
+/cdn-cgi/rum
+/.netlify/images
+/_vercel/insights/view
+/manifest.webmanifest
+/site.webmanifest

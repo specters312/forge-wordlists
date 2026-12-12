@@ -1,0 +1,12 @@
+/sso/status
+/frs-api/classyql
+/frs-api/csrf-token
+/frs-api/i18n/default-locale
+/frs-api/me
+/api/stripe-publishable-key
+/api/studio-renderer/client-headers-data
+/api/studio-renderer/currency
+/api/studio-renderer/currency/convertible
+/api/studio-renderer/intelligent-ask-amount
+/_next/image
+/cdn-cgi/rum

@@ -1,0 +1,17 @@
+/assets/config.json
+/assets/configuration.json
+/configuration.json
+/o/js_bundle_config
+/assets/images/favicon/manifest.json
+/manifest.json
+/o/frontend-js-web/barebone.jsp
+/o/frontend-js-web/liferay/available_languages.jsp
+/public/locales/languages_fr.json
+/combo/
+/combo
+/cdn-cgi/rum
+/wps/relay/GCSGAME_gameList
+/image/layout_set_logo
+/o/js_loader_modules
+/_next/image
+/wps/relay/CCSFE_getListAnnouncements

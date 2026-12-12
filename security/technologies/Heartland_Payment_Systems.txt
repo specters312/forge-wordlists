@@ -1,0 +1,13 @@
+/api/resorts-details
+/api/weather-locations
+/api/v1/categories
+/api/v1/customers/current
+/api/v1/site/AccountNavigationItems
+/setup
+/itemStock
+/initial_data
+/cart
+/telemetry/event/create
+/cdn-cgi/rum
+/locations
+/location

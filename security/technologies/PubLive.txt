@@ -1,0 +1,4 @@
+/manifest.json
+/get_right_posts
+/get_footer_data
+/get_static_pages

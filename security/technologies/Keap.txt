@@ -1,0 +1,13 @@
+/wp-admin/admin-ajax.php
+/api/collect
+/api/census/render-batch
+/cart.json
+/cdn-cgi/rum
+/.well-known/shopify/monorail/unstable/produce_batch
+/wp-json/pys-facebook/v1/event
+/cdn-cgi/speculation
+/v1/lst/gusid
+/wp-json/pum/v1/analytics/
+/.well-known/shopify/fec/produce
+/contact-us/
+/site.webmanifest

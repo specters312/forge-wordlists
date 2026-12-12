@@ -1,0 +1,5 @@
+/src/Frontend/Cache/Locale/nl.json
+/src/Frontend/Cache/Locale/en.json
+/nl
+/en
+/site.webmanifest

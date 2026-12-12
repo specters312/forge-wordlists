@@ -1,0 +1,3 @@
+/login
+/login/canvas
+/web-app-manifest/manifest.json

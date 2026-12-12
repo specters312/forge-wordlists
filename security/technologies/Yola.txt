@@ -1,0 +1,2 @@
+/api/v2/help_center/articles.json
+/cdn-cgi/rum

@@ -1,0 +1,8 @@
+/api/user-image/
+/manifest.json
+/cdn-cgi/rum
+/_next/image
+/_blazor
+/docs
+/manifest.webmanifest
+/site.webmanifest

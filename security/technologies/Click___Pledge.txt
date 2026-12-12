@@ -1,0 +1,5 @@
+/api/census/render-batch
+/graphql
+/wp-admin/admin-ajax.php
+/_api/v1/access-tokens
+/cdn-cgi/rum

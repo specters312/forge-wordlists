@@ -1,0 +1,9 @@
+/login
+/api/method/frappe_s3_attachment.controller.generate_file
+/socket.io/
+/cdn-cgi/rum
+/all-products
+/__kuck/csp-report/public-v1
+/contact
+/cdn-cgi/speculation
+/assets/blog/css/blog.scss

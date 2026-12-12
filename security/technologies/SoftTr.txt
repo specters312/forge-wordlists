@@ -1,0 +1,5 @@
+/controller/ActionController.php
+/securimage/securimage_show.php
+/index.php
+/cdn-cgi/rum
+/cdn-cgi/speculation

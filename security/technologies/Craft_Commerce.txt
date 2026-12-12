@@ -1,0 +1,17 @@
+/api/css
+/index.php
+/manifest.json
+/cdn-cgi/rum
+/en-ca/actions/project-module/commerce/product-price
+/g/collect
+/actions/commerce/cart/get-cart
+/actions/blitz/csrf/token
+/actions/blitz/csrf/json
+/online-training-courses/101-grunnleggende-sikkerhetskurs-gsk-offshore-training
+/actions/queue/run
+/site.webmanifest
+/assets/favicon/site.webmanifest
+/dist/favicons-petrus/site.manifest
+/favicons/site.webmanifest
+/_/service_worker/6al0/sw_iframe.html
+/favicon/site.webmanifest

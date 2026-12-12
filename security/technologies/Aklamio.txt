@@ -1,0 +1,8 @@
+/webruntime/api/services/data/v68.0/connect/sites/0DMHp000000XJ2AOAW/cms/delivery/contents
+/analytics
+/bff/web/pim/v1/get-countries
+/bff/web/cms/category/v3/footer
+/bff/web/cms/category/v3/header
+/bff/web/cms/template/v3/9a724347-6be0-4468-af23-dc24049cdca2
+/bff/web/cms/template/v3/b3b0b3ac-5905-4950-9795-98adfce36f65
+/id

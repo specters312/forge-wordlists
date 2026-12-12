@@ -1,0 +1,15 @@
+/wp-admin/admin-ajax.php
+/thumb.php
+/wp-content/themes/dragon/functions/timthumb.php
+/ajax/video_proxy.php
+/client_file/controleur_home/css_dynamic_controleur.css.php
+/ajax/ajax_product.php
+/cdn-cgi/rum
+/common/File/image
+/tr/seolink/VueData/GetVueData
+/impr/
+/.well-known/shopify/monorail/unstable/produce_batch
+/bmfw-addons
+/bmfw-load-data
+/images/site.webmanifest
+/site.webmanifest

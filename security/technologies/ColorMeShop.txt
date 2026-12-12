@@ -1,0 +1,11 @@
+/customer/login
+/customer/oauth/authorize
+/li.php
+/apps/note/
+/customer
+/200
+/apps/note/news-wp/
+/apps/note/wp-json/wp/v2/posts
+/customer/inquiries/new
+/apps/note/gallery-wp/
+/apps/note/new-wp/

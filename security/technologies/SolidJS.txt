@@ -1,0 +1,7 @@
+/api/collect
+/login
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/rum
+/h9g8/
+/home
+/profile

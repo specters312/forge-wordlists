@@ -1,0 +1,10 @@
+/wp-admin/admin-ajax.php
+/wp-content/themes/responsive/includes/ajax.php
+/wp-content/plugins/justified-image-grid/timthumb.php
+/scripts.php
+/manifest.json
+/cdn-cgi/rum
+/events/
+/_static/
+/cdn-cgi/speculation
+/wp-json/sliderrevolution/sliders/1

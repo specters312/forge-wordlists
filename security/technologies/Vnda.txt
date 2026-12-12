@@ -1,0 +1,11 @@
+/vnda-tracer/t
+/images/favicon/manifest.json
+/v/s
+/carrinho/itens
+/cdn-cgi/rum
+/carrinho
+/v/v
+/_/set_cookie
+/conta/cliente
+/g/collect
+/busca

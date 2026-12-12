@@ -1,0 +1,5 @@
+/Next_manifest.json
+/scripts/bundles/userConsent
+/css/bundles/userConsent/css
+/Assets/Bundles/MomentJS/MomentJS-2.5.1
+/scripts/bundles/jqueryui-1.8

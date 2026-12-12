@@ -1,0 +1,3 @@
+/_gw/grapher
+/cdn-cgi/rum
+/cdn-cgi/speculation

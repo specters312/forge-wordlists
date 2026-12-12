@@ -1,0 +1,17 @@
+/api/trackcdn/safe
+/csp_report
+/widgets
+/jobs
+/errorpage/
+/services/t/l
+/services/jobs/options/facetValues/
+/log-report-uri/report-only
+/module/postmodule
+/_Incapsula_Resource
+/jobs/intro
+/ImageRepository/Document
+/bin/pg/csp-report
+/cdn-cgi/rum
+/en
+/tracking/RemoveUnconsentedCookies
+/search/getpixel

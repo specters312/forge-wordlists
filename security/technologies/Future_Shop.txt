@@ -1,0 +1,10 @@
+/shop/js/nr-config.json
+/p/login
+/index.php
+/p/search
+/p/reviews
+/contents/ec-output/
+/blog/wp-json/wp/v2/posts
+/wp-json/wp/v2/posts
+/blog/
+/mgen/cox:scripts/resize.ms

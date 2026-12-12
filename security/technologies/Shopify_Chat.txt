@@ -1,0 +1,8 @@
+/api/collect
+/services/login_with_shop/authorize
+/api/2025-07/graphql.json
+/cart.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/_next/image
+/.well-known/shopify/fec/produce
+/shopify_pay/accelerated_checkout

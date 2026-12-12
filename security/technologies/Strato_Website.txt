@@ -1,0 +1,7 @@
+/de/Preise-Preisliste/
+/Startseite/
+/.cm4all/uproc.php/1500/backgrounds/.bif_42109714_cm-a.jpg/picture-2600
+/Home
+/.cm4all/uproc.php/1500/backgrounds/.bif_587640_cm-a.jpg/picture-2600
+/.cm4all/uproc.php/1500/presetbackgrounds/sys/cm_dh_087/.food-bg1.2.png/picture-2600
+/.cm4all/widgetres.php/cm4all.com.widgets.News/rss_shiny_20.png/3.3.38

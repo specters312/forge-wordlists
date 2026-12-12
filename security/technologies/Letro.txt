@@ -1,0 +1,6 @@
+/api/collect
+/api/proxy
+/.well-known/shopify/monorail/unstable/produce_batch
+/_next/image
+/.well-known/shopify/fec/produce
+/prefecture_delivery_spans

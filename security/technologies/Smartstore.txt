@@ -1,0 +1,9 @@
+/shoppingcart/cartsummary/
+/shoppingcart/cartsummary
+/bundles/js/w7ar7xaahjxetk7y541-liwb0fnuimdqdas0qtmrxoa1
+/bundles/css/kaiwroqv5h-z1rrtpbcsflbsbcvwh2pvbrxbslqbuw41
+/cdn-cgi/rum
+/bundles/js/ju1a7wciiwkltuqgnb7xbvarzx75fmeavvoxhz1mare1
+/ShoppingCart/CartSummary
+/en/shoppingcart/cartsummary/
+/Themes/Flex/Content/theme.scss

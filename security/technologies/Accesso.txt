@@ -1,0 +1,7 @@
+/wp-admin/admin-ajax.php
+/cdn-cgi/rum
+/_next/image
+/g/collect
+/embed/shim.html
+/site.webmanifest
+/_/service_worker/6al0/sw_iframe.html

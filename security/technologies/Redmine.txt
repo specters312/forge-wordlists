@@ -1,0 +1,4 @@
+/login
+/account/lost_password
+/qr/status.json
+/cdn-cgi/rum

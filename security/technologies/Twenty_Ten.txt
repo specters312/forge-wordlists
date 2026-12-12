@@ -1,0 +1,10 @@
+/wp-admin/admin-ajax.php
+/blog/wp-content/plugins/featured-post-with-thumbnail/scripts/timthumb.php
+/index.php
+/wp-content/plugins/burst-statistics/endpoint.php
+/_static/
+/cdn-cgi/rum
+/wp-json/wp-photo-album-plus/endPoint
+/_jb_static/
+/wp-json/wp-statistics/v2/hit
+/wordpress/

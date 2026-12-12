@@ -1,0 +1,15 @@
+/website/api/exchange_rates
+/us-en/graphql
+/wp-admin/admin-ajax.php
+/shop/ajaxwrapper.asp
+/shop/StatInit.asp
+/images/skins/shared2017/asp/getProduct.asp
+/manifest.json
+/images/skins/plastbutikken2017/images/favicon/manifest.json
+/images/skins/shared2017/asp/getDiscountQuantities.asp
+/images/skins/traebutikken2017/images/favicon/manifest.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/rum
+/events
+/shop/cms-328.html
+/shop/frontpage.html

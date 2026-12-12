@@ -1,0 +1,11 @@
+/api/census/render-batch
+/_api/v1/access-tokens
+/wp-admin/admin-ajax.php
+/ajax/api/JsonRPC/CustomerAccounts/
+/hp_wordpress/wp-content/themes/SFWebTemplate/js.php
+/csrf-token
+/getMassMode
+/cdn-cgi/rum
+/_static/
+/_next/image
+/ScriptResource.axd

@@ -1,0 +1,11 @@
+/wp-admin/admin-ajax.php
+/wp-content/webpc-passthru.php
+/wp-content/plugins/burst-statistics/endpoint.php
+/cdn-cgi/rum
+/contact/
+/wp-json/wp/v2/astra-portfolio
+/wp-json/pys-facebook/v1/event
+/cdn-cgi/speculation
+/wp-json/complianz/v1/banner
+/contact-us/
+/wp-json/wp-statistics/v2/hit

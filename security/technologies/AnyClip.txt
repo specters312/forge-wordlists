@@ -1,0 +1,8 @@
+/api/presence/heartbeat
+/api/device/hello
+/api/geo
+/api/ads/status
+/api/presence/count
+/plusjakartasans-obf-reverse-mappings.json
+/cdn-cgi/rum
+/cdn-cgi/speculation

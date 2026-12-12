@@ -1,0 +1,4 @@
+/api/census/render-batch
+/_api/v1/access-tokens
+/cdn-cgi/rum
+/_static/

@@ -1,0 +1,11 @@
+/api/current-logged-user
+/api/configClient
+/openapi.json
+/swagger/v1/swagger.json
+/swagger/index.html
+/swagger
+/assets/i18n/fr.json
+/angular.do
+/docs
+/cdn-cgi/rum
+/index.html

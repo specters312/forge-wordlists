@@ -1,0 +1,9 @@
+/wp-admin/admin-ajax.php
+/HPicturer.ashx
+/manifest.json
+/wp-content/themes/Sky-TakTaraneh/js/timthumb.php
+/_next/image
+/_next/image/
+/cdn-cgi/rum
+/resize/
+/manifest.webmanifest

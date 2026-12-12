@@ -1,0 +1,7 @@
+/wp-admin/admin-ajax.php
+/wp-content/plugins/burst-statistics/endpoint.php
+/wp-content/plugins/matomo/app/matomo.php
+/www/delivery/lg.php
+/cdn-cgi/rum
+/cdn-cgi/speculation
+/wp-json/wp-statistics/v2/hit

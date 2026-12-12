@@ -1,0 +1,3 @@
+/api/v1/configure
+/api/v1/announcements
+/cdn-cgi/rum

@@ -1,0 +1,8 @@
+/page.php
+/components/com_virtuemart/show_image_in_imgtag.php
+/system/resize.php
+/index.php
+/adserver/www/delivery/lg.php
+/image.php
+/thumb.php
+/site.webmanifest

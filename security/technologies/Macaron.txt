@@ -1,0 +1,14 @@
+/api/ds/query
+/login
+/api/recording-rules/writer
+/api/search
+/api/plugins/grafana-lokiexplore-app/settings
+/api/plugins/grafana-pyroscope-app/settings
+/api/prometheus/grafana/api/v1/rules
+/grafana/api/ds/query
+/api/annotations
+/api/plugins/grafana-metricsdrilldown-app/settings
+/api/plugins/grafana-exploretraces-app/settings
+/ofrep/v1/evaluate/flags
+/bootdata
+/user/password/send-reset-email

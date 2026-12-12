@@ -1,0 +1,16 @@
+/graphql
+/cdn-cgi/rum
+/reviews
+/popmenu-order
+/menu
+/private-events
+/reservations
+/events
+/catering
+/contact
+/order
+/contact-us
+/join-our-team
+/locations
+/accessibility
+/employment

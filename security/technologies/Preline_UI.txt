@@ -1,0 +1,10 @@
+/api/pagePromos
+/wp-admin/admin-ajax.php
+/api/org
+/cdn-cgi/rum
+/producto/perfect-fit/
+/promotion/visuals
+/.netlify/images
+/cdn-cgi/speculation
+/site.webmanifest
+/manifest.webmanifest

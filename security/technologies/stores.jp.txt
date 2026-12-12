@@ -1,0 +1,8 @@
+/partials/stores/common/account_menu_pc.html
+/api/v2/store
+/stores/sale_list
+/about
+/items
+/faq
+/news
+/inquiry

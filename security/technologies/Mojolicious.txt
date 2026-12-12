@@ -1,0 +1,3 @@
+/ajax/openGames
+/ajax/activeGames
+/webwork2

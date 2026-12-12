@@ -1,0 +1,13 @@
+/graphql
+/api/storefront/carts
+/api/storefront/cart
+/api/collect
+/api/vehicles/selector
+/.well-known/shopify/monorail/unstable/produce_batch
+/rv-ack
+/cart
+/.webscale/csp-report
+/.well-known/shopify/fec/produce
+/customer/section/load/
+/cdn-cgi/rum
+/customer/current.jwt

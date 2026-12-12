@@ -1,0 +1,17 @@
+/api/collect
+/api/event/collect
+/services/login_with_shop/authorize
+/api/2026-04/graphql.json
+/cart.json
+/browsing_context_suggestions.json
+/cdn/shopifycloud/storefront/assets/storefront/storefronts.moderate.specrules-eb468f32.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/.well-known/shopify/fec/produce
+/finster
+/shopify_pay/accelerated_checkout
+/cart
+/claims/en_US/e1cib/logForm
+/ijhkrrpwkm
+/aHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g/dj1kUXc0dzlXZ1hjUQ==
+/dsm/en_US/e1cib/logForm
+/g/collect

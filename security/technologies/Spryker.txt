@@ -1,0 +1,9 @@
+/api/v6/tracking/webEvents
+/day-manager/g/collect
+/day-manager/gtag/js
+/opensearch.xml
+/cntcc
+/finder
+/navigation/fly-out
+/ajax/catalog
+/de/neuheiten

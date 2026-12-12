@@ -1,0 +1,14 @@
+/webservices/serveViteJS.cfm
+/externalimages/
+/newsroom/category
+/consent/tcfv2/vendor-list/categories
+/content/user/userLoggedin
+/wrapper/v2/pv-data
+/mms/v2/get_site_data
+/_user-menu
+/cdn-cgi/rum
+/statistics/increment
+/wrapper/v2/messages
+/wrapper/v2/meta-data
+/base.io
+/index.html

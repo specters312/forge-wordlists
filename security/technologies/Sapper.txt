@@ -1,0 +1,6 @@
+/manifest.json
+/robots.txt
+/socket.io/
+/cdn-cgi/rum
+/service-worker-index.html
+/site.webmanifest

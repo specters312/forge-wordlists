@@ -1,0 +1,8 @@
+/hmpg/comm/file/fileImageView.do
+/commonfile/fileidDownLoad.do
+/index.php
+/web/comm/file/fileImageThumView.do
+/hmpg/comm/file/fileDownLoad.do
+/cmmn/file/imageSrc.do
+/cdn-cgi/rum
+/xe/

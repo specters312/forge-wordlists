@@ -1,0 +1,5 @@
+/wp-admin/admin-ajax.php
+/cdn-cgi/rum
+/wp-json/wp-statistics/v2/hit
+/COPERTINA/_static/
+/_static/

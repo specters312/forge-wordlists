@@ -1,0 +1,5 @@
+/signin/v1/ExternalLogon.jsf
+/saml/module.php/safewalk/session_key.php
+/vdesk/timeoutagent-i.php
+/my.policy
+/vdesk/hangup.php3

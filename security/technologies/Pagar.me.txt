@@ -1,0 +1,2 @@
+/api/commuting2/get-configuration
+/cdn-cgi/rum

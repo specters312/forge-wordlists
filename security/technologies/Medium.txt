@@ -1,0 +1,10 @@
+/_/graphql
+/_api/v1/access-tokens
+/manifest.json
+/osd.xml
+/_/clientele/reports/performance/
+/cdn-cgi/rum
+/v2/5d8de952517e8160e40ef9841c781cdc14a5db313057fa3c3de41c6f5b494b19
+/_static/
+/Ext/Resources
+/.well-known/shopify/monorail/unstable/produce_batch

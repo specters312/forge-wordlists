@@ -1,0 +1,15 @@
+/wp-admin/admin-ajax.php
+/wp-content/uploads/fbrfg/site.webmanifest
+/wp-content/justified-image-grid/jig-thumbs.php
+/wp-content/plugins/burst-statistics/endpoint.php
+/cdn-cgi/rum
+/_static/
+/wp-json/wp-statistics/v2/hit
+/contact/
+/wp-json/pys-facebook/v1/event
+/cdn-cgi/speculation
+/contact-us/
+/wp-json/pum/v1/analytics/
+/wp-json/complianz/v1/banner
+/shop/
+/wp-content/plugins/prisna-wp-translate/nowp/

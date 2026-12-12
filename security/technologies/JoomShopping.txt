@@ -1,0 +1,17 @@
+/api.php
+/modules/mod_vina_carousel_jshopping/libs/timthumb.php
+/get_img.php
+/index.php
+/modules/mod_vina_ticker_jshopping/libs/timthumb.php
+/txt2img.php
+/cache/template/gzip.php
+/templates/hotshop/hot_css.php
+/manifest.json
+/cdn-cgi/rum
+/plugins/system/yt/includes/libs/minify/
+/component/ajax/
+/modules/mod_djmegamenu/themes/default/images/error-404
+/en/
+/site.webmanifest
+/plugins/system/jcemediabox/themes/standard/popup.html
+/plugins/system/jcemediabox/themes/standard/tooltip.html

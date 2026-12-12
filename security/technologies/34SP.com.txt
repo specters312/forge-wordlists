@@ -1,0 +1,15 @@
+/wp-admin/admin-ajax.php
+/api/collect
+/services/login_with_shop/authorize
+/api/census/render-batch
+/api/2026-01/graphql.json
+/cart.json
+/utf_tilefilewrapper.php
+/manifest.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/.well-known/shopify/fec/produce
+/shopify_pay/accelerated_checkout
+/_jb_static/
+/storage/images/image
+/contact/
+/site.webmanifest

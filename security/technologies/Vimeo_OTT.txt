@@ -1,0 +1,6 @@
+/checkout/subscribe
+/browse
+/help/articles
+/help/categories
+/help/articles/57290a2c90336020328d5135
+/help/using-the-apple-tv-app/apple-tv-apps

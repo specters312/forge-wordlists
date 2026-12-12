@@ -1,0 +1,4 @@
+/css/public_custom.php
+/image/image_gallery
+/image/journal/article
+/mtc/event

@@ -1,0 +1,8 @@
+/gapi
+/api/v1/evaluation
+/manifest.json
+/browser.json
+/cdn-cgi/rum
+/wp-json/alerts/v2/output-module
+/wp-json/wp/v2/
+/common/offline.html

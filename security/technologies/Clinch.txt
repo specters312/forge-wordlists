@@ -1,0 +1,15 @@
+/abs/pub/xapi/storeresolver/storeaddress
+/content/dam/data/uca/settings/occasions_config.json
+/abs/pub/xapi/wcax/pathway/search
+/abs/int/xapi/web-navigation/webnavigation/getNavigation
+/abs/int/xapi/cswebhome/contentServiceWebHome/getZone
+/abs/int/xapi/osdy-xapi-web-inapp-msg/inappmsg/getMessages
+/api/collect
+/bin/safeway/unified/userinfo
+/.well-known/shopify/monorail/unstable/produce_batch
+/_Incapsula_Resource
+/abs/int/ocat/impression/serversidetag/event/
+/graph
+/abs/int/ocat/serversidetag/event/
+/_next/image
+/cruises/graph

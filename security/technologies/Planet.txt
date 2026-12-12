@@ -1,0 +1,4 @@
+/wp-admin/admin-ajax.php
+/_/set_cookie
+/cdn-cgi/rum
+/_/service_worker/6al0/sw_iframe.html

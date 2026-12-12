@@ -1,0 +1,8 @@
+/CART/member-api.php
+/TRACKING/tracking.php
+/SHOP/list.php
+/SHOP/qr.cgi
+/hpgen/HPB/shop/shoppinguide.html
+/index.html
+/SHOP/rating_list.html
+/cgi/cate_colortip/main.cgi

@@ -1,0 +1,10 @@
+/index.php
+/message/ping
+/blog/feed
+/about
+/search
+/blog
+/load_items/1
+/sale_items
+/membership
+/categories/7771148

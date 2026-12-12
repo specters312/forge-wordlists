@@ -1,0 +1,4 @@
+/webapi/entry.cgi
+/webapi/entry.cgi/SYNO.API.Auth.UIConfig
+/photo/webapi/entry.cgi
+/scripts/noise/noise-c.wasm

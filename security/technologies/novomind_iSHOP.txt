@@ -1,0 +1,15 @@
+/vue/header/login/
+/vue/header/basket/
+/vue/header/location/
+/vue/header/logo/
+/vue/header/wishlist/
+/vue/header/wishlist/has-items/
+/navigation-main/
+/vue/header/
+/vue/translations/
+/js/log/error/
+/vue/header/contact/
+/ga/screeninformation/
+/evaluate/javascript/
+/teaser/
+/ajax/tracking/tracking-event/

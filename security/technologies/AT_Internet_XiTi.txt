@@ -1,0 +1,8 @@
+/manifest.json
+/mushroom/v1/collect
+/opiniones
+/ofertas
+/EPG/JSON/PlayBillContextEx
+/cdn-cgi/rum
+/ScriptResource.axd
+/vorlagen/videoplayer/_jcr_content/properties/property_406262186.js.jsn

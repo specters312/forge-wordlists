@@ -1,0 +1,6 @@
+/plugin-api/v2/init
+/wp-admin/admin-ajax.php
+/plugin-api/v2/getCustomDuration
+/plugin-api/v2/getPeriodicity
+/plugin-api/v2/getMonth
+/plugin-api/v2/getMonthDay

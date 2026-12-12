@@ -1,0 +1,12 @@
+/api/collect
+/api/unstable/graphql.json
+/cart.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/cart
+/.well-known/shopify/fec/produce
+/shopify_pay/accelerated_checkout
+/g/collect
+/csp-report
+/nb-collector
+/cdn-cgi/rum
+/s/sfsites/aura

@@ -1,0 +1,6 @@
+/uPortal/Login
+/uPortal/
+/uPortal/api/cookiecheck
+/portail/Login
+/uPortal/f/welcome/normal/render.uP
+/portail/

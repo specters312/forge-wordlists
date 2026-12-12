@@ -1,0 +1,11 @@
+/api/2023-07/graphql
+/api/collect
+/api/event/collect
+/services/login_with_shop/authorize
+/cart.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/.well-known/shopify/fec/produce
+/shopify_pay/accelerated_checkout
+/apps/kooee-reviews/reviews
+/cart
+/products/gift-card

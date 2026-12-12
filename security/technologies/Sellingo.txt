@@ -1,0 +1,4 @@
+/wishlist/get_wishlist_items
+/menu/get_menu_products
+/__nodea/brand/site-icon
+/__nodea/verify-js

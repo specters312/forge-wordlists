@@ -1,0 +1,15 @@
+/uploads/
+/uploads
+/adsTracker/checkAds
+/st-recently-viewed-products/showProductsSidebar
+/st-product-observe/showProductsSidebar
+/adsTracker/remoteAddressData
+/st-product-observe/isObserve
+/st-user-tracker-level/updateUTL
+/review/listReviews
+/st-recently-viewed-products/showProducts
+/product/showInterest
+/mod_pagespeed_beacon
+/adsTracker/checkAds/lang/pl
+/cdn-cgi/rum
+/images/frontend/theme/firankihurt7/

@@ -1,0 +1,15 @@
+/api/collect
+/dd/metrics
+/.well-known/shopify/monorail/unstable/produce_batch
+/g/collect
+/_next/image
+/mirror-record/record
+/_next/image/
+/analytics
+/event
+/action
+/chat/v2/checkSubscription
+/metrics/a
+/cdn-cgi/rum
+/get_cookie_id
+/_/service_worker/6al0/sw_iframe.html

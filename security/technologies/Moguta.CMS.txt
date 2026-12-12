@@ -1,0 +1,5 @@
+/mg-pages/searchengineinfo.xml
+/mg-plugins/p55-antibot/challenge.php
+/ajaxrequest
+/captcha.html
+/site.webmanifest

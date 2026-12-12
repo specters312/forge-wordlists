@@ -1,0 +1,8 @@
+/proxy_public_api
+/create_size_image.php
+/stat_add_visit/
+/search/action/getCategoryChildren
+/category/
+/cdn-cgi/rum
+/category/c/bestseller
+/cart/

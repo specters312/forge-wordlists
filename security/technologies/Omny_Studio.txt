@@ -1,0 +1,7 @@
+/wp-admin/admin-ajax.php
+/wp-content/plugins/advertise/advertise-ajax.php
+/wp-json/socast-elasticsearch/v1/cache_check
+/cdn-cgi/rum
+/_next/image
+/ajax/eventCalendar
+/_static/

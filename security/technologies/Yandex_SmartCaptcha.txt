@@ -1,0 +1,15 @@
+/api/track
+/auth/status
+/appWebSettings.json
+/web-api/api/Page/GetFavicon
+/tmgrdfrend/showcaptchafast
+/promo/block_json
+/tmgrdfrend/checkcaptchafast
+/events/
+/about/links/
+/clck/click
+/tmgrdfrend/showcaptcha
+/password-recovery
+/showcaptcha
+/captchapgrd
+/_next/image

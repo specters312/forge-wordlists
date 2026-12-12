@@ -1,0 +1,5 @@
+/api/session/1d57184f-9f22-45d2-b20f-bee0c0dea0a4
+/ads/catalog.json
+/cdn-cgi/rum
+/.well-known/shopify/monorail/unstable/produce_batch
+/site.webmanifest

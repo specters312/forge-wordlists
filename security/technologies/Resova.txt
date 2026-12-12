@@ -1,0 +1,9 @@
+/api/booking/v1/misc/init
+/api/booking/v1/availability/calendar/list
+/api/booking/v1/availability/grid/list
+/_api/v1/access-tokens
+/api/census/render-batch
+/api/booking/v1/items/2/reviews
+/css/appearance
+/items/view/2
+/cdn-cgi/rum

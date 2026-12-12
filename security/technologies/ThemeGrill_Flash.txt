@@ -1,0 +1,6 @@
+/wp-admin/admin-ajax.php
+/wp-content/plugins/burst-statistics/endpoint.php
+/cdn-cgi/rum
+/wp-json/wp-statistics/v2/hit
+/contact/
+/contact-us/

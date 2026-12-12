@@ -1,0 +1,12 @@
+/api/send
+/wp-content/uploads/voorraad_campers/fotos2/foto.php
+/api/comment
+/manifest.json
+/content.json
+/search.xml
+/cdn-cgi/rum
+/cdn-cgi/speculation
+/archives/
+/about/
+/tags/
+/index.html

@@ -1,0 +1,15 @@
+/api/client/v1/cart
+/members/login
+/graphql
+/api/3/store/
+/api/client/v1/products
+/manifest.json
+/_next/data/vlaHuu8uJ4NDy_7RCWEco/index.json
+/_next/data/vlaHuu8uJ4NDy_7RCWEco/delivery.json
+/_next/data/vlaHuu8uJ4NDy_7RCWEco/salaty.json
+/_next/data/vlaHuu8uJ4NDy_7RCWEco/supy.json
+/_next/data/vlaHuu8uJ4NDy_7RCWEco/deserty.json
+/_next/data/vlaHuu8uJ4NDy_7RCWEco/offers.json
+/_next/image
+/site.webmanifest
+/_captcha/assets/cap_wasm_bg.wasm

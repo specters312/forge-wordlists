@@ -1,0 +1,15 @@
+/api/quiz-integration/bootstrap
+/api/collect
+/api/v3/rum
+/wp-admin/admin-ajax.php
+/phpthumb/phpThumb.php
+/phpThumb/phpThumb.php
+/data/waf.php
+/vendor/james-heinrich/phpthumb/phpThumb.php
+/.well-known/shopify/monorail/unstable/produce_batch
+/file/download
+/ajax-get-template-fronend
+/.well-known/shopify/fec/produce
+/search
+/ajax/used_auto/get/link/filter
+/site.webmanifest

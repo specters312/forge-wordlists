@@ -1,0 +1,6 @@
+/manifest.json
+/lang/languages.json
+/lang/translation-languages.json
+/ws/pi/
+/libs/olm.wasm
+/static/offline.html

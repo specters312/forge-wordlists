@@ -1,0 +1,16 @@
+/api/collect
+/api/event/collect
+/.resources/maxandco-magnolia-module/themes/maxandco-theme/202611090921-24/dist/manifest.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/rb_bf46018rpv
+/g/collect
+/.well-known/shopify/fec/produce
+/ise/select
+/cdn-cgi/rum
+/_/set_cookie
+/action/minicart
+/_next/image
+/apps/addingwell-proxy
+/fpcebtpik/dz8ys
+/algolia/analytics/searches
+/_/service_worker/6al0/sw_iframe.html

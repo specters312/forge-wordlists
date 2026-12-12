@@ -1,0 +1,13 @@
+/api/v1/fetch-alert
+/core/modules/statistics/statistics.php
+/alert-block
+/sitewide_alert/load
+/ping
+/media/oembed
+/cdn-cgi/rum
+/widget/view
+/en
+/enquire-now
+/report-csp-violation
+/themes/custom/dg_varbasetheme/images/favicons/site.webmanifest
+/ScriptResource.axd

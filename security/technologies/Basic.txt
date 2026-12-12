@@ -1,0 +1,4 @@
+/proself/login/login.go
+/wp-admin/admin-ajax.php
+/cdn-cgi/rum
+/site.webmanifest

@@ -1,0 +1,7 @@
+/api/collect
+/api/census/render-batch
+/.well-known/shopify/monorail/unstable/produce_batch
+/.well-known/shopify/fec/produce
+/cdn-cgi/rum
+/_next/image
+/shopify_pay/accelerated_checkout

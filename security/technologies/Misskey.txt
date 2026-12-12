@@ -1,0 +1,14 @@
+/api/notes/reactions
+/api/meta
+/api/emojis
+/api/stats
+/api/charts/active-users
+/api/notes/local-timeline
+/api/notes/featured
+/api/federation/instances
+/api/federation/show-instance
+/api/notes/extended-reactions/list
+/manifest.json
+/opensearch.xml
+/url
+/cdn-cgi/rum

@@ -1,0 +1,13 @@
+/wp-admin/admin-ajax.php
+/wp-content/uploads/fbrfg/site.webmanifest
+/superpwa-manifest.json
+/wp-content/plugins/burst-statistics/endpoint.php
+/wp-content/themes/begin%2Blts/timthumb.php
+/wp-content/plugins/matomo/app/matomo.php
+/cdn-cgi/rum
+/wp-json/wp-statistics/v2/hit
+/wp-json/wp/v2/posts
+/wp-json/wp/v2/
+/cdn-cgi/speculation
+/wp-json/complianz/v1/banner
+/wp-json/pum/v1/analytics/

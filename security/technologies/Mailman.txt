@@ -1,0 +1,2 @@
+/postorius/lists/
+/mailman3/lists/

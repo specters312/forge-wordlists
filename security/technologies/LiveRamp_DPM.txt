@@ -1,0 +1,13 @@
+/api/globalconfig
+/graphql
+/updated-data-2026-04-16.json
+/coveo/rest/token
+/.well-known/shopify/monorail/unstable/produce_batch
+/coveo/rest/search/v2
+/coveo/rest/ua/v15/analytics/searches
+/_next/image
+/id
+/ee/or2/v1/interact
+/g/collect
+/privacy/v1/b/b.rnc
+/mmgprod-us/dynres/prove/image.gen

@@ -1,0 +1,12 @@
+/wp-admin/admin-ajax.php
+/api/collect
+/services/login_with_shop/authorize
+/tiki-download_file.php
+/menu/tiki-download_file.php
+/article_image.php
+/.well-known/shopify/monorail/unstable/produce_batch
+/_next/image
+/.well-known/shopify/fec/produce
+/cdn-cgi/rum
+/shopify_pay/accelerated_checkout
+/ScriptResource.axd

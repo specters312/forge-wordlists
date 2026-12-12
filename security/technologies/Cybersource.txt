@@ -1,0 +1,10 @@
+/wp-admin/admin-ajax.php
+/auxs/v1/pre-login/application-manifests
+/branding/v1/epcapi/themes
+/cdn-cgi/rum
+/events/batch
+/_static/
+/_next/image
+/cdn-cgi/speculation
+/g/collect
+/geo

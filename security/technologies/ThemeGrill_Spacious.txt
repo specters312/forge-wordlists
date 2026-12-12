@@ -1,0 +1,8 @@
+/wp-admin/admin-ajax.php
+/wp-content/uploads/fbrfg/site.webmanifest
+/wp-content/plugins/burst-statistics/endpoint.php
+/cdn-cgi/rum
+/wp-json/everest-forms-pro/v1/analytics/track
+/wp-json/wp-statistics/v2/hit
+/csp_report
+/wp-json/pum/v1/analytics/

@@ -1,0 +1,17 @@
+/.within.website/x/cmd/anubis/api/pass-challenge
+/matomo.php
+/.within.website/x/cmd/anubis/static/locales/en.json
+/vufind/image-proxy.php
+/themes/custom/images/manifest.json
+/piwik.php
+/AJAX/JSON
+/Cover/Show
+/Search/OpenSearch
+/vufind/Cover/Show
+/catalog/Cover/Show
+/vufind/AJAX/JSON
+/Search/Results
+/Search/Advanced
+/vufind/
+/biblioteca/Cover/Show
+/challenge

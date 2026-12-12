@@ -1,0 +1,8 @@
+/api/css
+/api/footer
+/api/header
+/tools/3a-col-nav/blog_default.json
+/g/collect
+/ph/r2
+/_next/image
+/ph/cmetrics

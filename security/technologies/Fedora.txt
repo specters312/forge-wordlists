@@ -1,0 +1,11 @@
+/theme/styles_debug.php
+/lib/ajax/service-nologin.php
+/wp-admin/admin-ajax.php
+/server/api/authz/authorizations/search/object
+/index.php
+/theme/yui_combo.php
+/lib/minigalnano/createthumb.php
+/manifest.json
+/ccm/cms-service/stream/image/
+/globalflexit/clients/utils/min/
+/site.webmanifest

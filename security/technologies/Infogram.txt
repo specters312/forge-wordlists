@@ -1,0 +1,10 @@
+/wp-admin/admin-ajax.php
+/api/image/thumbnail
+/scripts_rev/getPhoto.asp
+/csp-report.php
+/wp-content/plugins/wp-plugin-amnesty-branding/assets/favicons/manifest.json
+/assets/images/icon/manifest.json
+/_static/
+/cdn-cgi/rum
+/_next/image
+/_track

@@ -1,0 +1,6 @@
+/wp-admin/admin-ajax.php
+/wp-content/uploads/2026/11/WOOBAR-A-La-Carte-New-Menu-Group-Shot-2-300x200.avif
+/wp-content/uploads/2026/11/WOOBAR-A-La-Carte-New-Menu-Group-Shot-2.avif
+/cdn-cgi/rum
+/_static/
+/cdn-cgi/speculation

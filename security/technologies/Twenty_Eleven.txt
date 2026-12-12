@@ -1,0 +1,12 @@
+/wp-admin/admin-ajax.php
+/wp-content/plugins/radykal-fancy-gallery/admin/timthumb.php
+/json/act.json
+/Weather/clientraw.txt
+/livedeck/customclientraw2.txt
+/index.php
+/_static/
+/cdn-cgi/rum
+/_jb_static/
+/wp-json/wp-statistics/v2/hit
+/blog/
+/favicon.ico/

@@ -1,0 +1,10 @@
+/api
+/api/user_count
+/locales/en-US/translations.json
+/locales/en/translations.json
+/locales/id/translations.json
+/cdn-cgi/rum
+/_next/image
+/mediaserver/iris
+/manifest.webmanifest
+/ScriptResource.axd

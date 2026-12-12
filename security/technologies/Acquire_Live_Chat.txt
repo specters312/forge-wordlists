@@ -1,0 +1,8 @@
+/wp-admin/admin-ajax.php
+/api/content
+/userinfo/myaudi/authenticated
+/api/Configuration/GetApplicationConfigForGuest
+/de/
+/wp-json/after-sales/get-autovista-enabled
+/de/service-im-autohaus/
+/de/audi-on-demand-rent/

@@ -1,0 +1,10 @@
+/wp-admin/admin-ajax.php
+/wp-content/uploads/fbrfg/site.webmanifest
+/soldout_check.php
+/wp-content/plugins/powered-cache/includes/file-optimizer.php
+/wp-content/plugins/burst-statistics/endpoint.php
+/cdn-cgi/rum
+/wp-json/wc/store/v1/cart
+/cdn-cgi/speculation
+/contact/
+/site.webmanifest

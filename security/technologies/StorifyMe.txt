@@ -1,0 +1,15 @@
+/api/collect
+/services/login_with_shop/authorize
+/api/event/collect
+/api/2026-07/graphql.json
+/__ssobj/track
+/cart.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/.well-known/shopify/fec/produce
+/shopify_pay/accelerated_checkout
+/cart
+/g/collect
+/_next/image
+/cdn-cgi/rum
+/googletaggateway/
+/collect_all

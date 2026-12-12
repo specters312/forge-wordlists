@@ -1,0 +1,16 @@
+/app/wp-admin/admin-ajax.php
+/wp-admin/admin-ajax.php
+/config/config.json
+/api/media.php
+/api/collect
+/AffichePhotoCrop3.php
+/owa/log.php
+/manifest.json
+/index.php
+/img/googlecloud.svg.php
+/pw/marketing/website.do
+/log.php
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/rum
+/.well-known/shopify/fec/produce
+/_static/

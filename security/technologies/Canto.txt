@@ -1,0 +1,16 @@
+/account
+/api/collect
+/wp-admin/admin-ajax.php
+/.well-known/shopify/monorail/unstable/produce_batch
+/_Incapsula_Resource
+/rest/globalnotification
+/rest/tenant
+/csp_report
+/g/collect
+/cdn-cgi/rum
+/_next/image
+/.well-known/shopify/fec/produce
+/_static/
+/index.html
+/ScriptResource.axd
+/WebResource.axd

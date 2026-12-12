@@ -1,0 +1,13 @@
+/wp-admin/admin-ajax.php
+/assets/runtime-config.json
+/api/collect
+/manifest.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/_next/image
+/cdn-cgi/rum
+/Apartments/module/widgets/
+/_Incapsula_Resource
+/g/collect
+/com.voyageprive/zy5
+/contact
+/site.webmanifest

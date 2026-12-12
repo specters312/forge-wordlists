@@ -1,0 +1,13 @@
+/api/v2/instance
+/api/v1/custom_emojis
+/api/v1/trends/tags
+/api/v1/instance/extended_description
+/api/v1/trends/statuses
+/api/v1/timelines/public
+/packs/assets/compact-NMaGTNYN.json
+/packs/assets/iamcal-DP8KB4yM.json
+/packs/assets/cldr-C1i5KVEL.json
+/manifest
+/about
+/explore
+/sounds/boop.ogg

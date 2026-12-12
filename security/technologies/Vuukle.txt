@@ -1,0 +1,6 @@
+/newdata/jsapi
+/gapi
+/wp-admin/admin-ajax.php
+/browser.json
+/cdn-cgi/rum
+/common/offline.html

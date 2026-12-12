@@ -1,0 +1,8 @@
+/login
+/g/collect
+/custom_css
+/site_css
+/design_count
+/filter_count
+/get_product_action_logger_data
+/_/service_worker/6al0/sw_iframe.html

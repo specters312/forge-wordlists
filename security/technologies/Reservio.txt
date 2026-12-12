@@ -1,0 +1,9 @@
+/api/graphql/marketplace
+/_api/v1/access-tokens
+/wp-admin/admin-ajax.php
+/thumbs/webroot/img.php
+/log
+/reviews
+/_next/image
+/cdn-cgi/rum
+/site.webmanifest

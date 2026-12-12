@@ -1,0 +1,6 @@
+/graphql
+/login
+/_assets/manifest.json
+/cdn-cgi/rum
+/en/home
+/cdn-cgi/speculation

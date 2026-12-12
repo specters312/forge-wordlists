@@ -1,0 +1,14 @@
+/wp-admin/admin-ajax.php
+/api/unstable/graphql.json
+/api/census/render-batch
+/api/collect
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/rum
+/bundles/seo
+/s/sfsites/aura
+/analytics
+/s/sfsites/auraCmpDef
+/_Incapsula_Resource
+/g/collect
+/shopify_pay/accelerated_checkout
+/site.webmanifest

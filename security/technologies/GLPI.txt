@@ -1,0 +1,7 @@
+/front/cron.php
+/front/locale.php
+/glpi/front/locale.php
+/front/lostpassword.php
+/front/css.php
+/soporte/front/locale.php
+/itasset/front/locale.php

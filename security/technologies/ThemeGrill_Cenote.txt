@@ -1,0 +1,3 @@
+/wp-admin/admin-ajax.php
+/wp-content/webpc-passthru.php
+/cdn-cgi/rum

@@ -1,0 +1,16 @@
+/api/collect
+/services/login_with_shop/authorize
+/api/2026-07/graphql.json
+/api/event/collect
+/api/unstable/graphql.json
+/cdn/shop/t/2/assets/flits_template_settings.json
+/cart.json
+/browsing_context_suggestions.json
+/cdn/shopifycloud/storefront/assets/storefront/storefronts.moderate.specrules-eb468f32.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/.well-known/shopify/fec/produce
+/shopify_pay/accelerated_checkout
+/search
+/cart
+/apps/secomapp_freegifts_get_order
+/nb-collector

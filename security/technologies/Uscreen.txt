@@ -1,0 +1,15 @@
+/api/_sync-token
+/api/_sync-products
+/api/_sync-state
+/api/sessions
+/catalog/more_categories
+/catalog/filters
+/catalog/initial_categories
+/catalog/watched_videos
+/catalog/featured_categories
+/translations
+/visit
+/join
+/catalog
+/g/collect
+/sign_in

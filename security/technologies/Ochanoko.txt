@@ -1,0 +1,8 @@
+/xml.php
+/counter.php
+/category
+/cart
+/product-list
+/info
+/help
+/contact

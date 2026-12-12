@@ -1,0 +1,17 @@
+/frontend/angular-1.3.15/lazyDirectives/csSocialShare.html
+/PBShoppingCart.asp
+/StatRecorder.asp
+/frontend/angular-1.3.15/manifest.json
+/ws/wsGetProducts.asp
+/ws/wsGetWebBlock.asp
+/javascript/oxratingcertificate.asp
+/PBCPPlayer.asp
+/ws/wsGetCategories.asp
+/ws/wsGetOptions.asp
+/PBSCCatalog.asp
+/ws/wsGetWishLists.asp
+/null
+/frontend/angular-1.3.15/serviceWorker/views/offline.html
+/frontend/scripts/oxCart6App/cartV6App.html
+/Files/15269/cartV6Smartskin.html
+/frontend/angular-1.3.15/apps/appDoofinder/views/_appDoofinder.html

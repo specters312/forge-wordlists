@@ -1,0 +1,16 @@
+/wp-admin/admin-ajax.php
+/cron.php
+/forum/index.php
+/images/favicon/default.manifest.json
+/userpics/thumb.php
+/index.php
+/css.php
+/manifest.json
+/diskusjon/job.php
+/webmanifest.php
+/cdn-cgi/rum
+/forum/
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/speculation
+/feeds/posts/default
+/site.webmanifest

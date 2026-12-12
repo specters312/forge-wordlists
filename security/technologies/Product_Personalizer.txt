@@ -1,0 +1,11 @@
+/api/collect
+/api/2026-07/graphql.json
+/api/event/collect
+/services/login_with_shop/authorize
+/apps/lbupsell/setup
+/cart.json
+/browsing_context_suggestions.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/.well-known/shopify/fec/produce
+/shopify_pay/accelerated_checkout
+/cart

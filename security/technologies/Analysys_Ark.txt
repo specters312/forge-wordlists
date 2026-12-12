@@ -1,0 +1,14 @@
+/login/getAppletScanCodeStatus
+/els/sso/yzl/scanLogin/queryQrCodeStatus.serv
+/els/learner-student/api/learner/scanLogin/queryQrCodeStatus.serv
+/login/loginByQrCode
+/login/showLoginWay
+/api/userinfo.htm
+/publishd/page/commonFunctionConfig
+/validatecode.jsp
+/up
+/logCollector
+/oilsearch/newsearch/oilchem/search/hintWords
+/publishd/index/chart/zhanTingData
+/bff-activity-compositeservice/product/searchProductInfoListToPrice
+/mysteel.htm

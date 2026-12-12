@@ -1,0 +1,6 @@
+/account/register
+/register/
+/ping
+/apply/
+/mtc/event
+/cdn-cgi/speculation

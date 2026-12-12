@@ -1,0 +1,5 @@
+/api/internal/supplier/get-supplier-by-school-id
+/api/stylesheet
+/manifest.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/_next/image

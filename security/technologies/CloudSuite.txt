@@ -1,0 +1,9 @@
+/.within.website/x/cmd/anubis/api/pass-challenge
+/.within.website/x/cmd/anubis/static/locales/en.json
+/.bunny-shield/bunnyprint/collect
+/nl_NL/xhr/mosaic/translations/
+/en_US/xhr/mosaic/translations/
+/g/collect
+/xhr/mosaic/translations/
+/en_US/
+/nl_NL/

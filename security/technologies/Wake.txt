@@ -1,0 +1,17 @@
+/graphql
+/api/Login/Get
+/api/carrinho
+/Login/LoginHeader
+/api/carrinho/id
+/Handlers/ResourceHandler.ashx
+/manifest.json
+/Handlers/ColorHandler.ashx
+/snippet
+/colorhandler
+/snippet/detailed
+/Home/SelectUsuarioContext
+/Busca/nuvemtags
+/_/set_cookie
+/g/collect
+/busca
+/GerenciadorCookie/ListarHistorico

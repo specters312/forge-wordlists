@@ -1,0 +1,14 @@
+/.wf_graphql/csrf
+/.wf_graphql/apollo
+/api/census/render-batch
+/cart
+/cdn-cgi/rum
+/highwire/salutation
+/highwire/sub-data
+/products
+/highwire/articlecitation/ac
+/brand/beckman-coulter
+/highwire/foxycart/add_to_cart_ahah
+/webshop
+/site.webmanifest
+/find-your-school.html

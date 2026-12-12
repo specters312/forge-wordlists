@@ -1,0 +1,12 @@
+/api/collect
+/collections/all/products.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/.well-known/shopify/fec/produce
+/save-analytics
+/get-pixels
+/cart-drawer/status
+/lander/https---beatfitonlinecom-/
+/cart/get
+/shopify_pay/accelerated_checkout
+/not-found
+/cart

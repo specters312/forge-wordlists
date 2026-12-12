@@ -1,0 +1,10 @@
+/api
+/api/verifyLogin
+/api/verifyLoginB2B
+/api/socialSellingCode
+/api/verifySession
+/api/getZipCodeTax
+/api/removeCountryCookie
+/api/removeSellerAuth
+/api/policyprivacy
+/Checkout/TotalItensCart

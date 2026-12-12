@@ -1,0 +1,4 @@
+/wp-admin/admin-ajax.php
+/cdn-cgi/rum
+/wp-json/pys-facebook/v1/event
+/cdn-cgi/speculation

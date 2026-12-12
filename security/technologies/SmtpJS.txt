@@ -1,0 +1,8 @@
+/api/collect
+/cart.json
+/manifest.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/rum
+/_next/image
+/.well-known/shopify/fec/produce
+/index.html

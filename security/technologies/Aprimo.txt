@@ -1,0 +1,9 @@
+/wp-admin/admin-ajax.php
+/manifest.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/_static/
+/_next/image
+/cdn-cgi/rum
+/.well-known/shopify/fec/produce
+/ecgrcuyvh/cwaa
+/imagick

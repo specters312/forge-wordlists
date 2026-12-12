@@ -1,0 +1,11 @@
+/api/collect
+/services/login_with_shop/authorize
+/api/event/collect
+/en/api/2026-07/graphql.json
+/api/2026-07/graphql.json
+/cart.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/.well-known/shopify/fec/produce
+/shopify_pay/accelerated_checkout
+/apps/obviyo-block/data-obj
+/cart

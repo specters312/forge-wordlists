@@ -1,0 +1,8 @@
+/index.php
+/media/template/gzip.php
+/templates/joomladay/XTC/css.php
+/cdn-cgi/rum
+/component/search/
+/index.php/component/search/
+/mod_pagespeed_beacon
+/en/

@@ -1,0 +1,10 @@
+/public-api/maintenance
+/extension/webpublic/design/webpublic/javascript/class.rssReader.php
+/extension/webpublic/design/webpublic/javascript/class_search.php
+/www/delivery/lg.php
+/design/pwbase/images/favicons/manifest.json
+/design/pw/images/favicons/manifest.json
+/www/delivery/ajs.php
+/hr_ext7/insta_img
+/cdn-cgi/rum
+/extension/ide/design/ide_dsfr_design/images/favicon/manifest.webmanifest

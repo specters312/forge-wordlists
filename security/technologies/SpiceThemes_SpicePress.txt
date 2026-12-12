@@ -1,0 +1,2 @@
+/wp-admin/admin-ajax.php
+/wp-content/plugins/justified-image-grid/timthumb.php

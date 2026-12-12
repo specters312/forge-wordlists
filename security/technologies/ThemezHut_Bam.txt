@@ -1,0 +1,4 @@
+/wp-admin/admin-ajax.php
+/cdn-cgi/rum
+/nlp
+/wp-json/wp-statistics/v2/hit

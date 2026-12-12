@@ -1,0 +1,12 @@
+/api/census/render-batch
+/login
+/opensearch.xml
+/manifest.json
+/cdn-cgi/rum
+/cart_items_count
+/product_reviews
+/_next/image
+/landing/embed
+/.well-known/shopify/monorail/unstable/produce_batch
+/x8izjp9hsnnwn9eo4a92erakzywv
+/products/cerebri-sans-pro

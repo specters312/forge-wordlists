@@ -1,0 +1,10 @@
+/api/feed
+/api/v3/tracking/getUUID
+/module.php
+/ajax/eventCalendar
+/wp-json/socast-elasticsearch/v1/cache_check
+/fb/track/PageView/
+/~~othersjj
+/fb/track/ViewContent/
+/cdn-cgi/rum
+/image/svg

@@ -1,0 +1,6 @@
+/index.php
+/c.php
+/ajax.php
+/mod_pagespeed_beacon
+/g/collect
+/gtag/js

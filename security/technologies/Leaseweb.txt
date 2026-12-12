@@ -1,0 +1,6 @@
+/manifest.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/_next/image
+/rb_bf70579wic
+/DXR.axd
+/WebResource.axd

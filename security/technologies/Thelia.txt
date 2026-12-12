@@ -1,0 +1,9 @@
+/ajax/cr/fr/login/header
+/ajax/cr/en/login/header
+/login
+/cdn-cgi/rum
+/cdn-cgi/speculation
+/ajax/cr/fr/cart/header
+/ajax/cr/en/cart/header
+/ajax/fetch-products
+/produits

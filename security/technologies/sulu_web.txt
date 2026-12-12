@@ -1,0 +1,5 @@
+/temp/manifest.json
+/js/
+/de
+/en
+/favicons/site.webmanifest

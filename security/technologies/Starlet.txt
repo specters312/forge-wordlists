@@ -1,0 +1,1 @@
+/vis-api/vis/v1/en/files/translation.json

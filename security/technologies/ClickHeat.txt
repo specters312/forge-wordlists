@@ -1,0 +1,7 @@
+/otherLogin/login.html
+/scripts/image.php
+/piwik/piwik.php
+/wp-content/themes/city-desk/timthumb.php
+/libre/online07/imagetransformer2/imagetransformer.aspx
+/ajax
+/hdpt/szck/none_list.html

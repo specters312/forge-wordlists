@@ -1,0 +1,14 @@
+/wp-admin/admin-ajax.php
+/static/frontend/Pearl/weltpixel_custom/en_US/js-translation.json
+/cdn-cgi/rum
+/swatches/helper/getqty
+/customer/section/load/
+/wpproductlabels/product/index/
+/amcookie/cookie/cookies
+/cdn-cgi/speculation
+/banner/ajax/load/
+/customer/section/load
+/weltpixel_ga4/track/viewitemlist/
+/fbe/pixel/tracker/
+/page_cache/block/render/
+/wp_collection/multiwishlist/get/

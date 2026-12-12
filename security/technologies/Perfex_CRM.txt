@@ -1,0 +1,4 @@
+/authentication/login
+/authentication/forgot_password
+/cdn-cgi/rum
+/knowledge-base

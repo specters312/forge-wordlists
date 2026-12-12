@@ -1,0 +1,8 @@
+/graphql
+/api/collect
+/services/login_with_shop/authorize
+/.well-known/shopify/monorail/unstable/produce_batch
+/_next/image
+/.well-known/shopify/fec/produce
+/cdn-cgi/rum
+/g/collect

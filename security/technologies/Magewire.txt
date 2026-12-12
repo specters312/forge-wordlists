@@ -1,0 +1,13 @@
+/graphql
+/cdn-cgi/trace
+/chat/widget-config
+/cdn-cgi/rum
+/_Incapsula_Resource
+/customer/section/load/
+/g/collect
+/gtag/js
+/cdn-cgi/speculation
+/amcookie/cookie/cookies
+/_/set_cookie
+/georouting/modal/index/
+/_/service_worker/6al0/sw_iframe.html

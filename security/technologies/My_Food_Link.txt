@@ -1,0 +1,14 @@
+/search/sidebar_facets.json
+/embedded_searches/legacy_home::search1
+/embedded_searches/legacy_home::search2
+/g/collect
+/embedded_searches/legacy_home::search3
+/cdn-cgi/rum
+/catalogues
+/embedded_searches/legacy_home::search4
+/d8f5462da4ad508df41794b90fa58c81/
+/cms-message
+/category/fruit-vegetables
+/timetable
+/sharedcookie.html
+/_/service_worker/6al0/sw_iframe.html

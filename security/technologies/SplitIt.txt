@@ -1,0 +1,5 @@
+/api/collect
+/.well-known/shopify/monorail/unstable/produce_batch
+/apps/secomapp_freegifts_get_order
+/.well-known/shopify/fec/produce
+/shopify_pay/accelerated_checkout

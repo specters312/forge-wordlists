@@ -1,0 +1,17 @@
+/projetos/nucleo/uteis/login.php
+/projetos/portal_online
+/projetos/portal_online/
+/hr/hua/Authentication/forgotPassword
+/index.php
+/erd/getimage.php
+/Image.php
+/wenv/file_image.php
+/js/js.php
+/www_stats.php
+/js/formcheck/lang/custom.php
+/libs/kcaptcha/getImage.php
+/gestion/suma1.php
+/cdn-cgi/rum
+/cdn-cgi/speculation
+/knowledge_base/
+/knowledge_base

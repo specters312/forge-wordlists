@@ -1,0 +1,4 @@
+/plugins/whale-pet-live2d/assets/v0.2.3/settings
+/apis/api.halo.run/v1alpha1/trackers/counter
+/api/send
+/cdn-cgi/rum

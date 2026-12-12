@@ -1,0 +1,13 @@
+/graphql
+/api/storefront/carts
+/api/storefront/cart
+/login.php
+/cart.php
+/categories.php
+/products.php
+/search.php
+/index.php
+/rv-ack
+/_next/image/
+/cdn-cgi/rum
+/customer/current.jwt

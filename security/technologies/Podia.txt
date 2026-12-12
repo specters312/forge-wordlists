@@ -1,0 +1,4 @@
+/account/sessions/new
+/p/join
+/terms
+/checkout

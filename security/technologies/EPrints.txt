@@ -1,0 +1,10 @@
+/cgi/latest_tool
+/cgi/opensearchdescription
+/cdn-cgi/rum
+/cgi/stats/get
+/view/
+/cdn-cgi/speculation
+/cgi/register
+/cgi/search/advanced
+/cgi/ajax/phrase
+/information.html

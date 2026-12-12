@@ -1,0 +1,9 @@
+/wp-admin/admin-ajax.php
+/wp-content/plugins/wp-file-download/app/admin/assets/js/Accesso-solo-da-Italia-e-Svizzera
+/wordpress/wp-admin/admin-ajax.php
+/wp-content/themes/design-italia/lib/bootstrap-italia/css/bootstrap-italia.min.css.map
+/cdn-cgi/rum
+/wp-json/wp-statistics/v2/hit
+/_static/
+/cdn-cgi/speculation
+/wp-json/complianz/v1/banner

@@ -1,0 +1,6 @@
+/image.php
+/file.php
+/style.php
+/img/layout3_mainbg.php
+/uredni-deska
+/aktuality

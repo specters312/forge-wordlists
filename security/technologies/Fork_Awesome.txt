@@ -1,0 +1,10 @@
+/config
+/showcropimage.php
+/inc/mthumb.php
+/task.php
+/manifest.json
+/wp-json/remlinger/v1/hero-season
+/cdn-cgi/rum
+/socket.io/
+/me
+/site.webmanifest

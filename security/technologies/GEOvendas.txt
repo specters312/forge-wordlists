@@ -1,0 +1,5 @@
+/arquivos_traducao/default.json
+/ajax/filtros-galeria.php
+/ajax/produto.php
+/layout/editor/carregacomponente/
+/b2b/galeria

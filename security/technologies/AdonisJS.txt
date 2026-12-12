@@ -1,0 +1,16 @@
+/login
+/api/se
+/api/media/fetch
+/modules/mod_vina_carousel_virtuemart/libs/timthumb.php
+/manifest.json
+/cdn-cgi/rum
+/_next/image
+/csp-report
+/data
+/cdn-cgi/speculation
+/socket.io/
+/messages
+/adonis/v1/analytics/gtm/g/collect
+/manifest.webmanifest
+/site.webmanifest
+/favicons/site.webmanifest

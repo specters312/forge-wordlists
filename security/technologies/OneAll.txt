@@ -1,0 +1,16 @@
+/wp-admin/admin-ajax.php
+/cron.php
+/api/labs-ads
+/index.php
+/download/file.php
+/manifest.json
+/wp-content/webpc-passthru.php
+/openx/www/delivery/ajs.php
+/forum/download/file.php
+/phpbb/download/file.php
+/wp-content/plugins/litespeed-cache/guest.vary.php
+/cdn-cgi/rum
+/cdn-cgi/speculation
+/phpBB3/app.php/chat
+/wp-json/wc/store/v1/products
+/site.webmanifest

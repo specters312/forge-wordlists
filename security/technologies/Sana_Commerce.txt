@@ -1,0 +1,3 @@
+/content/script/libs
+/content/script/shop
+/content/css/store

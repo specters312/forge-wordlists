@@ -1,0 +1,10 @@
+/auth/Account/Login
+/auth/connect/authorize
+/wp-admin/admin-ajax.php
+/graphql
+/boardAnalytics/board-view
+/boardAnalytics/job-view
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/rum
+/_static/
+/site.webmanifest

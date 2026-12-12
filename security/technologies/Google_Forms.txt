@@ -1,0 +1,11 @@
+/api/bol-proxy.php
+/manifest.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/rum
+/_next/image
+/contact/
+/contact
+/feeds/posts/default/-/tin-tuc
+/feeds/posts/default
+/site.webmanifest
+/index.html

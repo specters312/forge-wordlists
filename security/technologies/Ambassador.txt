@@ -1,0 +1,9 @@
+/api/v1/ping
+/api/collect
+/cart.json
+/manifest.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/nb-collector
+/g/collect
+/.well-known/shopify/fec/produce
+/gtag/js

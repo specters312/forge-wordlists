@@ -1,0 +1,4 @@
+/piwik.php
+/_plugins/cms/current-user
+/_plugins/odf-web/cart/saved-items
+/fr/index.html

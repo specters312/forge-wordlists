@@ -1,0 +1,1 @@
+/uc_ajax_cart_alt/ajax/refresh

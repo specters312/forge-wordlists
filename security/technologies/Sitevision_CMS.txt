@@ -1,0 +1,12 @@
+/api/resources/%7B0%7D
+/rest-api/fk-rest-static-resources/public
+/download/18.5b29f63d180b3590ddd18de/1652967347294/manifest.json
+/matomo.php
+/site-colors
+/opensans400woff2
+/opensans700woff2
+/montserrat400woff2
+/montserrat700woff2
+/g/collect
+/site.webmanifest
+/images/18.5b29f63d180b3590ddd18aa

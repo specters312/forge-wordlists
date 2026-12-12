@@ -1,0 +1,11 @@
+/ajax/webshop_session_config
+/api/vehicles/selector
+/do/WS/NetoAPI
+/ajax/addtocart
+/ajax/ajax_loader
+/ajax/recent_sales
+/ajax/ajax_template
+/ajax/wishlist
+/products/
+/customer-service
+/customer-service/

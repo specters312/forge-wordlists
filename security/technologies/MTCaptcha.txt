@@ -1,0 +1,8 @@
+/graphql
+/wp-admin/admin-ajax.php
+/manifest.json
+/cdn-cgi/rum
+/_next/image
+/s/sfsites/aura
+/TSPD/
+/_Incapsula_Resource

@@ -1,0 +1,2 @@
+/_api/v1/values/anonymous
+/static/favicons/universelogo/site.webmanifest

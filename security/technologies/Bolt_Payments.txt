@@ -1,0 +1,10 @@
+/graphql
+/api/storefront/carts
+/api/storefront/cart
+/wp-admin/admin-ajax.php
+/remote/v1/product-attributes/undefined
+/customer/section/load/
+/rv-ack
+/cdn-cgi/rum
+/customer/current.jwt
+/core/media/media.nl

@@ -1,0 +1,12 @@
+/s/api/v1/page-views
+/s/api/v1/product-actions
+/manifest.json
+/img.php
+/collections/all
+/cart
+/cdn-cgi/rum
+/search
+/gioi-thieu
+/g/collect
+/undefined
+/lien-he

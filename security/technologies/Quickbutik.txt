@@ -1,0 +1,12 @@
+/apps/fetch
+/cdn-cgi/rum
+/cart/fetch
+/apps/productribbons/fetch
+/apps/productreviews/fetch
+/apps/visit
+/apps/productproperties/view
+/apps/productwatchers/load
+/apps/fbpixel
+/apps/productwatchers/css
+/products
+/v1/sow

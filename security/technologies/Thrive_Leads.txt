@@ -1,0 +1,17 @@
+/wp-admin/admin-ajax.php
+/wp-admin/load-styles.php
+/arc-ifr.php
+/wp-content/plugins/burst-statistics/endpoint.php
+/cdn-cgi/rum
+/wp-json/pys-facebook/v1/event
+/.lsrecap/recaptcha
+/cdn-cgi/speculation
+/v1/lst/gusid
+/_static/
+/g/collect
+/wp-json/complianz/v1/banner
+/contact/
+/v1/lst/pc
+/contact-us/
+/site.webmanifest
+/_/service_worker/6al0/sw_iframe.html

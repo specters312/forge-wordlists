@@ -1,0 +1,16 @@
+/api/collect
+/LoadMiniShopCart
+/api/graphql
+/jsdatabotmanager
+/us_en/customer/section/load/
+/.well-known/shopify/monorail/unstable/produce_batch
+/MiniShopCartDisplayView
+/g/collect
+/_/set_cookie
+/fr_be/swatches/ajax/media/
+/swatches/ajax/media/
+/EspotCarouselView
+/fstrz/r/stats-scw-prod01.fzcdn.net/newsession
+/.well-known/shopify/fec/produce
+/_next/image
+/_/service_worker/6al0/sw_iframe.html

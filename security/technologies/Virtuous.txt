@@ -1,0 +1,6 @@
+/api/census/render-batch
+/wp-admin/admin-ajax.php
+/cdn-cgi/rum
+/donate/
+/donate
+/site.webmanifest

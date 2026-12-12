@@ -1,0 +1,6 @@
+/public/login
+/api/2024-07/graphql.json
+/ImageRepository/Document
+/public/forgot
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/rum

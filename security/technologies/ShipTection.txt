@@ -1,0 +1,15 @@
+/api/collect
+/services/login_with_shop/authorize
+/api/event/collect
+/api/2023-01/graphql.json
+/api/2026-01/graphql.json
+/api/2026-07/graphql.json
+/api/2026-04/graphql.json
+/collections/harken-carbo-air-blocks/products.json
+/cart.json
+/browsing_context_suggestions.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/.well-known/shopify/fec/produce
+/shopify_pay/accelerated_checkout
+/cart
+/apps/secomapp_freegifts_get_order

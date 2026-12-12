@@ -1,0 +1,13 @@
+/graphql
+/wp-admin/admin-ajax.php
+/wp-json/rmg-sso/v1/state
+/manifest.json
+/article_stats_json_data.php
+/speculationrules.json
+/report-csp-violation
+/cdn-cgi/rum
+/wrapper/v2/pv-data
+/mms/v2/get_site_data
+/wrapper/v2/messages
+/wrapper/v2/meta-data
+/.well-known/shopify/monorail/unstable/produce_batch

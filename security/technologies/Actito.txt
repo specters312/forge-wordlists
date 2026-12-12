@@ -1,0 +1,13 @@
+/sta/upload
+/sta/CarpetaPrivate/Login
+/api/gatsby-source-boxofficeapi/movies
+/sta/CarpetaPublic/doEvent
+/swatches/ajax/media/
+/sta/
+/fr_be/swatches/ajax/media/
+/_/set_cookie
+/.well-known/shopify/monorail/unstable/produce_batch
+/_fragment
+/g/collect
+/cdn-cgi/rum
+/_/service_worker/6al0/sw_iframe.html

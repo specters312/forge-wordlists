@@ -1,0 +1,14 @@
+/api/most-popular/
+/show_img.php
+/wrapper/v2/pv-data
+/wrapper/v2/messages
+/wrapper/v2/meta-data
+/mms/v2/get_site_data
+/__siren/
+/resources/images/pixel/
+/resources/shared/responsive-sync/
+/resources/images/small_site_logo/
+/ws/piano/templatename/
+/com.snowplowanalytics.snowplow/tp2
+/_static/
+/track

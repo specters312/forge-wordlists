@@ -1,0 +1,14 @@
+/api/i18n/en
+/api/i18n/es
+/api/i18n/th
+/api/i18n/pt_BR
+/api/3/action/package_search
+/api/i18n/it
+/api/i18n/id
+/api/i18n/ja
+/api/i18n/en_GB
+/_tracking
+/dataset/
+/cdn-cgi/rum
+/dataset
+/organization/

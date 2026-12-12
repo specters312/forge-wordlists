@@ -1,0 +1,6 @@
+/wp-admin/admin-ajax.php
+/_next/image
+/xas/
+/contact/
+/.netlify/images
+/file/index

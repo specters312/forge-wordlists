@@ -1,0 +1,4 @@
+/settings/analyticstick.json
+/.well-known/shopify/monorail/unstable/produce_batch
+/cdn-cgi/rum
+/discussions/unansweredcount

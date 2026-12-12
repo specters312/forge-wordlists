@@ -1,0 +1,15 @@
+/wp-admin/admin-ajax.php
+/wp-content/plugins/wp-youtube-lyte/lyteCache.php
+/manifest.json
+/cdn-cgi/rum
+/collect
+/.well-known/shopify/monorail/unstable/produce_batch
+/__l5e/trackevents
+/datenschutz
+/_next/image
+/wp-json/pys-facebook/v1/event
+/https:/www.spryfuel.com/
+/datenschutz/
+/undefined
+/sst/g/collect
+/index.html

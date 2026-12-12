@@ -1,0 +1,3 @@
+/cart_output.php
+/processnaked.php
+/cdn-cgi/rum

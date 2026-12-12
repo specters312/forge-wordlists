@@ -1,0 +1,13 @@
+/community-forum/wp-admin/admin-ajax.php
+/wp-admin/admin-ajax.php
+/login/
+/wp-content/themes/NewsTime/thumb.php
+/wp-content/plugins/s2member/s2member-o.php
+/wp-content/webpc-passthru.php
+/wp-content/plugins/simple-post-thumbnails/timthumb.php
+/manifest.json
+/superpwa-manifest.json
+/cdn-cgi/rum
+/register/
+/cdn-cgi/speculation
+/_jb_static/

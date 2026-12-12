@@ -1,0 +1,16 @@
+/wp-admin/admin-ajax.php
+/ajax/api/JsonRPC/CustomerAccounts/
+/api/census/render-batch
+/cms_websites/cms_custom_css.php
+/cms_websites/cms_theme_custom_css.php
+/manifest.json
+/_dm/s/rt/scripts/ajax_ext.jsp
+/.well-known/shopify/monorail/unstable/produce_batch
+/contact
+/contact-us
+/cdn-cgi/rum
+/contact-us/
+/_static/
+/rts/collections/public/client/resources
+/contact/
+/ScriptResource.axd

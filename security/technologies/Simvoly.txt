@@ -1,0 +1,9 @@
+/clientRequestHandler/
+/cdn-cgi/rum
+/contact-us
+/free-wash
+/home
+/g/collect
+/_/set_cookie
+/contact
+/checkout

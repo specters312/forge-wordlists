@@ -1,0 +1,16 @@
+/commerce_google_tag_manager
+/api/vue-menu/mobile-menu-header
+/manifest.json
+/core/modules/statistics/statistics.php
+/cdn-cgi/rum
+/cart
+/report-csp-violation
+/cdn-cgi/speculation
+/g/collect
+/_Incapsula_Resource
+/_/set_cookie
+/ajaxblocks
+/nb-collector
+/en
+/sites/default/files/favicons/site.webmanifest
+/site.webmanifest

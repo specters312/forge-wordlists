@@ -1,0 +1,4 @@
+/api/Data/Plain/Stats/generateStats
+/de/
+/en/
+/themes/default/assets/favicon/site.webmanifest

@@ -1,0 +1,8 @@
+/wp-admin/admin-ajax.php
+/cdn-cgi/rum
+/shop/
+/cdn-cgi/speculation
+/wp-json/pys-facebook/v1/event
+/checkout-popup/
+/g/collect
+/wp-json/cleantalk-antispam/v1/alt_sessions

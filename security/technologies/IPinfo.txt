@@ -1,0 +1,6 @@
+/csp_reporter.php
+/.well-known/shopify/monorail/unstable/produce_batch
+/geoserver/BBDD_servidor_linux/wms
+/geoserver/LINUX_ECW_relieve/wms
+/search
+/cdn-cgi/rum

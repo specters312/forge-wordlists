@@ -1,0 +1,11 @@
+/manifest.json
+/rest/model/teleflora/eflorist/datepicker/DatePickerActor/getData
+/fall-flowers/cat1080004
+/rest/model/teleflora/eflorist/datepicker/DatePickerActor/validateMapBasedLocation
+/deal-of-the-day/prod740001
+/thanksgiving/cat1080009
+/bouquet/telefloras-sunset-shine-bouquet/p_ef_t26t305a
+/designers-choice/prod740001
+/marshalls
+/thanksgiving-flowers/cat5110052
+/bouquet/telefloras-pastel-paradise-bouquet/p_ef_tev76-7a

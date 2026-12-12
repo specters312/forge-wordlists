@@ -1,0 +1,2 @@
+/wp-json/wp/v2/web-app-manifest
+/wp.serviceworker

@@ -1,0 +1,3 @@
+/zf/layout/layout.asmx
+/zf/core/core.asmx
+/zf/layout/quickshop/quickshop.asmx
