@@ -9,7 +9,7 @@
     "official_spec"
   ],
   "date": "2026-11-01",
-  "at": 1797113239,
+  "at": 1797113656,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33043,6 +33043,19 @@
       }
     },
     {
+      "tech": "Gerrit",
+      "file": "Gerrit.txt",
+      "count": 84,
+      "sources": [
+        "official_docs"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 21,
+        "mobile_origins": 10
+      }
+    },
+    {
       "tech": "EraofEcom MTL",
       "file": "EraofEcom_MTL.txt",
       "count": 4,
@@ -33478,11 +33491,35 @@
       ]
     },
     {
+      "tech": "SonarQube",
+      "file": "SonarQube.txt",
+      "count": 111,
+      "sources": [
+        "official_client"
+      ]
+    },
+    {
+      "tech": "SonarQubes",
+      "file": "SonarQubes.txt",
+      "count": 111,
+      "sources": [
+        "official_client"
+      ]
+    },
+    {
       "tech": "Vault",
       "file": "Vault.txt",
       "count": 15,
       "sources": [
         "official_source"
+      ]
+    },
+    {
+      "tech": "n8n",
+      "file": "n8n.txt",
+      "count": 143,
+      "sources": [
+        "official_spec"
       ]
     }
   ]
