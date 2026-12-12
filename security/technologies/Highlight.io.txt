@@ -1,0 +1,13 @@
+/oauth/authorize
+/oauth/revoke
+/oauth/token
+/oauth/validate
+/callback/aws-mp
+/health
+/private
+/private/assets/{project_id}/{hash_val}
+/private/project-token/{project_id}
+/public
+/public/cors
+/slack-events
+/stripe-webhook

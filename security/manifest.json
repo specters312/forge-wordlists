@@ -10,7 +10,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797116974,
+  "at": 1797117364,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33528,6 +33528,14 @@
       ]
     },
     {
+      "tech": "Highlight.io",
+      "file": "Highlight.io.txt",
+      "count": 13,
+      "sources": [
+        "official_source"
+      ]
+    },
+    {
       "tech": "Keycloak",
       "file": "Keycloak.txt",
       "count": 14,
@@ -33549,6 +33557,14 @@
       "count": 137,
       "sources": [
         "official_spec"
+      ]
+    },
+    {
+      "tech": "Mendix",
+      "file": "Mendix.txt",
+      "count": 3,
+      "sources": [
+        "official_docs"
       ]
     },
     {
