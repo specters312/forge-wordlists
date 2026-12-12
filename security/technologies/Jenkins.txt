@@ -1,0 +1,6 @@
+/api/json
+/api/xml
+/crumbIssuer/api/json
+/job/JOB_NAME/api/xml
+/job/JOB_NAME/build
+/job/JOB_NAME/buildWithParameters

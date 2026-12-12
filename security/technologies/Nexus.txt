@@ -1,0 +1,8 @@
+/swagger.json
+/swagger.yaml
+/metrics/data
+/metrics/ping
+/metrics/prometheus
+/metrics/threads
+/v1/status
+/v1/status/writable

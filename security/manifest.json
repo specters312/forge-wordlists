@@ -4,10 +4,11 @@
     "github",
     "httparchive",
     "official_client",
-    "official_docs"
+    "official_docs",
+    "official_source"
   ],
   "date": "2026-11-01",
-  "at": 1797106654,
+  "at": 1797107706,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33231,6 +33232,19 @@
       }
     },
     {
+      "tech": "Jenkins",
+      "file": "Jenkins.txt",
+      "count": 6,
+      "sources": [
+        "official_docs"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 14,
+        "mobile_origins": 6
+      }
+    },
+    {
       "tech": "Orankl",
       "file": "Orankl.txt",
       "count": 3,
@@ -33309,6 +33323,14 @@
       "count": 13,
       "sources": [
         "official_docs"
+      ]
+    },
+    {
+      "tech": "Nexus",
+      "file": "Nexus.txt",
+      "count": 8,
+      "sources": [
+        "official_source"
       ]
     },
     {
