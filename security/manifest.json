@@ -9,7 +9,7 @@
     "official_spec"
   ],
   "date": "2026-11-01",
-  "at": 1797111757,
+  "at": 1797112220,
   "lists": [
     {
       "tech": "Open Graph",
@@ -4829,7 +4829,8 @@
       "file": "Django.txt",
       "count": 575,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_docs"
       ],
       "adoption": {
         "month": "2026-11-01",
@@ -33354,6 +33355,14 @@
       "tech": "Dropwizard",
       "file": "Dropwizard.txt",
       "count": 4,
+      "sources": [
+        "official_docs"
+      ]
+    },
+    {
+      "tech": "FastAPI",
+      "file": "FastAPI.txt",
+      "count": 3,
       "sources": [
         "official_docs"
       ]

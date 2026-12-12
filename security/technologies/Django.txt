@@ -1,3 +1,4 @@
+/admin/
 /login/
 /accounts/login/
 /_api/stats-service
@@ -78,7 +79,6 @@
 /api/v4/users/favorite-projects/
 /api/v4/users/profile/
 /users/login/
-/admin/
 /api/rest/v1/pages/4/
 /static/mapstore/configs/localConfig.json
 /api/v3/live_chat/manager_status/
