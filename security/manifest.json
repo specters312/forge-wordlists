@@ -9,7 +9,7 @@
     "official_spec"
   ],
   "date": "2026-11-01",
-  "at": 1797115439,
+  "at": 1797115801,
   "lists": [
     {
       "tech": "Open Graph",
@@ -23942,9 +23942,10 @@
     {
       "tech": "GitLab",
       "file": "GitLab.txt",
-      "count": 15,
+      "count": 1405,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_spec"
       ],
       "adoption": {
         "month": "2026-11-01",
@@ -33458,6 +33459,14 @@
       "tech": "Forgejo",
       "file": "Forgejo.txt",
       "count": 349,
+      "sources": [
+        "official_spec"
+      ]
+    },
+    {
+      "tech": "GitLab CI/CD",
+      "file": "GitLab_CI_CD.txt",
+      "count": 1390,
       "sources": [
         "official_spec"
       ]
