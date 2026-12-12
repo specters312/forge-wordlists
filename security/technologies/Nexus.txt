@@ -1,5 +1,6 @@
 /swagger.json
 /swagger.yaml
+/swagger.{type:json|yaml}
 /metrics/data
 /metrics/ping
 /metrics/prometheus

@@ -11,13 +11,20 @@
 /api/v1/notifications
 /api/v1/notifications/live
 /api/v1/openapi.yaml
+/api/v1/otlp/v1/metrics
 /api/v1/parse_query
 /api/v1/query
+/api/v1/query_cost
 /api/v1/query_exemplars
 /api/v1/query_range
+/api/v1/query_range_cost
+/api/v1/read
 /api/v1/rules
 /api/v1/scrape_pools
 /api/v1/scrape_pools/config
+/api/v1/search/label_names
+/api/v1/search/label_values
+/api/v1/search/metric_names
 /api/v1/series
 /api/v1/status/buildinfo
 /api/v1/status/config
@@ -30,3 +37,4 @@
 /api/v1/targets
 /api/v1/targets/metadata
 /api/v1/targets/relabel_steps
+/api/v1/write

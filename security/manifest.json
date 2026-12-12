@@ -8,7 +8,7 @@
     "official_source"
   ],
   "date": "2026-11-01",
-  "at": 1797108798,
+  "at": 1797109845,
   "lists": [
     {
       "tech": "Open Graph",
@@ -18257,7 +18257,7 @@
     {
       "tech": "Spring",
       "file": "Spring.txt",
-      "count": 85,
+      "count": 109,
       "sources": [
         "httparchive",
         "official_docs"
@@ -31245,7 +31245,7 @@
     {
       "tech": "Grafana",
       "file": "Grafana.txt",
-      "count": 23,
+      "count": 46,
       "sources": [
         "httparchive",
         "official_source"
@@ -33313,7 +33313,7 @@
     {
       "tech": "CouchDB",
       "file": "CouchDB.txt",
-      "count": 18,
+      "count": 38,
       "sources": [
         "official_docs"
       ],
@@ -33350,7 +33350,7 @@
     {
       "tech": "Nexus",
       "file": "Nexus.txt",
-      "count": 8,
+      "count": 9,
       "sources": [
         "official_source"
       ]
@@ -33358,7 +33358,7 @@
     {
       "tech": "Prometheus",
       "file": "Prometheus.txt",
-      "count": 32,
+      "count": 40,
       "sources": [
         "official_source"
       ]
