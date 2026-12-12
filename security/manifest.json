@@ -10,7 +10,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797116223,
+  "at": 1797116582,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33518,6 +33518,14 @@
       ]
     },
     {
+      "tech": "Kubernetes Dashboard",
+      "file": "Kubernetes_Dashboard.txt",
+      "count": 137,
+      "sources": [
+        "official_spec"
+      ]
+    },
+    {
       "tech": "Micronaut",
       "file": "Micronaut.txt",
       "count": 13,
@@ -33579,6 +33587,14 @@
       "count": 103,
       "sources": [
         "official_docs"
+      ]
+    },
+    {
+      "tech": "Retool",
+      "file": "Retool.txt",
+      "count": 96,
+      "sources": [
+        "official_spec"
       ]
     },
     {
