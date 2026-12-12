@@ -10,7 +10,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797118724,
+  "at": 1797119185,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33475,6 +33475,19 @@
       }
     },
     {
+      "tech": "i-MSCP",
+      "file": "i-MSCP.txt",
+      "count": 148,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 1,
+        "mobile_origins": 0
+      }
+    },
+    {
       "tech": "Appwrite",
       "file": "Appwrite.txt",
       "count": 921,
@@ -33520,6 +33533,14 @@
       "count": 3,
       "sources": [
         "official_docs"
+      ]
+    },
+    {
+      "tech": "FeatherPanel",
+      "file": "FeatherPanel.txt",
+      "count": 1171,
+      "sources": [
+        "official_source"
       ]
     },
     {
