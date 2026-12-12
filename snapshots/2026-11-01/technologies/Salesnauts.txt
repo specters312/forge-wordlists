@@ -1,0 +1,17 @@
+/metrics/ag/g/c
+/metrics/
+/assets/fonts/fpicons.woff
+/assets/images/white-panel.png
+/assets/scripts/main.min.js
+/assets/styles/style.css
+/cdn-cgi/rum
+/popups/index
+/cdn-cgi/challenge-platform/scripts/jsd/main.js
+/metrics/ga/g/c
+/products
+/assets/images/plugins/paidy.png
+/metrics/_/service_worker/6al0/sw.js
+/assets/images/plugins/amazonpay-positive.png
+/cdn-cgi/challenge-platform/h/b/scripts/jsd/f8df4d4a0cd6/main.js
+/cdn-cgi/challenge-platform/h/b/scripts/jsd/8340802ab0bb/main.js
+/cdn-cgi/challenge-platform/h/g/scripts/jsd/7c7fee70a876/main.js

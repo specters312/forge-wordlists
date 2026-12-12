@@ -1,0 +1,16 @@
+/images/drag-drop-bg.svg
+/images/favicon.ico
+/images/null.gif
+/templates/bootstrap_custom.css
+/templates/buttonlinkbase.css
+/templates/en/pendoSnippet.js
+/templates/progression.css
+/images/keyboard.png
+/js/dist/keyboard.rbundle.css
+/js/dist/keyboard.rbundle.js
+/js/dist/polyfills.rbundle.js
+/js/dist/runtime.rbundle.js
+/js/dist/shared.rbundle.css
+/js/dist/shared.rbundle.js
+/js/dist/vendors.rbundle.css
+/js/dist/vendors.rbundle.js

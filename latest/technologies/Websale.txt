@@ -1,0 +1,16 @@
+/websale8/
+/favicon.ico
+/$WS/diedruckerei/shopdata/shops/css/bundle-global.css
+/$WS/diedruckerei/shopdata/shops/css/empty.css
+/$WS/diedruckerei/shopdata/shops/css/staging/bundle-doofinder.css
+/$WS/diedruckerei/shopdata/shops/js/bundle-global.min.js
+/$WS/diedruckerei/shopdata/shops/js/bundle-oplib.min.js
+/$WS/diedruckerei/shopdata/shops/js/nobabel/bundle-global-libs.min.js
+/$WS/diedruckerei/shopdata/shops/libs/bootstrap/4.5.2/bootstrap.min.js
+/$WS/diedruckerei/shopdata/shops/libs/clipboard/2.0.11/clipboard.min.js
+/$WS/diedruckerei/shopdata/shops/libs/jquery/3.5.1/jquery-3.5.1.min.js
+/$WS/diedruckerei/shopdata/shops/libs/popper/1.16.1/popper.min.js
+/$WS/diedruckerei/shopdata/shops/libs/selectric/1.13.0/selectric/jquery.selectric.min.js
+/$WS/diedruckerei/shopdata/web/images-shops/shops/icons/global.svg
+/$WS/diedruckerei/websale8_shop-diedruckerei/benutzer/templates/js_min/emptybundle_321212d22b.min.js
+/metrics/

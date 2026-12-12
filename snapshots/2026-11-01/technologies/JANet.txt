@@ -1,0 +1,17 @@
+/wp-includes/js/jquery/jquery.min.js
+/wp-content/plugins/contact-form-7/includes/js/index.js
+/wp-includes/js/dist/hooks.min.js
+/wp-includes/js/dist/i18n.min.js
+/wp-content/plugins/contact-form-7/includes/swv/js/index.js
+/wp-includes/js/jquery/jquery-migrate.min.js
+/st-manager/impression/track
+/wp-content/plugins/contact-form-7/includes/css/styles.css
+/favicon.ico
+/wp-includes/js/wp-emoji-release.min.js
+/wp-admin/admin-ajax.php
+/_next/image
+/wp-content/themes/cocoon-master/webfonts/icomoon/fonts/icomoon.woff
+/wp-content/themes/cocoon-master/javascript.js
+/wp-includes/js/comment-reply.min.js
+/wp-content/themes/cocoon-child-master/javascript.js
+/wp-includes/js/dist/vendor/wp-polyfill.min.js

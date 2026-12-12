@@ -1,0 +1,17 @@
+/.well-known/shopify/monorail/unstable/produce_batch
+/geoserver/BBDD_servidor_linux/wms
+/geoserver/LINUX_ECW_relieve/wms
+/search
+/wp-includes/js/jquery/jquery.min.js
+/favicon.ico
+/images/favicon.png
+/css/normalize.css
+/wp-includes/js/jquery/jquery-migrate.min.js
+/csp_reporter.php
+/wp-includes/js/dist/hooks.min.js
+/cart.js
+/wp-includes/js/dist/i18n.min.js
+/wp-includes/js/wp-emoji-release.min.js
+/cdn-cgi/rum
+/css/components.css
+/wp-includes/js/jquery/ui/core.min.js

@@ -1,0 +1,17 @@
+/tick
+/collect
+/_next/static/chunks/1596-0601b28de1dc76eb.js
+/_next/static/chunks/2664-3da9a7effcc935be.js
+/_next/static/chunks/385-0ec0171052df2aeb.js
+/_next/static/chunks/5129-62e7baafeca70c14.js
+/_next/static/chunks/6511-87d0fee056379f46.js
+/_next/static/chunks/9883-3f53760a6294073b.js
+/_next/static/chunks/framework-75738a6c54ac7ad3.js
+/_next/static/chunks/main-b16d0800f86f879c.js
+/_next/static/css/36df0d7f22e1c6ad.css
+/_next/static/css/efe47fc4b8217def.css
+/api/geo
+/_next/static/chunks/4058-d40909e08ce35eeb.js
+/_next/static/chunks/pages/_app-aa617cc0e8d0293e.js
+/_next/static/chunks/webpack-d01bb7a71fdbdeb4.js
+/_next/static/css/4f4fb413a6e562d5.css

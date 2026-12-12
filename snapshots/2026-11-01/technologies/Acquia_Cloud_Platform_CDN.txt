@@ -1,0 +1,16 @@
+/core/assets/vendor/jquery/jquery.min.js
+/modules/contrib/google_tag/js/gtag.js
+/modules/contrib/google_tag/js/gtm.js
+/log-report-uri/reportOnly
+/modules/contrib/collapsiblock/theme/dist/collapsiblock.js
+/g/collect
+/_Incapsula_Resource
+/modules/contrib/canvas/packages/astro-hydration/dist/preload-helper.js
+/core/assets/vendor/once/once.min.js
+/core/misc/drupal.init.js
+/core/misc/drupal.js
+/core/misc/drupalSettingsLoader.js
+/themes/custom/cehd/favicon.ico
+/themes/custom/cehd/images/branding/sprites/lock-search-maroon.png
+/themes/custom/cehd/images/branding/wordmarks/UMTC-long-horizontal-reversed-digital.svg
+/analytics

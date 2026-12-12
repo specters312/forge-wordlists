@@ -1,0 +1,17 @@
+/core/assets/vendor/modernizr/modernizr.min.js
+/profiles/nasdaqir/modules/custom/nir_ckeditor_datatables/js/datatables.js
+/api/fanflow
+/favicon.ico
+/rb_bf77108mqp
+/ssl/ptqrlogin
+/content/content/common/images/svg-sprite/9dd0502b4985dc008fc85d880ff1104d.svg
+/content/content/common/fonts/inter/inter-latin-400.woff2
+/content/content/common/fonts/inter/inter-latin-600.woff2
+/profiles/nasdaqir/themes/custom/nir_base/dist/fonts/ndqfonticons.woff2
+/ccstore/v1/images/
+/etc.clientlibs/clientlibs/solar/gbds/quantum_core.lc-a04dce05d2cdbd3228c8f05a7ef75d81-lc.min.js
+/g/collect
+/_next/image/
+/rb_bf89404baq
+/static/1.1.0-rc-20261110-1.186112/js/popup-controller-container.js
+/static/1.1.0-rc-20261110-1.186112/js/spa-bundle.js

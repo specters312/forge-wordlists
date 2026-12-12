@@ -1,0 +1,15 @@
+/rest/io/session
+/rest/payment/payPal/smart_payment/handle_founding_sources
+/rest/payment/payPal/googlePay/handle_allowed_payment_methods
+/rest/io/session/
+/rest/payment/payPal/smart_payment/handle_founding_sources/
+/tpl/favicon_0.ico
+/wrapper-sw.js
+/rest/gtm/capi
+/favicon.ico
+/rest/io/item/last_seen
+/rest/gtm/capi/
+/rest/io/categorytree/children
+/g/collect
+/rest/io/categorytree
+/rest/io/customer

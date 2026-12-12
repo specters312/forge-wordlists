@@ -1,0 +1,17 @@
+/_next/image
+/sso/status
+/cdn-cgi/rum
+/sso/sdk.js
+/frs-api/classyql
+/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js
+/frs-api/csrf-token
+/frs-api/i18n/default-locale
+/frs-api/me
+/sso/ssobuild/js/iframeResizer.e5ecb41d52df30868660ebede6c2c531.js
+/static/global/images/user-icon.png
+/api/stripe-publishable-key
+/api/studio-renderer/client-headers-data
+/_next/static/media/country.7271d554.svg
+/api/studio-renderer/currency
+/api/studio-renderer/currency/convertible
+/api/studio-renderer/intelligent-ask-amount

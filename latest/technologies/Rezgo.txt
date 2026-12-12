@@ -1,0 +1,17 @@
+/js/ie8.polyfils.min.js
+/js/iframeResizer.contentWindow.min.js
+/js/iframeResizer.min.js
+/rezgo/templates/rezgo/css/font-awesome/css/all.min.css
+/rezgo/templates/rezgo/css/rezgo.css
+/rezgo/templates/rezgo/img/rezgo-logo.svg
+/favicon.ico
+/index
+/index_ajax.php
+/wp-includes/js/jquery/jquery.min.js
+/wp-content/plugins/rezgo/rezgo/templates/default/js/iframeResizer/iframeResizer.min.js
+/wp-admin/admin-ajax.php
+/wp-content/plugins/rezgo/rezgo/templates/default/css/bootstrap-modal.css
+/wp-content/plugins/rezgo/rezgo/templates/default/css/rezgo-modal.css
+/wp-includes/js/jquery/jquery-migrate.min.js
+/wp-content/plugins/rezgo/rezgo/templates/default/css/bootstrap.min.css
+/wp-content/plugins/rezgo/rezgo/templates/default/css/font-awesome/css/all.min.css

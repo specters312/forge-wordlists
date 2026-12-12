@@ -1,0 +1,15 @@
+/favicon.ico
+/cdn-cgi/rum
+/language/flags/en-GB.png
+/language/flags/de-DE.png
+/language/flags/en-US.png
+/js/common.js
+/js/plugins.php
+/js/styles/styles.php
+/cdn-cgi/challenge-platform/scripts/jsd/main.js
+/language/flags/es-ES.png
+/language/flags/fr-FR.png
+/language/flags/nl-NL.png
+/language/flags/dk-DK.png
+/language/flags/tr-TR.png
+/language/flags/he-IL.png

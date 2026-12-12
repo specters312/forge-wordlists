@@ -1,0 +1,16 @@
+/_____tmd_____/report
+/repTw.json
+/favicon.ico
+/_____tmd_____/punishTextFetch
+/ts
+/dss.js
+/app.gif
+/api-ucs-sso/auth/onecode/check
+/external/authenticate/wechat/authorizations
+/app/report
+/product-detail/Custom-Logo-Workout-Set-Full-Zip_1601689072900.html/_____tmd_____/report
+/search.htm/_____tmd_____/report
+/repWd.json
+/sso/qrstatus
+/hotel
+/product-detail/Fall-Hot-Sell-Spring-Women-Clothes_1601926999239.html/_____tmd_____/report

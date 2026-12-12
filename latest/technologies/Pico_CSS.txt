@@ -1,0 +1,16 @@
+/favicon.ico
+/cdn-cgi/rum
+/.well-known/shopify/monorail/unstable/produce_batch
+/api/session/1d57184f-9f22-45d2-b20f-bee0c0dea0a4
+/css/pico.min.css
+/assets/idoneos/icon-96.png
+/assets/pico.min.css
+/assets/site.css
+/cdn-cgi/challenge-platform/scripts/jsd/main.js
+/ads/adSelection.js
+/ads/catalog.json
+/ads/idoneosAd300x250.js
+/site.webmanifest
+/assets/siteNavigation.js
+/assets/themes.css
+/style.css

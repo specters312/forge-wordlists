@@ -1,0 +1,16 @@
+/subcat.ajx
+/getlogin.ajx
+/getcurrencyid.ajx
+/getlanguage.ajx
+/cdn-cgi/challenge-platform/scripts/jsd/main.js
+/getmessage.ajx
+/assets/cookies/banner.js
+/assets/cookies/cookie_consent.js
+/assets/freight_rate.js
+/assets/internetExplorer.js
+/assets/profinity/profinity_filter.js
+/assets/tbd_international_shipping.js
+/assets/address_validation/address_validation.css
+/assets/common_all_stores.js
+/assets/cookies/cookie_consent.css
+/assets/admin/utils_jQuery.js

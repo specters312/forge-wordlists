@@ -1,0 +1,15 @@
+/js/
+/fonts/icomoon/fonts/icomoon.ttf
+/de
+/en
+/js/modernizr.js
+/favicon.ico
+/favicons/site.webmanifest
+/build/website/main.ec53974e6e67f4592ade.css
+/build/website/main.ec53974e6e67f4592ade.js
+/temp/images/favicon.png
+/temp/manifest.json
+/build/website/fonts/SohoGothicPro-Italic.woff2
+/build/website/fonts/FiraSans-Regular.woff2
+/build/website/fonts/SohoGothicPro-BoldItalic.woff2
+/favicons/favicon.ico

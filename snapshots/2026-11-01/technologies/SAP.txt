@@ -1,0 +1,16 @@
+/favicon.ico
+/com.sap.portal.epcf.loader/script/optimize/js13_epcf.js
+/irj/portal
+/irj/rb_bf20655fdw
+/logon_ui_resources/layout/lf_bl.png
+/logon_ui_resources/layout/lf_br.png
+/logon_ui_resources/layout/lf_clip.png
+/logon_ui_resources/layout/lf_sb.png
+/logon_ui_resources/layout/lf_sl.png
+/logon_ui_resources/layout/lf_sr.png
+/logon_ui_resources/layout/lf_st.png
+/logon_ui_resources/layout/lf_tl.png
+/logon_ui_resources/layout/lf_tr.png
+/logon_ui_resources/layout/sap_logo.png
+/logon_ui_resources/css/ur/ur_nn6.css
+/com.sap.portal.theming.webdav.themeswebdavlistener/UR/ur/sap_tradeshow_plus/sf3.css

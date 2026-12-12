@@ -1,0 +1,17 @@
+/analytics/v2_upload
+/favicon.ico
+/collect
+/ssl/ptqrlogin
+/api/v3/login/qrcode/query
+/v1/cgi-bin/common/activity-dcreport
+/oauth/check
+/cdn-cgi/rum
+/SaaS/Login/WXQrCode/DescribeAuthSession
+/core/assets/vendor/jquery/jquery.min.js
+/xas/
+/speed
+/replay
+/api/v1/ip/risk
+/file
+/manifest.webmanifest
+/api/tools

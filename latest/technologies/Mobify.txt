@@ -1,0 +1,15 @@
+/ScriptResource.axd
+/WebResource.axd
+/s/resources/css/imodbase.css
+/css/calendar.min.css
+/s/resources/css/appstyles.css
+/scripts/Bundles/DefaultPageBundle.debug.js
+/scripts/enc-18167.js
+/scripts/fancybox/2.1.5/jquery.fancybox.css
+/favicon.ico
+/scripts/Common/imod_FloaterDiv.js
+/scripts/features/cms/calendarcontrol.js
+/controls/login/sts.ashx
+/images/icons/v2/common/calendar_ical_icon.png
+/exec/front/manage/async
+/ind-script/optimizer.php

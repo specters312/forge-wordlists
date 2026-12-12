@@ -1,0 +1,17 @@
+/scripts/slick-theme.css
+/scripts/slick.css
+/images/prefs/defaults.js
+/scripts/ionicons.min.css
+/scripts/slick.min.js
+/images/filtre_v3.min.css
+/images/v3.css
+/scripts/swiper.css
+/images/css/dist.css
+/scripts/fonts/ionicons.ttf
+/ajax_sepet.asp
+/images/footer-bank.png
+/ajax_sepet_mobil.asp
+/ajax-category-page.asp
+/images/css/akilli-icon.css
+/images/home_css.css
+/scripts/fonts/slick.woff

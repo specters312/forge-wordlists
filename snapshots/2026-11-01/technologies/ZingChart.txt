@@ -1,0 +1,15 @@
+/favicon.ico
+/ScriptResource.axd
+/cdn-cgi/rum
+/manifest.json
+/powersuite/library/framework/js/errorlog/jserrordetection.js.pagespeed.jm.5Sl0bkF_Au.js
+/powersuite/library/framework/js/flatpickr/flatpickr.min.js.pagespeed.jm.8LDf8oR-sV.js
+/powersuite/library/framework/js/gensuiteComponents/contactSearch.js.pagespeed.ce.lo8_Oh0tW6.js
+/powersuite/library/framework/js/helpme/helpme.js.pagespeed.ce._K0YbF0xcG.js
+/powersuite/library/framework/js/jquery-3.5.1/jquery-3.5.1.min.js.pagespeed.jm.A8biqtTJrt.js
+/powersuite/library/framework/js/moment/2.29.4/moment.js.pagespeed.jm.PPFcZNEW8W.js
+/powersuite/library/framework/js/zingChart/cfchart-html.js.pagespeed.jm.D1DZr9NxcO.js
+/backend/admin/frontend/web/index.php/template/cms-spaces
+/mod_pagespeed_beacon
+/powersuite/library/framework/css/helpme/A.helpme.css.pagespeed.cf.fsR8XKRIYl.css
+/cdn-cgi/challenge-platform/scripts/jsd/main.js

@@ -1,0 +1,17 @@
+/api/_sync-token
+/api/_sync-products
+/catalog/more_categories
+/catalog/filters
+/catalog/initial_categories
+/catalog/watched_videos
+/catalog/featured_categories
+/translations
+/visit
+/join
+/api/_sync-state
+/catalog
+/api/sessions
+/page_builder_blocks/platforms_devices/02_tablet_phone.png
+/g/collect
+/page_builder_blocks/platforms_devices/01_hand.png
+/sign_in

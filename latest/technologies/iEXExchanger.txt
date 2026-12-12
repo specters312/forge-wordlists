@@ -1,0 +1,15 @@
+/backend-api/client-api/v1/tech
+/images/favicons/favicon-32x32.png
+/backend-api/client-api/v1/ping
+/en/runtime/theme-init.js
+/en/chunk-dt6IjXE5.js
+/en/chunk-4BY01HvZ.js
+/en/
+/en/chunk-C9yOwMO6.js
+/images/favicons/favicon.ico
+/backend-api/client-api/v1/home-components
+/en/chunk-CYuYmSuS.js
+/en/chunk-7ek2m0ji.js
+/en/chunk-BGxuwkXK.js
+/en/chunk-BpmUdUvV.js
+/en/chunk-Dfa98_5Z.js

@@ -1,0 +1,17 @@
+/sw.js
+/static/css-build/roar/runner/social-ux-non-critical.css
+/static/dist/social-ux/1919.3549d542a7daf125db49.bundle.mjs
+/static/dist/social-ux/runtime.3c440c0fc3e16a8df07e.bundle.mjs
+/media-library/image.jpg
+/media-library/image.png
+/res/find_and_replace/customizations
+/r/kappa/api/v2/reader/integration_proxy
+/static/dist/social-ux/main.f7e35e8fa3d623dc32de.bundle.mjs
+/res/load_more_posts/data.js
+/api/event
+/static/fonts/fontawesome/4.6.3/fontawesome-webfont.woff2
+/static/dist/social-ux/9027.41a9a024c1d0d4e4aec4.bundle.mjs
+/manifest.json
+/static/dist/social-ux/4585.04aeefd022002a059cf9.bundle.mjs
+/static/dist/social-ux/main.582cd3d4c4ecca704cbe.bundle.mjs
+/static/dist/social-ux/7246.b9944714ca48fe180877.bundle.mjs

@@ -1,0 +1,16 @@
+/cdn-cgi/rum
+/provinciaspa/webservice/getThumb.jsp
+/__build/icons/spritemap.svg
+/favicon.ico
+/wp-includes/js/jquery/jquery.min.js
+/cdn-cgi/challenge-platform/scripts/jsd/main.js
+/wp-includes/js/jquery/jquery-migrate.min.js
+/gazzettadelmezzogiorno/webservice/getThumb.jsp
+/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+/__assets/img/icons/search.svg
+/__assets/img/share/logo-immedia.svg
+/__assets/img/share/quotidiano-nazionale.svg
+/__assets/img/share/spacer/square_800x800.png
+/__build/css/app.css
+/__build/js/app.js
+/vnp/webservice/getThumb.jsp

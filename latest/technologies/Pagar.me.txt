@@ -1,0 +1,16 @@
+/cdn-cgi/rum
+/favicon.ico
+/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+/api/commuting2/get-configuration
+/js/lib/ccard.js
+/js/mage/cookies.js
+/js/mage/translate.js
+/js/prototype/prototype.js
+/js/prototype/validation.js
+/js/scriptaculous/builder.js
+/js/scriptaculous/controls.js
+/js/scriptaculous/dragdrop.js
+/js/scriptaculous/effects.js
+/js/scriptaculous/slider.js
+/js/varien/form.js
+/js/varien/js.js
