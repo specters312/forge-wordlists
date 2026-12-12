@@ -9,7 +9,7 @@
     "official_spec"
   ],
   "date": "2026-11-01",
-  "at": 1797112220,
+  "at": 1797112771,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33411,6 +33411,14 @@
       "tech": "Microsoft Azure",
       "file": "Microsoft_Azure.txt",
       "count": 16,
+      "sources": [
+        "official_spec"
+      ]
+    },
+    {
+      "tech": "MongoDB Atlas",
+      "file": "MongoDB_Atlas.txt",
+      "count": 369,
       "sources": [
         "official_spec"
       ]
