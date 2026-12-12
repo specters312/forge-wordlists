@@ -10,7 +10,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797119185,
+  "at": 1797119544,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33486,6 +33486,14 @@
         "desktop_origins": 1,
         "mobile_origins": 0
       }
+    },
+    {
+      "tech": "AlternC",
+      "file": "AlternC.txt",
+      "count": 146,
+      "sources": [
+        "official_source"
+      ]
     },
     {
       "tech": "Appwrite",
