@@ -1,0 +1,14 @@
+/admin
+/admin/realms
+/admin/realms/{realm}/admin-events
+/admin/realms/{realm}/client-session-stats
+/admin/realms/{realm}/clients
+/admin/realms/{realm}/default-default-client-scopes
+/admin/realms/{realm}/default-groups
+/admin/realms/{realm}/default-optional-client-scopes
+/admin/realms/{realm}/events
+/admin/realms/{realm}/groups
+/admin/realms/{realm}/partial-export
+/admin/realms/{realm}/roles
+/admin/realms/{realm}/users
+/admin/serverinfo

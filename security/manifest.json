@@ -8,7 +8,7 @@
     "official_source"
   ],
   "date": "2026-11-01",
-  "at": 1797108174,
+  "at": 1797108798,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33311,11 +33311,32 @@
       }
     },
     {
+      "tech": "CouchDB",
+      "file": "CouchDB.txt",
+      "count": 18,
+      "sources": [
+        "official_docs"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 0,
+        "mobile_origins": 1
+      }
+    },
+    {
       "tech": "Dropwizard",
       "file": "Dropwizard.txt",
       "count": 4,
       "sources": [
         "official_docs"
+      ]
+    },
+    {
+      "tech": "Keycloak",
+      "file": "Keycloak.txt",
+      "count": 14,
+      "sources": [
+        "official_source"
       ]
     },
     {
