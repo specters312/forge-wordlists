@@ -9,7 +9,7 @@
     "official_spec"
   ],
   "date": "2026-11-01",
-  "at": 1797110739,
+  "at": 1797111081,
   "lists": [
     {
       "tech": "Open Graph",
@@ -25033,9 +25033,10 @@
     {
       "tech": "Docker",
       "file": "Docker.txt",
-      "count": 5,
+      "count": 103,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_spec"
       ],
       "adoption": {
         "month": "2026-11-01",
@@ -33339,6 +33340,14 @@
       "count": 14,
       "sources": [
         "official_source"
+      ]
+    },
+    {
+      "tech": "Kubernetes",
+      "file": "Kubernetes.txt",
+      "count": 68,
+      "sources": [
+        "official_spec"
       ]
     },
     {
