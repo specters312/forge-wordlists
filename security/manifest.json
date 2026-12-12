@@ -9,7 +9,7 @@
     "official_spec"
   ],
   "date": "2026-11-01",
-  "at": 1797113920,
+  "at": 1797114296,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33173,6 +33173,19 @@
       }
     },
     {
+      "tech": "Bugzilla",
+      "file": "Bugzilla.txt",
+      "count": 40,
+      "sources": [
+        "official_docs"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 15,
+        "mobile_origins": 10
+      }
+    },
+    {
       "tech": "Loja Mestre",
       "file": "Loja_Mestre.txt",
       "count": 7,
@@ -33300,6 +33313,19 @@
         "month": "2026-11-01",
         "desktop_origins": 6,
         "mobile_origins": 7
+      }
+    },
+    {
+      "tech": "MantisBT",
+      "file": "MantisBT.txt",
+      "count": 38,
+      "sources": [
+        "official_spec"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 11,
+        "mobile_origins": 1
       }
     },
     {
