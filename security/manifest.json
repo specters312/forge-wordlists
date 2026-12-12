@@ -6,10 +6,11 @@
     "official_client",
     "official_docs",
     "official_source",
-    "official_spec"
+    "official_spec",
+    "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797115801,
+  "at": 1797116223,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33327,6 +33328,19 @@
         "month": "2026-11-01",
         "desktop_origins": 6,
         "mobile_origins": 7
+      }
+    },
+    {
+      "tech": "Atlassian Bitbucket",
+      "file": "Atlassian_Bitbucket.txt",
+      "count": 173,
+      "sources": [
+        "sdk_package"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 10,
+        "mobile_origins": 2
       }
     },
     {
