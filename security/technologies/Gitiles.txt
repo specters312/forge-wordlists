@@ -1,0 +1,8 @@
+/+archive
+/+blame
+/+diff
+/+doc
+/+grep
+/+log
+/+refs
+/+show
