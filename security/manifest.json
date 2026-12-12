@@ -5,10 +5,11 @@
     "httparchive",
     "official_client",
     "official_docs",
-    "official_source"
+    "official_source",
+    "official_spec"
   ],
   "date": "2026-11-01",
-  "at": 1797110016,
+  "at": 1797110739,
   "lists": [
     {
       "tech": "Open Graph",
@@ -8117,9 +8118,10 @@
     {
       "tech": "Elasticsearch",
       "file": "Elasticsearch.txt",
-      "count": 349,
+      "count": 407,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_spec"
       ],
       "adoption": {
         "month": "2026-11-01",
