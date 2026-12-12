@@ -9,7 +9,7 @@
     "official_spec"
   ],
   "date": "2026-11-01",
-  "at": 1797114296,
+  "at": 1797114640,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33108,6 +33108,19 @@
       }
     },
     {
+      "tech": "Cachet",
+      "file": "Cachet.txt",
+      "count": 26,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 18,
+        "mobile_origins": 10
+      }
+    },
+    {
       "tech": "OpenPay",
       "file": "OpenPay.txt",
       "count": 6,
@@ -33365,6 +33378,19 @@
         "month": "2026-11-01",
         "desktop_origins": 1,
         "mobile_origins": 2
+      }
+    },
+    {
+      "tech": "Flyspray",
+      "file": "Flyspray.txt",
+      "count": 41,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 1,
+        "mobile_origins": 1
       }
     },
     {
