@@ -1,3 +1,11 @@
+/api/annotations
+/api/admin/stats
+/api/dashboards/home
+/api/dashboards/tags
+/api/datasources
+/api/health
+/api/login/ping
+/api/user
 /api/ds/query
 /login
 /api/recording-rules/writer
@@ -6,9 +14,10 @@
 /api/plugins/grafana-pyroscope-app/settings
 /api/prometheus/grafana/api/v1/rules
 /grafana/api/ds/query
-/api/annotations
 /api/plugins/grafana-metricsdrilldown-app/settings
 /api/plugins/grafana-exploretraces-app/settings
+/healthz
+/metrics
 /ofrep/v1/evaluate/flags
 /bootdata
 /user/password/send-reset-email

@@ -8,7 +8,7 @@
     "official_source"
   ],
   "date": "2026-11-01",
-  "at": 1797107706,
+  "at": 1797108174,
   "lists": [
     {
       "tech": "Open Graph",
@@ -31245,9 +31245,10 @@
     {
       "tech": "Grafana",
       "file": "Grafana.txt",
-      "count": 14,
+      "count": 23,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",
@@ -33329,6 +33330,14 @@
       "tech": "Nexus",
       "file": "Nexus.txt",
       "count": 8,
+      "sources": [
+        "official_source"
+      ]
+    },
+    {
+      "tech": "Prometheus",
+      "file": "Prometheus.txt",
+      "count": 32,
       "sources": [
         "official_source"
       ]
