@@ -2,10 +2,12 @@
   "kind": "security-focused",
   "sources": [
     "github",
-    "httparchive"
+    "httparchive",
+    "official_client",
+    "official_docs"
   ],
   "date": "2026-11-01",
-  "at": 1797099690,
+  "at": 1797105677,
   "lists": [
     {
       "tech": "Open Graph",
@@ -18254,9 +18256,10 @@
     {
       "tech": "Spring",
       "file": "Spring.txt",
-      "count": 58,
+      "count": 85,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_docs"
       ],
       "adoption": {
         "month": "2026-11-01",
@@ -33264,6 +33267,32 @@
         "month": "2026-11-01",
         "desktop_origins": 6,
         "mobile_origins": 7
+      }
+    },
+    {
+      "tech": "Artifactory",
+      "file": "Artifactory.txt",
+      "count": 6,
+      "sources": [
+        "official_client"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 1,
+        "mobile_origins": 3
+      }
+    },
+    {
+      "tech": "Artifactory Web Server",
+      "file": "Artifactory_Web_Server.txt",
+      "count": 6,
+      "sources": [
+        "official_client"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 1,
+        "mobile_origins": 3
       }
     }
   ]

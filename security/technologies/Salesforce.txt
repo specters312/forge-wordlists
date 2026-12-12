@@ -906,6 +906,7 @@
 /webruntime/api/services/data/v68.0/connect/sites/0DMHu00000111dFOAQ/cms/delivery/contents
 /webruntime/api/services/data/v68.0/connect/sites/0DMVj0000000GnyOAE/cms/delivery/contents
 /@api/deki/events/page-view/1/consumption
+/actuator/info
 /aems/login.do
 /api/2023-07/graphql.json
 /api/checkout/pub/regions
@@ -2921,7 +2922,6 @@
 /MyChart/bundles/core-5-en-US
 /MyChart/bundles/react-core
 /SessionInfo/GetSessionInfoFromCookie
-/actuator/info
 /assets/main
 /bin/ping/getClientLibUrl
 /black-friday

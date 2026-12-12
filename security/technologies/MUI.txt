@@ -902,6 +902,7 @@
 /settings/websitename
 /site/settings.json
 /siteConfig
+/actuator/health/ping
 /api/app-labels/config/en
 /api/gibportal-file/file/getFile
 /api/merkl/campaigns
@@ -2691,7 +2692,6 @@
 /v2/Business/GetNextAvailableDate
 /wp-json/bra/v1/newsletter-signup
 /Sessions
-/actuator/health/ping
 /backend/stores/properties/enabled
 /cadastro
 /integrations

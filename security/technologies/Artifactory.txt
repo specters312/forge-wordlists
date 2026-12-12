@@ -1,0 +1,6 @@
+/api/replication/
+/api/repositories/
+/api/search/
+/api/security/
+/api/storageinfo
+/api/system/
