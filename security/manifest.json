@@ -9,7 +9,7 @@
     "official_spec"
   ],
   "date": "2026-11-01",
-  "at": 1797114640,
+  "at": 1797115071,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33407,6 +33407,14 @@
       }
     },
     {
+      "tech": "Appwrite",
+      "file": "Appwrite.txt",
+      "count": 921,
+      "sources": [
+        "official_spec"
+      ]
+    },
+    {
       "tech": "Azure Compute",
       "file": "Azure_Compute.txt",
       "count": 16,
@@ -33556,6 +33564,14 @@
       "count": 111,
       "sources": [
         "official_client"
+      ]
+    },
+    {
+      "tech": "Twilio",
+      "file": "Twilio.txt",
+      "count": 105,
+      "sources": [
+        "official_spec"
       ]
     },
     {
