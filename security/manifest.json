@@ -14,7 +14,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797136589,
+  "at": 1797137027,
   "lists": [
     {
       "tech": "Open Graph",
@@ -32566,6 +32566,19 @@
       }
     },
     {
+      "tech": "otrs",
+      "file": "otrs.txt",
+      "count": 4,
+      "sources": [
+        "community_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 40,
+        "mobile_origins": 29
+      }
+    },
+    {
       "tech": "AngularDart",
       "file": "AngularDart.txt",
       "count": 24,
@@ -33200,6 +33213,19 @@
         "month": "2026-11-01",
         "desktop_origins": 18,
         "mobile_origins": 10
+      }
+    },
+    {
+      "tech": "Phabricator",
+      "file": "Phabricator.txt",
+      "count": 417,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 17,
+        "mobile_origins": 11
       }
     },
     {
