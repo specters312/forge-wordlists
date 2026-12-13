@@ -12,7 +12,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797124927,
+  "at": 1797125434,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33564,6 +33564,14 @@
       ]
     },
     {
+      "tech": "Cloudflare Workers",
+      "file": "Cloudflare_Workers.txt",
+      "count": 91,
+      "sources": [
+        "official_spec"
+      ]
+    },
+    {
       "tech": "DirectAdmin",
       "file": "DirectAdmin.txt",
       "count": 36,
@@ -33769,6 +33777,14 @@
       "count": 103,
       "sources": [
         "official_docs"
+      ]
+    },
+    {
+      "tech": "Railway",
+      "file": "Railway.txt",
+      "count": 2,
+      "sources": [
+        "official_client"
       ]
     },
     {

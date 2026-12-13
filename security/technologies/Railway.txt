@@ -1,0 +1,2 @@
+/graphql/internal
+/graphql/v2
