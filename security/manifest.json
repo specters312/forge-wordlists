@@ -12,7 +12,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797125434,
+  "at": 1797126026,
   "lists": [
     {
       "tech": "Open Graph",
@@ -27041,9 +27041,10 @@
     {
       "tech": "Tiki Wiki CMS Groupware",
       "file": "Tiki_Wiki_CMS_Groupware.txt",
-      "count": 12,
+      "count": 383,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",
@@ -28380,9 +28381,10 @@
     {
       "tech": "Redmine",
       "file": "Redmine.txt",
-      "count": 4,
+      "count": 44,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",
