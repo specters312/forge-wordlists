@@ -1,6 +1,8 @@
 {
   "kind": "security-focused",
   "sources": [
+    "community_client",
+    "community_docs",
     "github",
     "httparchive",
     "official_client",
@@ -10,7 +12,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797119544,
+  "at": 1797120017,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33528,6 +33530,14 @@
       ]
     },
     {
+      "tech": "DirectAdmin",
+      "file": "DirectAdmin.txt",
+      "count": 36,
+      "sources": [
+        "community_client"
+      ]
+    },
+    {
       "tech": "Dropwizard",
       "file": "Dropwizard.txt",
       "count": 4,
@@ -33733,6 +33743,14 @@
       "count": 15,
       "sources": [
         "official_source"
+      ]
+    },
+    {
+      "tech": "VirtFusion",
+      "file": "VirtFusion.txt",
+      "count": 73,
+      "sources": [
+        "community_docs"
       ]
     },
     {
