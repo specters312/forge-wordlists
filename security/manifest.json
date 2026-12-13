@@ -12,7 +12,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797132059,
+  "at": 1797132624,
   "lists": [
     {
       "tech": "Open Graph",
@@ -28022,6 +28022,19 @@
       }
     },
     {
+      "tech": "BookStack",
+      "file": "BookStack.txt",
+      "count": 51,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 203,
+        "mobile_origins": 127
+      }
+    },
+    {
       "tech": "Hansel",
       "file": "Hansel.txt",
       "count": 31,
@@ -33589,6 +33602,14 @@
       "count": 26,
       "sources": [
         "official_spec"
+      ]
+    },
+    {
+      "tech": "Bagisto",
+      "file": "Bagisto.txt",
+      "count": 36,
+      "sources": [
+        "official_source"
       ]
     },
     {
