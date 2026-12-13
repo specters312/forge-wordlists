@@ -12,7 +12,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797122974,
+  "at": 1797123448,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33633,6 +33633,14 @@
       "count": 224,
       "sources": [
         "official_spec"
+      ]
+    },
+    {
+      "tech": "HashiCorp Cloud Platform",
+      "file": "HashiCorp_Cloud_Platform.txt",
+      "count": 222,
+      "sources": [
+        "official_client"
       ]
     },
     {
