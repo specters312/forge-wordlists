@@ -12,7 +12,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797129081,
+  "at": 1797129524,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33831,6 +33831,14 @@
       "tech": "Retool",
       "file": "Retool.txt",
       "count": 96,
+      "sources": [
+        "official_spec"
+      ]
+    },
+    {
+      "tech": "Solidus",
+      "file": "Solidus.txt",
+      "count": 103,
       "sources": [
         "official_spec"
       ]
