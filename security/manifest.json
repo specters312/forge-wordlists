@@ -13,7 +13,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797135163,
+  "at": 1797135494,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33951,6 +33951,14 @@
       ]
     },
     {
+      "tech": "SQL Buddy",
+      "file": "SQL_Buddy.txt",
+      "count": 23,
+      "sources": [
+        "official_source"
+      ]
+    },
+    {
       "tech": "Solidus",
       "file": "Solidus.txt",
       "count": 103,
@@ -34028,6 +34036,14 @@
       "count": 143,
       "sources": [
         "official_spec"
+      ]
+    },
+    {
+      "tech": "phpPgAdmin",
+      "file": "phpPgAdmin.txt",
+      "count": 47,
+      "sources": [
+        "official_source"
       ]
     }
   ]
