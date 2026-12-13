@@ -1,0 +1,10 @@
+/api/jcr/v1/nodes
+/api/jcr/v1/nodes/{id}/children
+/api/jcr/v1/nodes/{id}/moveto/{newName}
+/api/jcr/v1/nodes/{id}/properties/{subElement}
+/api/jcr/v1/paths
+/api/jcr/v1/paths/{path}
+/api/jcr/v1/types
+/api/jcr/v1/types/{type}
+/api/jcr/v1/version
+/api/jcr/v1/{workspace}/{language}/query
