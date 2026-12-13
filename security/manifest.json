@@ -12,7 +12,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797129524,
+  "at": 1797129889,
   "lists": [
     {
       "tech": "Open Graph",
@@ -23139,9 +23139,10 @@
     {
       "tech": "Zen Cart",
       "file": "Zen_Cart.txt",
-      "count": 10,
+      "count": 100,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",
@@ -26238,9 +26239,10 @@
     {
       "tech": "OXID eShop",
       "file": "OXID_eShop.txt",
-      "count": 17,
+      "count": 19,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",
