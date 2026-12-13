@@ -1,0 +1,5 @@
+/adminer/index.php
+/compile.php
+/editor/example.php
+/editor/index.php
+/lang.php

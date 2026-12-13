@@ -13,7 +13,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797135494,
+  "at": 1797135988,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33631,6 +33631,14 @@
       }
     },
     {
+      "tech": "Adminer",
+      "file": "Adminer.txt",
+      "count": 5,
+      "sources": [
+        "official_source"
+      ]
+    },
+    {
       "tech": "AlternC",
       "file": "AlternC.txt",
       "count": 146,
@@ -33732,6 +33740,14 @@
       "count": 3,
       "sources": [
         "official_docs"
+      ]
+    },
+    {
+      "tech": "Faveo",
+      "file": "Faveo.txt",
+      "count": 357,
+      "sources": [
+        "official_source"
       ]
     },
     {
