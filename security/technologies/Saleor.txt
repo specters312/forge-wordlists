@@ -1,0 +1,9 @@
+/graphql/
+/.well-known/jwks.json
+/image/{instance_id}/
+/media/
+/plugins/channel/{channel_slug}/{plugin_id}/
+/plugins/global/{plugin_id}/
+/plugins/{plugin_id}/
+/static/{path}
+/thumbnail/{instance_id}/{size}/

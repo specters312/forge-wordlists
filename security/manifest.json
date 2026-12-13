@@ -12,7 +12,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797128315,
+  "at": 1797129081,
   "lists": [
     {
       "tech": "Open Graph",
@@ -27968,9 +27968,10 @@
     {
       "tech": "Sylius",
       "file": "Sylius.txt",
-      "count": 4,
+      "count": 158,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",
@@ -33427,6 +33428,19 @@
         "month": "2026-11-01",
         "desktop_origins": 11,
         "mobile_origins": 1
+      }
+    },
+    {
+      "tech": "Saleor",
+      "file": "Saleor.txt",
+      "count": 9,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 3,
+        "mobile_origins": 6
       }
     },
     {
