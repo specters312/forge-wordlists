@@ -7,12 +7,13 @@
     "httparchive",
     "official_client",
     "official_docs",
+    "official_sdk",
     "official_source",
     "official_spec",
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797133388,
+  "at": 1797133993,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33552,6 +33553,19 @@
       }
     },
     {
+      "tech": "Statping",
+      "file": "Statping.txt",
+      "count": 44,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 1,
+        "mobile_origins": 1
+      }
+    },
+    {
       "tech": "CouchDB",
       "file": "CouchDB.txt",
       "count": 38,
@@ -33631,6 +33645,14 @@
       "count": 36,
       "sources": [
         "official_source"
+      ]
+    },
+    {
+      "tech": "Checkly",
+      "file": "Checkly.txt",
+      "count": 59,
+      "sources": [
+        "official_sdk"
       ]
     },
     {
