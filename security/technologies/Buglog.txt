@@ -1,0 +1,9 @@
+/hq/index.cfm
+/index.cfm
+/listeners/bugLogListenerREST.cfm
+/mobile/index.cfm
+/mobile/proxy.cfm
+/util/processQueue.cfm
+/util/purgeHistory.cfm
+/util/renderDigest.cfm
+/util/sendDigest.cfm

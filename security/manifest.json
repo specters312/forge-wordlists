@@ -14,7 +14,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797137027,
+  "at": 1797137365,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33748,11 +33748,27 @@
       ]
     },
     {
+      "tech": "Buglog",
+      "file": "Buglog.txt",
+      "count": 9,
+      "sources": [
+        "official_source"
+      ]
+    },
+    {
       "tech": "Checkly",
       "file": "Checkly.txt",
       "count": 59,
       "sources": [
         "official_sdk"
+      ]
+    },
+    {
+      "tech": "ClickUp",
+      "file": "ClickUp.txt",
+      "count": 106,
+      "sources": [
+        "community_client"
       ]
     },
     {
