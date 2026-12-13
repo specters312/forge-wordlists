@@ -1,3 +1,4 @@
+/admin.php
 /adaptive.php
 /image.php
 /store/image.php
