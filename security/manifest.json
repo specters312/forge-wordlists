@@ -12,7 +12,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797126026,
+  "at": 1797126447,
   "lists": [
     {
       "tech": "Open Graph",
@@ -25546,9 +25546,10 @@
     {
       "tech": "osTicket",
       "file": "osTicket.txt",
-      "count": 17,
+      "count": 71,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",
