@@ -12,7 +12,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797120886,
+  "at": 1797121446,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33620,6 +33620,14 @@
       "count": 13,
       "sources": [
         "official_source"
+      ]
+    },
+    {
+      "tech": "Intel Active Management Technology",
+      "file": "Intel_Active_Management_Technology.txt",
+      "count": 2,
+      "sources": [
+        "community_client"
       ]
     },
     {
