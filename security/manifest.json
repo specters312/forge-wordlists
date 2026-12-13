@@ -12,7 +12,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797122047,
+  "at": 1797122469,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33540,6 +33540,14 @@
       "count": 26,
       "sources": [
         "official_spec"
+      ]
+    },
+    {
+      "tech": "Cloudera",
+      "file": "Cloudera.txt",
+      "count": 35,
+      "sources": [
+        "official_client"
       ]
     },
     {
