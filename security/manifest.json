@@ -12,7 +12,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797127773,
+  "at": 1797128315,
   "lists": [
     {
       "tech": "Open Graph",
@@ -24623,9 +24623,10 @@
     {
       "tech": "HCL Domino",
       "file": "HCL_Domino.txt",
-      "count": 1,
+      "count": 115,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_spec"
       ],
       "adoption": {
         "month": "2026-11-01",
@@ -33618,6 +33619,14 @@
       "count": 1171,
       "sources": [
         "official_source"
+      ]
+    },
+    {
+      "tech": "Filamentphp",
+      "file": "Filamentphp.txt",
+      "count": 1,
+      "sources": [
+        "official_docs"
       ]
     },
     {
