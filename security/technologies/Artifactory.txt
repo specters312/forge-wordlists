@@ -15,9 +15,11 @@
 /api/security/users
 /api/security/users/{name}
 /api/storage/{repoKey}/{path}
+/api/storage/{repo}/{path}
 /api/storageinfo
 /api/system/
 /api/system/configuration
 /api/system/info
 /api/system/ping
 /api/system/version
+/api/{operation}/{repo}/{path}

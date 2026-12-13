@@ -12,7 +12,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797131792,
+  "at": 1797132059,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33463,7 +33463,7 @@
     {
       "tech": "Artifactory",
       "file": "Artifactory.txt",
-      "count": 23,
+      "count": 25,
       "sources": [
         "official_client"
       ],
@@ -33476,7 +33476,7 @@
     {
       "tech": "Artifactory Web Server",
       "file": "Artifactory_Web_Server.txt",
-      "count": 23,
+      "count": 25,
       "sources": [
         "official_client"
       ],
