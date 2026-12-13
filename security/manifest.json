@@ -12,7 +12,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797129889,
+  "at": 1797130452,
   "lists": [
     {
       "tech": "Open Graph",
@@ -28075,9 +28075,10 @@
     {
       "tech": "Smartstore",
       "file": "Smartstore.txt",
-      "count": 9,
+      "count": 297,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",
