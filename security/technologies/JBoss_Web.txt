@@ -1,0 +1,4 @@
+/console
+/management
+/management/add-content
+/management/subsystem/undertow/server/default-server

@@ -12,7 +12,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797120430,
+  "at": 1797120886,
   "lists": [
     {
       "tech": "Open Graph",
@@ -27933,6 +27933,19 @@
         "month": "2026-11-01",
         "desktop_origins": 173,
         "mobile_origins": 165
+      }
+    },
+    {
+      "tech": "JBoss Web",
+      "file": "JBoss_Web.txt",
+      "count": 4,
+      "sources": [
+        "official_docs"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 154,
+        "mobile_origins": 183
       }
     },
     {
