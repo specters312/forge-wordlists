@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797236230,
+  "at": 1797236662,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33343,6 +33343,19 @@
       "adoption": {
         "month": "2026-11-01",
         "desktop_origins": 12,
+        "mobile_origins": 12
+      }
+    },
+    {
+      "tech": "RapidSpike",
+      "file": "RapidSpike.txt",
+      "count": 3,
+      "sources": [
+        "official_docs"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 11,
         "mobile_origins": 12
       }
     },
