@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797232139,
+  "at": 1797232591,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33875,6 +33875,14 @@
       "tech": "Bagisto",
       "file": "Bagisto.txt",
       "count": 36,
+      "sources": [
+        "official_source"
+      ]
+    },
+    {
+      "tech": "Bludit",
+      "file": "Bludit.txt",
+      "count": 40,
       "sources": [
         "official_source"
       ]
