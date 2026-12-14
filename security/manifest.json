@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797281312,
+  "at": 1797281736,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34935,6 +34935,14 @@
       "count": 222,
       "sources": [
         "official_client"
+      ]
+    },
+    {
+      "tech": "Higher Logic Vanilla",
+      "file": "Higher_Logic_Vanilla.txt",
+      "count": 135,
+      "sources": [
+        "official_docs"
       ]
     },
     {
