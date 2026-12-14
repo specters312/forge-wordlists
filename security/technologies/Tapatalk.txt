@@ -1,0 +1,4 @@
+/mobiquo/mbqFrame/jsonTest.php
+/mobiquo/upload.php
+/mobiquo/mobiquo.php
+/mobiquo/tapatalk.php
