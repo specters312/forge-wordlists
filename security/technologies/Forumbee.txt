@@ -1,0 +1,14 @@
+/api/2/categories
+/api/2/categories/{category_link}/followers
+/api/2/categories/{category_link}/security/users
+/api/2/category/{category_link}
+/api/2/groups
+/api/2/groups/{group_key}/users
+/api/2/metrics/categories
+/api/2/metrics/pageviews
+/api/2/metrics/searches
+/api/2/metrics/topics
+/api/2/metrics/users
+/api/2/posts
+/api/2/users
+/sso/1/login
