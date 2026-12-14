@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797233381,
+  "at": 1797234284,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34021,6 +34021,14 @@
       ]
     },
     {
+      "tech": "GlitchTip",
+      "file": "GlitchTip.txt",
+      "count": 117,
+      "sources": [
+        "official_source"
+      ]
+    },
+    {
       "tech": "Google App Engine",
       "file": "Google_App_Engine.txt",
       "count": 27,
@@ -34218,6 +34226,14 @@
       "count": 2,
       "sources": [
         "official_client"
+      ]
+    },
+    {
+      "tech": "Read the Docs",
+      "file": "Read_the_Docs.txt",
+      "count": 25,
+      "sources": [
+        "official_source"
       ]
     },
     {
