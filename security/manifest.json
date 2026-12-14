@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797291553,
+  "at": 1797292433,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33188,6 +33188,19 @@
         "month": "2026-11-01",
         "desktop_origins": 41,
         "mobile_origins": 36
+      }
+    },
+    {
+      "tech": "Reddit",
+      "file": "Reddit.txt",
+      "count": 203,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 35,
+        "mobile_origins": 41
       }
     },
     {
