@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797277289,
+  "at": 1797277776,
   "lists": [
     {
       "tech": "Open Graph",
@@ -32914,6 +32914,19 @@
         "month": "2026-11-01",
         "desktop_origins": 35,
         "mobile_origins": 50
+      }
+    },
+    {
+      "tech": "Statuspal",
+      "file": "Statuspal.txt",
+      "count": 38,
+      "sources": [
+        "community_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 50,
+        "mobile_origins": 35
       }
     },
     {
