@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797286222,
+  "at": 1797286724,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34397,6 +34397,19 @@
         "month": "2026-11-01",
         "desktop_origins": 2,
         "mobile_origins": 7
+      }
+    },
+    {
+      "tech": "ElkArte",
+      "file": "ElkArte.txt",
+      "count": 10,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 4,
+        "mobile_origins": 5
       }
     },
     {
