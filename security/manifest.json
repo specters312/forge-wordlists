@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797236662,
+  "at": 1797237192,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33993,6 +33993,14 @@
       "count": 91,
       "sources": [
         "official_spec"
+      ]
+    },
+    {
+      "tech": "Conduit",
+      "file": "Conduit.txt",
+      "count": 123,
+      "sources": [
+        "official_source"
       ]
     },
     {
