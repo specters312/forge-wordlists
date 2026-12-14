@@ -1,0 +1,3 @@
+/platform_api/AddAccount
+/platform_api/GenerateContractorInvoice
+/platform_api/{method}
