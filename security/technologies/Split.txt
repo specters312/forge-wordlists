@@ -1,0 +1,14 @@
+/admin/healthcheck
+/admin/ping
+/admin/version
+/client/get-all-treatments
+/client/get-treatment
+/client/get-treatments
+/client/track
+/splits/ws/{workspaceId}
+/splits/ws/{workspaceId}/environments/{environmentId}
+/splits/ws/{workspaceId}/trafficTypes/{trafficTypeId}
+/splits/ws/{workspaceId}/{featureFlagName}
+/splits/ws/{workspaceId}/{featureFlagName}/environments/{environmentId}
+/splits/ws/{workspaceId}/{featureFlagName}/environments/{environmentId}/kill
+/splits/ws/{workspaceId}/{featureFlagName}/environments/{environmentId}/restore

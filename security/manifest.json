@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797256558,
+  "at": 1797257044,
   "lists": [
     {
       "tech": "Open Graph",
@@ -32329,6 +32329,19 @@
         "month": "2026-11-01",
         "desktop_origins": 48,
         "mobile_origins": 54
+      }
+    },
+    {
+      "tech": "Split",
+      "file": "Split.txt",
+      "count": 14,
+      "sources": [
+        "community_spec"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 59,
+        "mobile_origins": 43
       }
     },
     {
