@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797251101,
+  "at": 1797252334,
   "lists": [
     {
       "tech": "Open Graph",
@@ -31744,6 +31744,19 @@
         "month": "2026-11-01",
         "desktop_origins": 58,
         "mobile_origins": 70
+      }
+    },
+    {
+      "tech": "Salsify",
+      "file": "Salsify.txt",
+      "count": 31,
+      "sources": [
+        "community_spec"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 69,
+        "mobile_origins": 58
       }
     },
     {
