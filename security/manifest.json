@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797225702,
+  "at": 1797226163,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33745,6 +33745,14 @@
       ]
     },
     {
+      "tech": "Agora",
+      "file": "Agora.txt",
+      "count": 14,
+      "sources": [
+        "community_client"
+      ]
+    },
+    {
       "tech": "Akamai Connected Cloud",
       "file": "Akamai_Connected_Cloud.txt",
       "count": 207,
@@ -34022,6 +34030,14 @@
       "count": 16,
       "sources": [
         "official_spec"
+      ]
+    },
+    {
+      "tech": "Mojo Helpdesk",
+      "file": "Mojo_Helpdesk.txt",
+      "count": 60,
+      "sources": [
+        "official_docs"
       ]
     },
     {

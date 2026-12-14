@@ -1,0 +1,14 @@
+/api/conversational-ai-agent/v2/projects/{appid}/agents/{agentId}
+/api/conversational-ai-agent/v2/projects/{appid}/agents/{agentId}/history
+/api/conversational-ai-agent/v2/projects/{appid}/agents/{agentId}/interrupt
+/api/conversational-ai-agent/v2/projects/{appid}/agents/{agentId}/leave
+/api/conversational-ai-agent/v2/projects/{appid}/agents/{agentId}/speak
+/api/conversational-ai-agent/v2/projects/{appid}/agents/{agentId}/update
+/api/conversational-ai-agent/v2/projects/{appid}/join
+/v1/apps/{appid}/cloud_recording/acquire
+/v1/apps/{appid}/cloud_recording/resourceid/{resourceid}/mode/{mode}/start
+/v1/apps/{appid}/cloud_recording/resourceid/{resourceid}/sid/{sid}/mode/{mode}/query
+/v1/apps/{appid}/cloud_recording/resourceid/{resourceid}/sid/{sid}/mode/{mode}/stop
+/v1/apps/{appid}/cloud_recording/resourceid/{resourceid}/sid/{sid}/mode/{mode}/update
+/v1/apps/{appid}/cloud_recording/resourceid/{resourceid}/sid/{sid}/mode/{mode}/updateLayout
+/v1/projects/{appid}/rtsc/cloud-transcoder/builderTokens
