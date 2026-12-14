@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797272279,
+  "at": 1797277289,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34431,6 +34431,19 @@
       "count": 25,
       "sources": [
         "official_client"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 1,
+        "mobile_origins": 3
+      }
+    },
+    {
+      "tech": "XMB",
+      "file": "XMB.txt",
+      "count": 20,
+      "sources": [
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",
