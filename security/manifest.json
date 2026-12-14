@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797260722,
+  "at": 1797261267,
   "lists": [
     {
       "tech": "Open Graph",
@@ -32732,6 +32732,19 @@
         "month": "2026-11-01",
         "desktop_origins": 32,
         "mobile_origins": 59
+      }
+    },
+    {
+      "tech": "Congressus",
+      "file": "Congressus.txt",
+      "count": 123,
+      "sources": [
+        "official_spec"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 45,
+        "mobile_origins": 45
       }
     },
     {
