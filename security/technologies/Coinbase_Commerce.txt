@@ -1,0 +1,10 @@
+/charges
+/charges/{charge_code_or_id}
+/charges/{charge_code_or_id}/cancel
+/charges/{charge_code_or_id}/resolve
+/checkouts
+/checkouts/{id}
+/checkouts/{id}/deactivate
+/checkouts/{id}/refund
+/events
+/events/{event_id}
