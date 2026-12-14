@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797283073,
+  "at": 1797283590,
   "lists": [
     {
       "tech": "Open Graph",
@@ -32941,6 +32941,19 @@
         "month": "2026-11-01",
         "desktop_origins": 63,
         "mobile_origins": 21
+      }
+    },
+    {
+      "tech": "TRISOshop",
+      "file": "TRISOshop.txt",
+      "count": 2,
+      "sources": [
+        "official_docs"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 38,
+        "mobile_origins": 46
       }
     },
     {

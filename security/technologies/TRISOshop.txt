@@ -1,0 +1,2 @@
+/product/{id},{slug}
+/produkt/{id},{slug}
