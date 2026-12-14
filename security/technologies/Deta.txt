@@ -1,0 +1,8 @@
+/v1/{project_id}/{drive}/uploads
+/v1/{project_id}/{drive}/uploads/{key}
+/v1/{project_id}/{drive}/uploads/{key}/parts
+/v1/{project_id}/{base}/items
+/v1/{project_id}/{base}/items/{key}
+/v1/{project_id}/{base}/query
+/v1/{project_id}/{drive}/files
+/v1/{project_id}/{drive}/files/download
