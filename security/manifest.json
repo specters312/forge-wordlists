@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797230403,
+  "at": 1797231024,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33633,6 +33633,19 @@
       }
     },
     {
+      "tech": "AquilaCMS",
+      "file": "AquilaCMS.txt",
+      "count": 74,
+      "sources": [
+        "official_spec"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 1,
+        "mobile_origins": 1
+      }
+    },
+    {
       "tech": "Combodo iTop",
       "file": "Combodo_iTop.txt",
       "count": 39,
@@ -33748,6 +33761,14 @@
         "desktop_origins": 1,
         "mobile_origins": 0
       }
+    },
+    {
+      "tech": "AbanteCart",
+      "file": "AbanteCart.txt",
+      "count": 154,
+      "sources": [
+        "official_source"
+      ]
     },
     {
       "tech": "Adminer",
