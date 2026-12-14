@@ -1,0 +1,12 @@
+/API
+/MAPI
+/EWS/Exchange.asmx
+/Autodiscover
+/EWS
+/Microsoft-Server-ActiveSync
+/OAB
+/PowerShell
+/Rpc
+/aspnet_client
+/ecp
+/owa

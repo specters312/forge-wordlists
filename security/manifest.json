@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797243461,
+  "at": 1797243808,
   "lists": [
     {
       "tech": "Open Graph",
@@ -30338,6 +30338,19 @@
         "month": "2026-11-01",
         "desktop_origins": 96,
         "mobile_origins": 98
+      }
+    },
+    {
+      "tech": "Outlook Web App",
+      "file": "Outlook_Web_App.txt",
+      "count": 12,
+      "sources": [
+        "official_docs"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 92,
+        "mobile_origins": 102
       }
     },
     {
