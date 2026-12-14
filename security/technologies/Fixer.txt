@@ -1,0 +1,5 @@
+/api/convert
+/api/latest
+/api/symbols
+/api/timeseries
+/api/{date}

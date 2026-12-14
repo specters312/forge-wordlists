@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797234864,
+  "at": 1797235421,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34010,6 +34010,14 @@
       "count": 1,
       "sources": [
         "official_docs"
+      ]
+    },
+    {
+      "tech": "Fixer",
+      "file": "Fixer.txt",
+      "count": 5,
+      "sources": [
+        "community_client"
       ]
     },
     {
