@@ -1,0 +1,14 @@
+/api/1/invite/{inviteID}
+/api/1/project/{projectID}
+/api/1/project/{projectID}/access_token/{accessToken}
+/api/1/project/{projectID}/access_tokens
+/api/1/projects
+/api/1/team/{teamID}
+/api/1/team/{teamID}/invites
+/api/1/team/{teamID}/project/{projectID}
+/api/1/team/{teamID}/projects
+/api/1/team/{teamID}/user/{userID}
+/api/1/teams
+/api/1/user/{userID}
+/api/1/user/{userID}/teams
+/api/1/users
