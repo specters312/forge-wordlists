@@ -1,0 +1,3 @@
+/resin-admin
+/caucho-status
+/resin-doc

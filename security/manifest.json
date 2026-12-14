@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797259668,
+  "at": 1797260353,
   "lists": [
     {
       "tech": "Open Graph",
@@ -32276,6 +32276,19 @@
       "adoption": {
         "month": "2026-11-01",
         "desktop_origins": 61,
+        "mobile_origins": 47
+      }
+    },
+    {
+      "tech": "Resin",
+      "file": "Resin.txt",
+      "count": 3,
+      "sources": [
+        "official_docs"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 60,
         "mobile_origins": 47
       }
     },
