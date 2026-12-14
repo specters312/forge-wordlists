@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797231024,
+  "at": 1797231596,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33843,6 +33843,14 @@
       ]
     },
     {
+      "tech": "Azuriom",
+      "file": "Azuriom.txt",
+      "count": 133,
+      "sources": [
+        "official_source"
+      ]
+    },
+    {
       "tech": "Bagisto",
       "file": "Bagisto.txt",
       "count": 36,
@@ -33917,7 +33925,7 @@
     {
       "tech": "Faveo",
       "file": "Faveo.txt",
-      "count": 357,
+      "count": 429,
       "sources": [
         "official_source"
       ]
