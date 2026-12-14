@@ -1,0 +1,2 @@
+/_gatsby/file/{url}/{filename}
+/_gatsby/image/{url}/{params}/{filename}
