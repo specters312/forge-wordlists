@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797282123,
+  "at": 1797282487,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35231,6 +35231,14 @@
       "count": 3,
       "sources": [
         "community_client"
+      ]
+    },
+    {
+      "tech": "WordPress Project Manager",
+      "file": "WordPress_Project_Manager.txt",
+      "count": 71,
+      "sources": [
+        "official_spec"
       ]
     },
     {
