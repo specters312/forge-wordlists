@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797290594,
+  "at": 1797291553,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35173,6 +35173,14 @@
       ]
     },
     {
+      "tech": "Mighty Network",
+      "file": "Mighty_Network.txt",
+      "count": 64,
+      "sources": [
+        "community_client"
+      ]
+    },
+    {
       "tech": "Mojo Helpdesk",
       "file": "Mojo_Helpdesk.txt",
       "count": 60,
@@ -35234,6 +35242,14 @@
       "count": 40,
       "sources": [
         "official_docs"
+      ]
+    },
+    {
+      "tech": "Popvox",
+      "file": "Popvox.txt",
+      "count": 203,
+      "sources": [
+        "official_source"
       ]
     },
     {
