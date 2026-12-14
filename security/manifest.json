@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797248725,
+  "at": 1797249089,
   "lists": [
     {
       "tech": "Open Graph",
@@ -31614,6 +31614,19 @@
         "month": "2026-11-01",
         "desktop_origins": 68,
         "mobile_origins": 65
+      }
+    },
+    {
+      "tech": "Sharetribe",
+      "file": "Sharetribe.txt",
+      "count": 103,
+      "sources": [
+        "official_docs"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 66,
+        "mobile_origins": 67
       }
     },
     {
