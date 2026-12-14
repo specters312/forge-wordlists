@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797286724,
+  "at": 1797287127,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34254,6 +34254,19 @@
         "month": "2026-11-01",
         "desktop_origins": 8,
         "mobile_origins": 10
+      }
+    },
+    {
+      "tech": "TCAdmin",
+      "file": "TCAdmin.txt",
+      "count": 10,
+      "sources": [
+        "official_client"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 14,
+        "mobile_origins": 4
       }
     },
     {

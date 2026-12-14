@@ -1,0 +1,10 @@
+/api/service/create
+/api/service/gameservices
+/api/service/{id}
+/api/task/getpendingtasks
+/api/task/{id}
+/api/taskstep/getsteps
+/api/user/me
+/api/user/myusers
+/api/user/users/{id}
+/api/user/{id}
