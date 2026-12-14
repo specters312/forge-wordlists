@@ -1,0 +1,4 @@
+/extras/slider/api.html
+/extras/slider/slider.html
+/extras/ukplayer/slideshow.html
+/extras/viewer.html
