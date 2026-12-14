@@ -1,0 +1,8 @@
+/oauth2/token/
+/orders/
+/payment_requests/
+/payment_requests/{id}/
+/payment_requests/{id}/{payment_id}/
+/payments/{payment_id}/
+/refunds/
+/refunds/{id}/

@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797257044,
+  "at": 1797257446,
   "lists": [
     {
       "tech": "Open Graph",
@@ -32511,6 +32511,19 @@
         "month": "2026-11-01",
         "desktop_origins": 45,
         "mobile_origins": 51
+      }
+    },
+    {
+      "tech": "Instamojo",
+      "file": "Instamojo.txt",
+      "count": 8,
+      "sources": [
+        "community_spec"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 33,
+        "mobile_origins": 62
       }
     },
     {
