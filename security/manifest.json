@@ -4,6 +4,7 @@
     "community_client",
     "community_docs",
     "community_source",
+    "community_spec",
     "github",
     "httparchive",
     "official_client",
@@ -14,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797217362,
+  "at": 1797221410,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33408,6 +33409,19 @@
         "month": "2026-11-01",
         "desktop_origins": 14,
         "mobile_origins": 6
+      }
+    },
+    {
+      "tech": "StatusCast",
+      "file": "StatusCast.txt",
+      "count": 53,
+      "sources": [
+        "community_spec"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 15,
+        "mobile_origins": 5
       }
     },
     {
