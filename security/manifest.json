@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797232974,
+  "at": 1797233381,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33477,6 +33477,19 @@
       }
     },
     {
+      "tech": "Batflat",
+      "file": "Batflat.txt",
+      "count": 2,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 5,
+        "mobile_origins": 9
+      }
+    },
+    {
       "tech": "Virtuoso",
       "file": "Virtuoso.txt",
       "count": 275,
@@ -33891,6 +33904,14 @@
       "tech": "Bludit",
       "file": "Bludit.txt",
       "count": 40,
+      "sources": [
+        "official_source"
+      ]
+    },
+    {
+      "tech": "BoidCMS",
+      "file": "BoidCMS.txt",
+      "count": 1,
       "sources": [
         "official_source"
       ]
