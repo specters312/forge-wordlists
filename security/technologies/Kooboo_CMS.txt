@@ -1,0 +1,9 @@
+/Admin
+/robots.txt
+/Kooboo-Submit/{SubmissionName}
+/Kooboo-View/{ViewName}
+/Kooboo-WebResource/Index/{name}/{version}
+/kooboo-404
+/{siteName}/Kooboo-ProxyStyle/{PageName}/{PositionId}
+/{siteName}/Kooboo-Resource/ResizeImage
+/{siteName}/Kooboo-Resource/{action}/{version}/{compressed}/{name}
