@@ -1,0 +1,2 @@
+/dana-na/auth/saml-consumer.cgi
+/dana-na/auth/saml-endpoint.cgi
