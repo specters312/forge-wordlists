@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797266064,
+  "at": 1797266752,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34633,7 +34633,7 @@
     {
       "tech": "Azuriom",
       "file": "Azuriom.txt",
-      "count": 133,
+      "count": 146,
       "sources": [
         "official_source"
       ]
@@ -34956,6 +34956,14 @@
       "count": 68,
       "sources": [
         "official_sdk"
+      ]
+    },
+    {
+      "tech": "PixelFed",
+      "file": "PixelFed.txt",
+      "count": 832,
+      "sources": [
+        "official_source"
       ]
     },
     {
