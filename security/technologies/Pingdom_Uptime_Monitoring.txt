@@ -1,0 +1,12 @@
+/api/3.1/alerting/contacts
+/api/3.1/alerting/contacts/{id}
+/api/3.1/alerting/teams
+/api/3.1/alerting/teams/{id}
+/api/3.1/checks
+/api/3.1/checks/{id}
+/api/3.1/maintenance
+/api/3.1/maintenance/
+/api/3.1/maintenance/{id}
+/api/3.1/probes
+/api/3.1/results/{id}
+/api/3.1/summary.performance/{id}

@@ -14,7 +14,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797216019,
+  "at": 1797217362,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33671,6 +33671,19 @@
       }
     },
     {
+      "tech": "Pingdom Uptime Monitoring",
+      "file": "Pingdom_Uptime_Monitoring.txt",
+      "count": 12,
+      "sources": [
+        "community_client"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 1,
+        "mobile_origins": 0
+      }
+    },
+    {
       "tech": "YouTrack",
       "file": "YouTrack.txt",
       "count": 122,
@@ -33990,6 +34003,14 @@
       "count": 9,
       "sources": [
         "official_source"
+      ]
+    },
+    {
+      "tech": "NodePing",
+      "file": "NodePing.txt",
+      "count": 27,
+      "sources": [
+        "official_client"
       ]
     },
     {
