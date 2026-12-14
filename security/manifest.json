@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797247569,
+  "at": 1797247898,
   "lists": [
     {
       "tech": "Open Graph",
@@ -31379,6 +31379,19 @@
         "month": "2026-11-01",
         "desktop_origins": 69,
         "mobile_origins": 75
+      }
+    },
+    {
+      "tech": "Fastspring",
+      "file": "Fastspring.txt",
+      "count": 37,
+      "sources": [
+        "community_spec"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 85,
+        "mobile_origins": 57
       }
     },
     {
