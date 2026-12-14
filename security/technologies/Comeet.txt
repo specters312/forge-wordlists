@@ -1,0 +1,2 @@
+/company/{company_uid}/positions
+/company/{company_uid}/positions/{position_uid}
