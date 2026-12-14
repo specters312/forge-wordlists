@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797255077,
+  "at": 1797255613,
   "lists": [
     {
       "tech": "Open Graph",
@@ -32290,6 +32290,19 @@
         "month": "2026-11-01",
         "desktop_origins": 33,
         "mobile_origins": 70
+      }
+    },
+    {
+      "tech": "Paymenter",
+      "file": "Paymenter.txt",
+      "count": 52,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 56,
+        "mobile_origins": 47
       }
     },
     {
