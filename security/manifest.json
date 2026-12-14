@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797247898,
+  "at": 1797248365,
   "lists": [
     {
       "tech": "Open Graph",
@@ -30533,6 +30533,19 @@
         "month": "2026-11-01",
         "desktop_origins": 95,
         "mobile_origins": 95
+      }
+    },
+    {
+      "tech": "Haptik",
+      "file": "Haptik.txt",
+      "count": 9,
+      "sources": [
+        "community_spec"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 89,
+        "mobile_origins": 98
       }
     },
     {

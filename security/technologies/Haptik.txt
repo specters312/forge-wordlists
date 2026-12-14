@@ -1,0 +1,9 @@
+/mogambo_api/nodes/faq/create/
+/mogambo_api/nodes/faq/create/status/{taskId}/
+/GCCS-ws/GlobalCreditPlatformWebServicev2
+/integration/external/v2.0/get_chat_history/
+/integration/external/v2.0/send_chat_to_agent/
+/v1.0/log_file_from_user/
+/v1.0/user
+/v1.0/user/
+/v1.0/{v10id}
