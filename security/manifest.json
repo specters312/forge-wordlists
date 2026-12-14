@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797262403,
+  "at": 1797262846,
   "lists": [
     {
       "tech": "Open Graph",
@@ -32849,6 +32849,19 @@
         "month": "2026-11-01",
         "desktop_origins": 52,
         "mobile_origins": 36
+      }
+    },
+    {
+      "tech": "DedeCMS",
+      "file": "DedeCMS.txt",
+      "count": 340,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 52,
+        "mobile_origins": 35
       }
     },
     {
