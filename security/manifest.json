@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797250275,
+  "at": 1797250721,
   "lists": [
     {
       "tech": "Open Graph",
@@ -31721,6 +31721,19 @@
       }
     },
     {
+      "tech": "Oracle Application Server",
+      "file": "Oracle_Application_Server.txt",
+      "count": 3,
+      "sources": [
+        "official_docs"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 74,
+        "mobile_origins": 55
+      }
+    },
+    {
       "tech": "Visual Quiz Builder",
       "file": "Visual_Quiz_Builder.txt",
       "count": 8,
@@ -31848,6 +31861,19 @@
         "month": "2026-11-01",
         "desktop_origins": 61,
         "mobile_origins": 62
+      }
+    },
+    {
+      "tech": "Insightly CRM",
+      "file": "Insightly_CRM.txt",
+      "count": 9,
+      "sources": [
+        "community_spec"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 71,
+        "mobile_origins": 52
       }
     },
     {

@@ -1,0 +1,9 @@
+/Contacts
+/Contacts/Search
+/Contacts/{id}
+/Leads
+/Opportunities
+/Organisations
+/Products
+/Projects/{id}
+/Quotations
