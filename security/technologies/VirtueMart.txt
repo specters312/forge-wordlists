@@ -1,0 +1,7 @@
+/administrator/components/com_virtuemart/COPYRIGHT.php
+/administrator/components/com_virtuemart/admin.virtuemart.php
+/administrator/components/com_virtuemart/changelog.php
+/administrator/components/com_virtuemart/version.php
+/components/com_virtuemart/router.php
+/components/com_virtuemart/virtuemart.php
+/components/com_virtuemart/virtuemart_parser.php
