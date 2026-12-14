@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797232591,
+  "at": 1797232974,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33867,6 +33867,14 @@
       "tech": "Azuriom",
       "file": "Azuriom.txt",
       "count": 133,
+      "sources": [
+        "official_source"
+      ]
+    },
+    {
+      "tech": "BIGACE",
+      "file": "BIGACE.txt",
+      "count": 43,
       "sources": [
         "official_source"
       ]
