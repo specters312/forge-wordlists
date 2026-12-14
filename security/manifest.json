@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797264328,
+  "at": 1797264858,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33110,6 +33110,19 @@
         "month": "2026-11-01",
         "desktop_origins": 40,
         "mobile_origins": 39
+      }
+    },
+    {
+      "tech": "Image Relay",
+      "file": "Image_Relay.txt",
+      "count": 28,
+      "sources": [
+        "community_docs"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 50,
+        "mobile_origins": 28
       }
     },
     {
