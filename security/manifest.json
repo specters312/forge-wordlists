@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797253934,
+  "at": 1797254489,
   "lists": [
     {
       "tech": "Open Graph",
@@ -31809,6 +31809,19 @@
         "month": "2026-11-01",
         "desktop_origins": 23,
         "mobile_origins": 103
+      }
+    },
+    {
+      "tech": "Booxi",
+      "file": "Booxi.txt",
+      "count": 10,
+      "sources": [
+        "official_docs"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 61,
+        "mobile_origins": 65
       }
     },
     {

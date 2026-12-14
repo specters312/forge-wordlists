@@ -1,0 +1,10 @@
+/booking
+/calendar
+/client
+/client/{clientId}
+/client/{clientId}/moduleLink/{moduleId}
+/serviceCategory
+/serviceCategory/list
+/serviceCategory/{serviceCategoryId}
+/serviceCategory/{serviceCategoryId}/moduleLink/{moduleId}
+/serviceCategory/{serviceCategoryId}/translations
