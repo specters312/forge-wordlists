@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797231596,
+  "at": 1797232139,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33542,6 +33542,19 @@
       }
     },
     {
+      "tech": "Arastta",
+      "file": "Arastta.txt",
+      "count": 251,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 2,
+        "mobile_origins": 7
+      }
+    },
+    {
       "tech": "Saleor",
       "file": "Saleor.txt",
       "count": 9,
@@ -33761,6 +33774,14 @@
         "desktop_origins": 1,
         "mobile_origins": 0
       }
+    },
+    {
+      "tech": "AIMEOS",
+      "file": "AIMEOS.txt",
+      "count": 30,
+      "sources": [
+        "official_source"
+      ]
     },
     {
       "tech": "AbanteCart",
