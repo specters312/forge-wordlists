@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797285077,
+  "at": 1797285586,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34676,6 +34676,14 @@
       "tech": "AIMEOS",
       "file": "AIMEOS.txt",
       "count": 30,
+      "sources": [
+        "official_source"
+      ]
+    },
+    {
+      "tech": "AWStats",
+      "file": "AWStats.txt",
+      "count": 4,
       "sources": [
         "official_source"
       ]

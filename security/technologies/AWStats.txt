@@ -1,0 +1,4 @@
+/cgi-bin/awdownloadcsv.pl
+/cgi-bin/awredir.pl
+/cgi-bin/awstats.pl
+/classes/awgraphapplet.jar
