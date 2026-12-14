@@ -1,0 +1,16 @@
+/manager/announcement
+/manager/announcement/{announcement_id}
+/manager/announcements
+/manager/prober/alerts
+/manager/prober/alerts/ignored
+/robots.txt
+/assets/fonts/{folder}/{file}
+/assets/images/{folder}/{file}
+/assets/javascripts/{file}
+/assets/stylesheets/{file}
+/badge/{kind}
+/mcp/probes
+/reporter/{probe_id}/{node_id}
+/reporter/{probe_id}/{node_id}/{replica_id}
+/status/report
+/status/text

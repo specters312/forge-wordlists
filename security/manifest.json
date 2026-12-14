@@ -14,7 +14,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797137365,
+  "at": 1797216019,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33645,6 +33645,19 @@
       }
     },
     {
+      "tech": "Vigil",
+      "file": "Vigil.txt",
+      "count": 16,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 1,
+        "mobile_origins": 1
+      }
+    },
+    {
       "tech": "CouchDB",
       "file": "CouchDB.txt",
       "count": 38,
@@ -33977,6 +33990,14 @@
       "count": 9,
       "sources": [
         "official_source"
+      ]
+    },
+    {
+      "tech": "Oh Dear",
+      "file": "Oh_Dear.txt",
+      "count": 68,
+      "sources": [
+        "official_sdk"
       ]
     },
     {
