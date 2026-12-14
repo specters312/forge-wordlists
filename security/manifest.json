@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797287508,
+  "at": 1797288347,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34856,6 +34856,14 @@
       "count": 59,
       "sources": [
         "official_sdk"
+      ]
+    },
+    {
+      "tech": "Clarifai",
+      "file": "Clarifai.txt",
+      "count": 227,
+      "sources": [
+        "official_spec"
       ]
     },
     {
