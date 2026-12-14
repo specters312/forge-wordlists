@@ -1,0 +1,7 @@
+/v1/contacts/
+/v1/status/
+/v1/uptime/monitors/{page}/{per_page}
+/v1/uptime/report/{id}
+/v2/blacklist-check/{type}/{target}
+/v2/blacklist/monitors/{page}/{per_page}
+/v2/blacklist/report/{target}
