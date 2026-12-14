@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797265439,
+  "at": 1797266064,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34444,6 +34444,19 @@
       "count": 8,
       "sources": [
         "official_docs"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 1,
+        "mobile_origins": 1
+      }
+    },
+    {
+      "tech": "Mattermost",
+      "file": "Mattermost.txt",
+      "count": 481,
+      "sources": [
+        "official_spec"
       ],
       "adoption": {
         "month": "2026-11-01",
