@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797243808,
+  "at": 1797244774,
   "lists": [
     {
       "tech": "Open Graph",
@@ -31041,6 +31041,19 @@
         "month": "2026-11-01",
         "desktop_origins": 84,
         "mobile_origins": 76
+      }
+    },
+    {
+      "tech": "Apereo CAS",
+      "file": "Apereo_CAS.txt",
+      "count": 11,
+      "sources": [
+        "official_docs"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 99,
+        "mobile_origins": 60
       }
     },
     {

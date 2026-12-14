@@ -1,0 +1,11 @@
+/cas/login
+/cas/logout
+/cas/p3/serviceValidate
+/cas/proxy
+/cas/proxyValidate
+/cas/serviceValidate
+/cas/v1/services
+/cas/v1/tickets
+/cas/v1/tickets/{TGT}
+/cas/v1/users
+/cas/validate
