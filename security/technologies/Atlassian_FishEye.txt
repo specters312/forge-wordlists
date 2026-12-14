@@ -1,0 +1,5 @@
+/rest-service/auth-v1/login
+/rest-service-fe/changeset-v1/listChangesets/index.php
+/rest/applinks/1.0/entities.php
+/rest/applinks/1.0/manifest.php
+/rest-service/reviews-v1
