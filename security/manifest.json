@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797241429,
+  "at": 1797241939,
   "lists": [
     {
       "tech": "Open Graph",
@@ -25392,6 +25392,19 @@
         "month": "2026-11-01",
         "desktop_origins": 278,
         "mobile_origins": 299
+      }
+    },
+    {
+      "tech": "EZproxy",
+      "file": "EZproxy.txt",
+      "count": 21,
+      "sources": [
+        "official_docs"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 459,
+        "mobile_origins": 115
       }
     },
     {
