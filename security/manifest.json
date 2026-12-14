@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797246836,
+  "at": 1797247569,
   "lists": [
     {
       "tech": "Open Graph",
@@ -29233,6 +29233,19 @@
         "month": "2026-11-01",
         "desktop_origins": 98,
         "mobile_origins": 156
+      }
+    },
+    {
+      "tech": "PagSeguro",
+      "file": "PagSeguro.txt",
+      "count": 20,
+      "sources": [
+        "official_sdk"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 81,
+        "mobile_origins": 172
       }
     },
     {
