@@ -1,0 +1,7 @@
+/api/delivery/projects/{projectId}
+/api/delivery/projects/{projectId}/contenttypes
+/api/delivery/projects/{projectId}/contenttypes/{contentTypeId}
+/api/delivery/projects/{projectId}/entries
+/api/delivery/projects/{projectId}/entries/search
+/api/delivery/projects/{projectId}/entries/{entryId}
+/api/delivery/projects/{projectId}/taxonomy/nodes
