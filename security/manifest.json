@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797296834,
+  "at": 1797298053,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35118,6 +35118,14 @@
       "count": 222,
       "sources": [
         "official_client"
+      ]
+    },
+    {
+      "tech": "Have I Been Pwned",
+      "file": "Have_I_Been_Pwned.txt",
+      "count": 29,
+      "sources": [
+        "official_docs"
       ]
     },
     {
