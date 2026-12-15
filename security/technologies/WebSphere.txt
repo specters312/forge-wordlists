@@ -1,0 +1,4 @@
+/ibm/api/collective/v1/deployment/deploy
+/ibm/api/collective/v1/deployment/rule
+/ibm/api/collective/v1/deployment/undeploy
+/IBMJMXConnectorREST/file/{path}
