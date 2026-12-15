@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797295514,
+  "at": 1797296834,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35164,6 +35164,14 @@
       "tech": "Invision Power Board",
       "file": "Invision_Power_Board.txt",
       "count": 98,
+      "sources": [
+        "community_client"
+      ]
+    },
+    {
+      "tech": "Jamf",
+      "file": "Jamf.txt",
+      "count": 31,
       "sources": [
         "community_client"
       ]
