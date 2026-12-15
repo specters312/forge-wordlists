@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797343682,
+  "at": 1797344243,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35350,6 +35350,14 @@
       "count": 91,
       "sources": [
         "official_spec"
+      ]
+    },
+    {
+      "tech": "Commercelayer",
+      "file": "Commercelayer.txt",
+      "count": 302,
+      "sources": [
+        "official_sdk"
       ]
     },
     {
