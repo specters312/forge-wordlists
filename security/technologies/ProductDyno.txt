@@ -1,0 +1,15 @@
+/api/v1/collection/payment-gateways
+/api/v1/collections
+/api/v1/licenses/activate
+/api/v1/licenses/deactivate
+/api/v1/licenses/get
+/api/v1/licenses/get-all
+/api/v1/members/add
+/api/v1/members/delete
+/api/v1/members/forgot-password
+/api/v1/members/get
+/api/v1/members/get-by-credentials
+/api/v1/members/reset-password
+/api/v1/members/sync
+/api/v1/members/update
+/api/v1/products
