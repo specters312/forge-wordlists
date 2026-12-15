@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797322203,
+  "at": 1797322726,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34306,6 +34306,19 @@
         "month": "2026-11-01",
         "desktop_origins": 14,
         "mobile_origins": 6
+      }
+    },
+    {
+      "tech": "Maho",
+      "file": "Maho.txt",
+      "count": 46,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 10,
+        "mobile_origins": 10
       }
     },
     {
