@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797298569,
+  "at": 1797299117,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34828,6 +34828,14 @@
       "tech": "AlternC",
       "file": "AlternC.txt",
       "count": 146,
+      "sources": [
+        "official_source"
+      ]
+    },
+    {
+      "tech": "Anubis",
+      "file": "Anubis.txt",
+      "count": 4,
       "sources": [
         "official_source"
       ]

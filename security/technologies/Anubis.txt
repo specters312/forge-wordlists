@@ -1,0 +1,4 @@
+/.within.website/x/cmd/anubis/api/
+/.well-known/robots.txt
+/robots.txt
+/.within.website/x/cmd/anubis/
