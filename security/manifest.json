@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797294008,
+  "at": 1797294705,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35425,6 +35425,14 @@
       "count": 105,
       "sources": [
         "official_spec"
+      ]
+    },
+    {
+      "tech": "V2Board",
+      "file": "V2Board.txt",
+      "count": 161,
+      "sources": [
+        "official_source"
       ]
     },
     {
