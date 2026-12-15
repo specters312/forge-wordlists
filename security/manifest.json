@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797311446,
+  "at": 1797311889,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34608,6 +34608,19 @@
       }
     },
     {
+      "tech": "Akaunting",
+      "file": "Akaunting.txt",
+      "count": 350,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 1,
+        "mobile_origins": 2
+      }
+    },
+    {
       "tech": "Gogs",
       "file": "Gogs.txt",
       "count": 71,
@@ -34904,7 +34917,7 @@
     {
       "tech": "Azuriom",
       "file": "Azuriom.txt",
-      "count": 146,
+      "count": 149,
       "sources": [
         "official_source"
       ]

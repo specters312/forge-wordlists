@@ -108,7 +108,10 @@
 /api/azlink/user/{user}/money/add
 /api/azlink/user/{user}/money/remove
 /api/azlink/user/{user}/money/set
+/api/posts
+/api/posts/{id}
 /api/rss
+/api/servers
 /install/database
 /install/finish
 /install/game/{game}
