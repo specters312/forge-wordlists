@@ -1,0 +1,8 @@
+/textpattern/setup/index.php
+/textpattern/setup/setup.php
+/css.php
+/index.php
+/rpc/index.php
+/textpattern/index.php
+/textpattern/publish.php
+/textpattern/update/_update.php

@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797327970,
+  "at": 1797328461,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33630,6 +33630,19 @@
         "month": "2026-11-01",
         "desktop_origins": 26,
         "mobile_origins": 25
+      }
+    },
+    {
+      "tech": "Textpattern CMS",
+      "file": "Textpattern_CMS.txt",
+      "count": 8,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 21,
+        "mobile_origins": 29
       }
     },
     {
