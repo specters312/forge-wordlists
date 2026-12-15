@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797327491,
+  "at": 1797327970,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34886,6 +34886,19 @@
       "count": 481,
       "sources": [
         "official_spec"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 1,
+        "mobile_origins": 1
+      }
+    },
+    {
+      "tech": "Pligg",
+      "file": "Pligg.txt",
+      "count": 39,
+      "sources": [
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",
