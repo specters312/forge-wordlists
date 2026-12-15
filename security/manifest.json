@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797360499,
+  "at": 1797361902,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35589,6 +35589,14 @@
       "count": 4,
       "sources": [
         "official_docs"
+      ]
+    },
+    {
+      "tech": "Elastic Path",
+      "file": "Elastic_Path.txt",
+      "count": 263,
+      "sources": [
+        "official_sdk"
       ]
     },
     {
