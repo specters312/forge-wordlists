@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797358971,
+  "at": 1797359657,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34761,6 +34761,19 @@
         "month": "2026-11-01",
         "desktop_origins": 3,
         "mobile_origins": 6
+      }
+    },
+    {
+      "tech": "UltraCart",
+      "file": "UltraCart.txt",
+      "count": 400,
+      "sources": [
+        "official_sdk"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 0,
+        "mobile_origins": 9
       }
     },
     {
