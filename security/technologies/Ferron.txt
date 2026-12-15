@@ -1,0 +1,6 @@
+/config
+/health
+/metrics
+/reload
+/runtime
+/status
