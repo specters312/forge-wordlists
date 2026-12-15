@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797312347,
+  "at": 1797312736,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33851,6 +33851,19 @@
         "month": "2026-11-01",
         "desktop_origins": 21,
         "mobile_origins": 17
+      }
+    },
+    {
+      "tech": "Strapi",
+      "file": "Strapi.txt",
+      "count": 49,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 18,
+        "mobile_origins": 19
       }
     },
     {
