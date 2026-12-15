@@ -1,0 +1,9 @@
+/admin-provisioning/phone-numbers
+/admin-provisioning/phone-numbers/{phoneNumber}
+/admin-provisioning/ring-groups
+/admin-provisioning/ring-groups/{ringGroupId}
+/admin-provisioning/ring-groups/{ringGroupId}/update-members
+/admin-provisioning/sites
+/admin-provisioning/sites/{siteId}
+/admin-provisioning/users
+/admin-provisioning/users/{userId}
