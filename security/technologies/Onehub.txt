@@ -1,0 +1,8 @@
+/download/{id}
+/files/{id}
+/folders/{id}
+/folders/{id}/archive
+/folders/{id}/files
+/thumbnails/{id}
+/workspaces/{id}/folders
+/workspaces/{workspace_id}/folders/{folder_id}/folders
