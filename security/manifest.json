@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797319132,
+  "at": 1797319758,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33102,7 +33102,7 @@
     {
       "tech": "Spree",
       "file": "Spree.txt",
-      "count": 655,
+      "count": 763,
       "sources": [
         "official_source"
       ],
@@ -34839,6 +34839,19 @@
         "month": "2026-11-01",
         "desktop_origins": 1,
         "mobile_origins": 1
+      }
+    },
+    {
+      "tech": "BrowserCMS",
+      "file": "BrowserCMS.txt",
+      "count": 83,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 1,
+        "mobile_origins": 0
       }
     },
     {
