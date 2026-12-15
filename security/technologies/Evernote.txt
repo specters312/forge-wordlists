@@ -1,0 +1,4 @@
+/OAuth.action
+/oauth
+/edam/user
+/shard/{shardId}/edam/note
