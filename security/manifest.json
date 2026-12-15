@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797315263,
+  "at": 1797315671,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34319,6 +34319,19 @@
         "month": "2026-11-01",
         "desktop_origins": 13,
         "mobile_origins": 7
+      }
+    },
+    {
+      "tech": "Roadiz CMS",
+      "file": "Roadiz_CMS.txt",
+      "count": 27,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 10,
+        "mobile_origins": 9
       }
     },
     {
