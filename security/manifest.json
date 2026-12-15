@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797334682,
+  "at": 1797335204,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35253,6 +35253,14 @@
       "tech": "Clicksign",
       "file": "Clicksign.txt",
       "count": 8,
+      "sources": [
+        "official_docs"
+      ]
+    },
+    {
+      "tech": "Clinked",
+      "file": "Clinked.txt",
+      "count": 209,
       "sources": [
         "official_docs"
       ]
