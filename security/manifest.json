@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797318664,
+  "at": 1797319132,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35038,6 +35038,14 @@
       "tech": "Bagisto",
       "file": "Bagisto.txt",
       "count": 36,
+      "sources": [
+        "official_source"
+      ]
+    },
+    {
+      "tech": "BigTree CMS",
+      "file": "BigTree_CMS.txt",
+      "count": 605,
       "sources": [
         "official_source"
       ]
