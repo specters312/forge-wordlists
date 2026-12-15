@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797355643,
+  "at": 1797356617,
   "lists": [
     {
       "tech": "Open Graph",
@@ -36169,6 +36169,14 @@
       "count": 49,
       "sources": [
         "official_sdk"
+      ]
+    },
+    {
+      "tech": "Shopsys",
+      "file": "Shopsys.txt",
+      "count": 144,
+      "sources": [
+        "official_source"
       ]
     },
     {
