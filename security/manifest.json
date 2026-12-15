@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797351001,
+  "at": 1797351695,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34868,6 +34868,19 @@
       }
     },
     {
+      "tech": "Naver RUA",
+      "file": "Naver_RUA.txt",
+      "count": 2592,
+      "sources": [
+        "httparchive"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 3,
+        "mobile_origins": 1
+      }
+    },
+    {
       "tech": "Proxmox VE",
       "file": "Proxmox_VE.txt",
       "count": 481,
@@ -34925,6 +34938,19 @@
       "count": 71,
       "sources": [
         "official_spec"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 1,
+        "mobile_origins": 2
+      }
+    },
+    {
+      "tech": "Hotjar Incoming Feedback",
+      "file": "Hotjar_Incoming_Feedback.txt",
+      "count": 2793,
+      "sources": [
+        "httparchive"
       ],
       "adoption": {
         "month": "2026-11-01",
@@ -35445,6 +35471,14 @@
       ]
     },
     {
+      "tech": "Cookie Control",
+      "file": "Cookie_Control.txt",
+      "count": 182,
+      "sources": [
+        "httparchive"
+      ]
+    },
+    {
       "tech": "Croogo",
       "file": "Croogo.txt",
       "count": 38,
@@ -35781,6 +35815,14 @@
       ]
     },
     {
+      "tech": "Material UI",
+      "file": "Material_UI.txt",
+      "count": 3338,
+      "sources": [
+        "httparchive"
+      ]
+    },
+    {
       "tech": "Mendix",
       "file": "Mendix.txt",
       "count": 3,
@@ -35917,6 +35959,14 @@
       ]
     },
     {
+      "tech": "Pandectes GDPR Compliance",
+      "file": "Pandectes_GDPR_Compliance.txt",
+      "count": 210,
+      "sources": [
+        "httparchive"
+      ]
+    },
+    {
       "tech": "Paperless Pipeline",
       "file": "Paperless_Pipeline.txt",
       "count": 48,
@@ -36042,6 +36092,14 @@
       "count": 96,
       "sources": [
         "official_spec"
+      ]
+    },
+    {
+      "tech": "Riot.js",
+      "file": "Riot.js.txt",
+      "count": 128,
+      "sources": [
+        "httparchive"
       ]
     },
     {
