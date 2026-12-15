@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797317378,
+  "at": 1797317885,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35451,6 +35451,14 @@
       "count": 68,
       "sources": [
         "official_sdk"
+      ]
+    },
+    {
+      "tech": "Open edX",
+      "file": "Open_edX.txt",
+      "count": 183,
+      "sources": [
+        "official_source"
       ]
     },
     {
