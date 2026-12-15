@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797341372,
+  "at": 1797341902,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35113,6 +35113,14 @@
       "count": 154,
       "sources": [
         "official_source"
+      ]
+    },
+    {
+      "tech": "Accredible",
+      "file": "Accredible.txt",
+      "count": 48,
+      "sources": [
+        "official_spec"
       ]
     },
     {
