@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797335736,
+  "at": 1797336351,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35303,6 +35303,14 @@
       "count": 102,
       "sources": [
         "official_source"
+      ]
+    },
+    {
+      "tech": "Data8",
+      "file": "Data8.txt",
+      "count": 36,
+      "sources": [
+        "official_docs"
       ]
     },
     {
