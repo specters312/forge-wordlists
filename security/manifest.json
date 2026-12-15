@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797311889,
+  "at": 1797312347,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33916,6 +33916,19 @@
         "month": "2026-11-01",
         "desktop_origins": 15,
         "mobile_origins": 18
+      }
+    },
+    {
+      "tech": "Directus",
+      "file": "Directus.txt",
+      "count": 80,
+      "sources": [
+        "official_spec"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 18,
+        "mobile_origins": 14
       }
     },
     {
