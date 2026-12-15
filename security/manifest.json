@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797321264,
+  "at": 1797322203,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35714,6 +35714,14 @@
       "count": 105,
       "sources": [
         "official_spec"
+      ]
+    },
+    {
+      "tech": "Ushahidi",
+      "file": "Ushahidi.txt",
+      "count": 158,
+      "sources": [
+        "official_source"
       ]
     },
     {
