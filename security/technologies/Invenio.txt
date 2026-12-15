@@ -1,0 +1,17 @@
+/account/settings/altcha/challenge
+/account/settings/login
+/account/settings/security
+/account/settings/sessions/revoke
+/login
+/change-password
+/confirm-email
+/forgot-password
+/logout
+/me
+/records/
+/records/{pid_value}
+/register
+/reset-password
+/send-confirmation-email
+/sessions
+/sessions/{sid_s}
