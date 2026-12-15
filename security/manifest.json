@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797340048,
+  "at": 1797340719,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35074,6 +35074,14 @@
         "desktop_origins": 1,
         "mobile_origins": 0
       }
+    },
+    {
+      "tech": "7Shifts",
+      "file": "7Shifts.txt",
+      "count": 22,
+      "sources": [
+        "official_docs"
+      ]
     },
     {
       "tech": "AIMEOS",
