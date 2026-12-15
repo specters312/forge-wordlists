@@ -1,0 +1,16 @@
+/api/headless/content/authors
+/api/headless/content/authors/{id}
+/api/headless/content/authors/{slug}
+/api/headless/content/category
+/api/headless/content/category/{id}
+/api/headless/content/category/{slug}
+/api/headless/content/pages
+/api/headless/content/pages/{id}
+/api/headless/content/pages/{slug}
+/api/headless/content/posts
+/api/headless/content/posts/{id}
+/api/headless/content/posts/{slug}
+/api/headless/content/settings
+/api/headless/content/tags
+/api/headless/content/tags/{id}
+/api/headless/content/tags/{slug}
