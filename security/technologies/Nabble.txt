@@ -1,0 +1,11 @@
+/tools/Admin.jtp
+/tools/AdminNotice.jtp
+/tools/TestMacro.jtp
+/tools/
+/tools/OnlineUsers.jtp
+/tools/Profile.jtp
+/tools/Reindex.jtp
+/tools/SendMail.jtp
+/tools/ShellHelp.jtp
+/tools/run.luan
+/tools/shell.luan
