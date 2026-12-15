@@ -1,0 +1,17 @@
+/admin.php
+/admin/modules/backup.php
+/admin/modules/backup/backup.php
+/admin/modules/backup/backupdownload.php
+/admin/modules/backup/home.php
+/admin/modules/backup/import.php
+/install/index.php
+/install/install.php
+/install/install1.php
+/install/install2.php
+/install/install3.php
+/install/install4.php
+/install/setup_config.php
+/install/upgrade.php
+/backend.php
+/index.php
+/modules.php

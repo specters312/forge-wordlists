@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797326806,
+  "at": 1797327491,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33747,6 +33747,19 @@
         "month": "2026-11-01",
         "desktop_origins": 25,
         "mobile_origins": 17
+      }
+    },
+    {
+      "tech": "PHP-Nuke",
+      "file": "PHP-Nuke.txt",
+      "count": 17,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 20,
+        "mobile_origins": 22
       }
     },
     {
