@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797316092,
+  "at": 1797316637,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35273,6 +35273,14 @@
       "tech": "Highlight.io",
       "file": "Highlight.io.txt",
       "count": 13,
+      "sources": [
+        "official_source"
+      ]
+    },
+    {
+      "tech": "HumHub",
+      "file": "HumHub.txt",
+      "count": 50,
       "sources": [
         "official_source"
       ]
