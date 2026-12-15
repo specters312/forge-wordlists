@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797298053,
+  "at": 1797298569,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35110,6 +35110,14 @@
       "count": 224,
       "sources": [
         "official_spec"
+      ]
+    },
+    {
+      "tech": "HackerOne",
+      "file": "HackerOne.txt",
+      "count": 3,
+      "sources": [
+        "official_source"
       ]
     },
     {

@@ -1,0 +1,3 @@
+/graphql
+/schema.graphql
+/settings/api_token/edit
