@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797328461,
+  "at": 1797329026,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33682,6 +33682,19 @@
         "month": "2026-11-01",
         "desktop_origins": 24,
         "mobile_origins": 23
+      }
+    },
+    {
+      "tech": "HHVM",
+      "file": "HHVM.txt",
+      "count": 80,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 20,
+        "mobile_origins": 27
       }
     },
     {
