@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797347422,
+  "at": 1797348205,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35720,6 +35720,14 @@
       "count": 76,
       "sources": [
         "official_source"
+      ]
+    },
+    {
+      "tech": "Magnolia CMS",
+      "file": "Magnolia_CMS.txt",
+      "count": 36,
+      "sources": [
+        "official_docs"
       ]
     },
     {
