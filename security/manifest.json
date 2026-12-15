@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797293517,
+  "at": 1797294008,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34553,6 +34553,19 @@
         "month": "2026-11-01",
         "desktop_origins": 2,
         "mobile_origins": 2
+      }
+    },
+    {
+      "tech": "Harbor",
+      "file": "Harbor.txt",
+      "count": 128,
+      "sources": [
+        "official_spec"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 4,
+        "mobile_origins": 0
       }
     },
     {
