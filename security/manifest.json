@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797341902,
+  "at": 1797343034,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35289,6 +35289,14 @@
       "count": 227,
       "sources": [
         "official_spec"
+      ]
+    },
+    {
+      "tech": "Clever",
+      "file": "Clever.txt",
+      "count": 28,
+      "sources": [
+        "official_docs"
       ]
     },
     {
