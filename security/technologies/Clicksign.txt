@@ -1,0 +1,8 @@
+/api/v3/envelopes
+/api/v3/envelopes/{envelope_id}/signers
+/api/v3/envelopes/{envelope_id}/signers/{id}
+/api/v3/envelopes/{id}
+/api/v3/templates
+/api/v3/templates/{id}
+/api/v3/webhooks
+/api/v3/webhooks/{webhook_id}
