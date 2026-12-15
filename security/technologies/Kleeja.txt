@@ -1,0 +1,11 @@
+/admin/index.php
+/install/index.php
+/install/install.php
+/install/quick.php
+/install/update.php
+/do.php
+/download.php
+/go.php
+/index.php
+/serve.php
+/ucp.php
