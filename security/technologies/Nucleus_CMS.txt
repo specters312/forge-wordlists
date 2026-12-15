@@ -1,0 +1,8 @@
+/install/index.php
+/nucleus/xmlrpc/server.php
+/action.php
+/index.php
+/nucleus/bookmarklet.php
+/nucleus/index.php
+/nucleus/media.php
+/xml-rss2.php
