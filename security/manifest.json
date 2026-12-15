@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797336864,
+  "at": 1797337520,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35727,6 +35727,14 @@
       "count": 24,
       "sources": [
         "official_source"
+      ]
+    },
+    {
+      "tech": "Paperless Pipeline",
+      "file": "Paperless_Pipeline.txt",
+      "count": 48,
+      "sources": [
+        "official_spec"
       ]
     },
     {
