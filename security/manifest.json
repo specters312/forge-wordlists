@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797338635,
+  "at": 1797339624,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34800,6 +34800,19 @@
         "month": "2026-11-01",
         "desktop_origins": 3,
         "mobile_origins": 1
+      }
+    },
+    {
+      "tech": "XAMPP",
+      "file": "XAMPP.txt",
+      "count": 3,
+      "sources": [
+        "official_docs"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 2,
+        "mobile_origins": 2
       }
     },
     {

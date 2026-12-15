@@ -1,0 +1,3 @@
+/phpmyadmin
+/xampp/phpinfo.php
+/security/
