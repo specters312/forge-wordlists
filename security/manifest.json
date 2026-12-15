@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797315671,
+  "at": 1797316092,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35409,6 +35409,14 @@
       "tech": "Nabble",
       "file": "Nabble.txt",
       "count": 11,
+      "sources": [
+        "official_source"
+      ]
+    },
+    {
+      "tech": "NamelessMC",
+      "file": "NamelessMC.txt",
+      "count": 114,
       "sources": [
         "official_source"
       ]
