@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797330878,
+  "at": 1797332388,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35264,6 +35264,14 @@
       "tech": "Croogo",
       "file": "Croogo.txt",
       "count": 38,
+      "sources": [
+        "official_source"
+      ]
+    },
+    {
+      "tech": "DSpace",
+      "file": "DSpace.txt",
+      "count": 102,
       "sources": [
         "official_source"
       ]
