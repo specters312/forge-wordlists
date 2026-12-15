@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797348205,
+  "at": 1797348867,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34488,6 +34488,19 @@
         "month": "2026-11-01",
         "desktop_origins": 14,
         "mobile_origins": 4
+      }
+    },
+    {
+      "tech": "ContentBox",
+      "file": "ContentBox.txt",
+      "count": 45,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 8,
+        "mobile_origins": 8
       }
     },
     {
