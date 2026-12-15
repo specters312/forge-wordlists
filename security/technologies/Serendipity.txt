@@ -1,0 +1,8 @@
+/serendipity_admin.php
+/serendipity_admin_image_selector.php
+/serendipity_xmlrpc.php
+/comment.php
+/exit.php
+/index.php
+/rss.php
+/serendipity.css.php
