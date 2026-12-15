@@ -1,0 +1,3 @@
+/api/1.1/wf/form_completion
+/api/1.1/wf/form_retrieval
+/api/1.1/wf/retrieve_response/{id}
