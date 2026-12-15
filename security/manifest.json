@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797357288,
+  "at": 1797358340,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33279,6 +33279,19 @@
         "month": "2026-11-01",
         "desktop_origins": 37,
         "mobile_origins": 32
+      }
+    },
+    {
+      "tech": "GrandNode",
+      "file": "GrandNode.txt",
+      "count": 89,
+      "sources": [
+        "official_source"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 32,
+        "mobile_origins": 37
       }
     },
     {
