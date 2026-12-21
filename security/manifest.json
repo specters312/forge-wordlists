@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797875858,
+  "at": 1797876534,
   "lists": [
     {
       "tech": "Open Graph",
@@ -36621,6 +36621,14 @@
       "count": 53,
       "sources": [
         "official_docs"
+      ]
+    },
+    {
+      "tech": "Zenvia",
+      "file": "Zenvia.txt",
+      "count": 80,
+      "sources": [
+        "official_spec"
       ]
     },
     {
