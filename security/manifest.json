@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797885331,
+  "at": 1797886194,
   "lists": [
     {
       "tech": "Open Graph",
@@ -36685,6 +36685,14 @@
       "count": 80,
       "sources": [
         "official_spec"
+      ]
+    },
+    {
+      "tech": "Zipchat",
+      "file": "Zipchat.txt",
+      "count": 24,
+      "sources": [
+        "official_docs"
       ]
     },
     {
