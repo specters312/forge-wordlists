@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797858299,
+  "at": 1797859141,
   "lists": [
     {
       "tech": "Open Graph",
@@ -31862,9 +31862,10 @@
     {
       "tech": "e107",
       "file": "e107.txt",
-      "count": 3,
+      "count": 56,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",
