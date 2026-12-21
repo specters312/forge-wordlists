@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797889454,
+  "at": 1797890252,
   "lists": [
     {
       "tech": "Open Graph",
@@ -36237,6 +36237,14 @@
       "count": 183,
       "sources": [
         "official_source"
+      ]
+    },
+    {
+      "tech": "OpenAI",
+      "file": "OpenAI.txt",
+      "count": 266,
+      "sources": [
+        "official_spec"
       ]
     },
     {
