@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797890252,
+  "at": 1797891270,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35453,6 +35453,14 @@
       "count": 146,
       "sources": [
         "official_source"
+      ]
+    },
+    {
+      "tech": "Anthropic",
+      "file": "Anthropic.txt",
+      "count": 207,
+      "sources": [
+        "official_sdk"
       ]
     },
     {
