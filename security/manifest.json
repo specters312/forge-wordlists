@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797869350,
+  "at": 1797870391,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33736,6 +33736,19 @@
         "month": "2026-11-01",
         "desktop_origins": 18,
         "mobile_origins": 30
+      }
+    },
+    {
+      "tech": "Swell",
+      "file": "Swell.txt",
+      "count": 36,
+      "sources": [
+        "official_sdk"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 22,
+        "mobile_origins": 26
       }
     },
     {
