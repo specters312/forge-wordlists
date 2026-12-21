@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797861065,
+  "at": 1797861894,
   "lists": [
     {
       "tech": "Open Graph",
@@ -36340,6 +36340,14 @@
       "count": 34,
       "sources": [
         "official_sdk"
+      ]
+    },
+    {
+      "tech": "SeoToaster CMS",
+      "file": "SeoToaster_CMS.txt",
+      "count": 124,
+      "sources": [
+        "official_source"
       ]
     },
     {
