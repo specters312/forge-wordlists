@@ -1,0 +1,6 @@
+/graphql
+/oauth/authorize
+/oauth/revoke
+/oauth/token
+/mcp
+/mcp/readonly
