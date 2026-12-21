@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797877210,
+  "at": 1797877968,
   "lists": [
     {
       "tech": "Open Graph",
@@ -36613,6 +36613,14 @@
       "count": 104,
       "sources": [
         "official_source"
+      ]
+    },
+    {
+      "tech": "YouCan Pay",
+      "file": "YouCan_Pay.txt",
+      "count": 4,
+      "sources": [
+        "official_sdk"
       ]
     },
     {
