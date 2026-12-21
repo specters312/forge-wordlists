@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797891270,
+  "at": 1797892109,
   "lists": [
     {
       "tech": "Open Graph",
@@ -22886,9 +22886,10 @@
     {
       "tech": "Asana",
       "file": "Asana.txt",
-      "count": 19,
+      "count": 238,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_spec"
       ],
       "adoption": {
         "month": "2026-11-01",
