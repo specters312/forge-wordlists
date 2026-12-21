@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797893744,
+  "at": 1797894527,
   "lists": [
     {
       "tech": "Open Graph",
@@ -26917,9 +26917,10 @@
     {
       "tech": "Supabase",
       "file": "Supabase.txt",
-      "count": 12,
+      "count": 130,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_spec"
       ],
       "adoption": {
         "month": "2026-11-01",
