@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797852894,
+  "at": 1797853863,
   "lists": [
     {
       "tech": "Open Graph",
@@ -26639,9 +26639,10 @@
     {
       "tech": "Ibexa DXP",
       "file": "Ibexa_DXP.txt",
-      "count": 5,
+      "count": 87,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",
