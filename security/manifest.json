@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797855698,
+  "at": 1797856342,
   "lists": [
     {
       "tech": "Open Graph",
@@ -32512,9 +32512,10 @@
     {
       "tech": "GLPI",
       "file": "GLPI.txt",
-      "count": 7,
+      "count": 432,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",
