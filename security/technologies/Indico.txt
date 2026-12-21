@@ -434,6 +434,7 @@
 /event/{event_id}/manage/registration/{reg_form_id}/registrations/update-price
 /event/{event_id}/manage/registration/{reg_form_id}/registrations/upload-picture/{field_id}
 /event/{event_id}/manage/registration/{reg_form_id}/registrations/upload/{field_id}
+/event/{event_id}/manage/registration/{reg_form_id}/registrations/{export_type}.pdf
 /event/{event_id}/manage/registration/{reg_form_id}/registrations/{registration_id}/
 /event/{event_id}/manage/registration/{reg_form_id}/registrations/{registration_id}/approve
 /event/{event_id}/manage/registration/{reg_form_id}/registrations/{registration_id}/check-in
@@ -836,6 +837,7 @@
 /event/{event_id}/abstracts/reviewing/{track_id}/abstracts.csv
 /event/{event_id}/abstracts/reviewing/{track_id}/abstracts.xlsx
 /event/{event_id}/contribution/{legacy_contribution_id}.ics
+/event/{event_id}/contribution/{legacy_contribution_id}.pdf
 /event/{event_id}/contributions/{contrib_id}/contribution.ics
 /event/{event_id}/event.ics
 /event/{event_id}/picture/{legacy_image_id}.{image_ext}

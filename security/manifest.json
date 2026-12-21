@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797847527,
+  "at": 1797848932,
   "lists": [
     {
       "tech": "Open Graph",
@@ -28498,9 +28498,10 @@
     {
       "tech": "Chamilo",
       "file": "Chamilo.txt",
-      "count": 6,
+      "count": 803,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",
@@ -34845,7 +34846,7 @@
     {
       "tech": "Indico",
       "file": "Indico.txt",
-      "count": 849,
+      "count": 851,
       "sources": [
         "official_source"
       ],
