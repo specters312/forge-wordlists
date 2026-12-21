@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797842671,
+  "at": 1797843414,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34540,6 +34540,19 @@
         "month": "2026-11-01",
         "desktop_origins": 14,
         "mobile_origins": 4
+      }
+    },
+    {
+      "tech": "Sellix",
+      "file": "Sellix.txt",
+      "count": 41,
+      "sources": [
+        "official_spec"
+      ],
+      "adoption": {
+        "month": "2026-11-01",
+        "desktop_origins": 8,
+        "mobile_origins": 9
       }
     },
     {
