@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797852026,
+  "at": 1797852894,
   "lists": [
     {
       "tech": "Open Graph",
@@ -33590,9 +33590,10 @@
     {
       "tech": "XWiki",
       "file": "XWiki.txt",
-      "count": 22,
+      "count": 73,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",
