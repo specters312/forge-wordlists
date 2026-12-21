@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797848932,
+  "at": 1797849480,
   "lists": [
     {
       "tech": "Open Graph",
@@ -25633,9 +25633,10 @@
     {
       "tech": "Omeka",
       "file": "Omeka.txt",
-      "count": 3,
+      "count": 202,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",
