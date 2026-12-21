@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797850693,
+  "at": 1797851310,
   "lists": [
     {
       "tech": "Open Graph",
@@ -21881,9 +21881,10 @@
     {
       "tech": "Sulu",
       "file": "Sulu.txt",
-      "count": 12,
+      "count": 104,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",
