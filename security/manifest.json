@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797874316,
+  "at": 1797874924,
   "lists": [
     {
       "tech": "Open Graph",
@@ -36635,6 +36635,14 @@
       "tech": "Zulip",
       "file": "Zulip.txt",
       "count": 120,
+      "sources": [
+        "official_spec"
+      ]
+    },
+    {
+      "tech": "Zuora",
+      "file": "Zuora.txt",
+      "count": 627,
       "sources": [
         "official_spec"
       ]
