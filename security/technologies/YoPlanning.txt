@@ -1,0 +1,8 @@
+/api/octo/teams/{teamId}/providers/{providerId}/availability
+/api/octo/teams/{teamId}/providers/{providerId}/availability/calendar
+/api/octo/teams/{teamId}/providers/{providerId}/booking
+/api/octo/teams/{teamId}/providers/{providerId}/cancel
+/api/octo/teams/{teamId}/providers/{providerId}/confirm
+/api/octo/teams/{teamId}/providers/{providerId}/extend
+/api/octo/teams/{teamId}/providers/{providerId}/notifications/subscriptions
+/api/octo/teams/{teamId}/providers/{providerId}/products
