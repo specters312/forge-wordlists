@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797856342,
+  "at": 1797857033,
   "lists": [
     {
       "tech": "Open Graph",
@@ -36356,6 +36356,14 @@
       "count": 2,
       "sources": [
         "official_docs"
+      ]
+    },
+    {
+      "tech": "SuiteCRM",
+      "file": "SuiteCRM.txt",
+      "count": 126,
+      "sources": [
+        "official_source"
       ]
     },
     {
