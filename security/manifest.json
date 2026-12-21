@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797886194,
+  "at": 1797886981,
   "lists": [
     {
       "tech": "Open Graph",
@@ -36725,6 +36725,14 @@
       "count": 43,
       "sources": [
         "official_docs"
+      ]
+    },
+    {
+      "tech": "Zoom",
+      "file": "Zoom.txt",
+      "count": 132,
+      "sources": [
+        "official_spec"
       ]
     },
     {
