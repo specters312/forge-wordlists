@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797849480,
+  "at": 1797850145,
   "lists": [
     {
       "tech": "Open Graph",
@@ -26532,9 +26532,10 @@
     {
       "tech": "Bolt CMS",
       "file": "Bolt_CMS.txt",
-      "count": 3,
+      "count": 54,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",
