@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797895375,
+  "at": 1797896310,
   "lists": [
     {
       "tech": "Open Graph",
@@ -19673,9 +19673,10 @@
     {
       "tech": "Auth0",
       "file": "Auth0.txt",
-      "count": 34,
+      "count": 304,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_sdk"
       ],
       "adoption": {
         "month": "2026-11-01",
