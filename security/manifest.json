@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797846773,
+  "at": 1797847527,
   "lists": [
     {
       "tech": "Open Graph",
@@ -23247,9 +23247,10 @@
     {
       "tech": "Canvas LMS",
       "file": "Canvas_LMS.txt",
-      "count": 3,
+      "count": 981,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",
