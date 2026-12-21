@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797882790,
+  "at": 1797883579,
   "lists": [
     {
       "tech": "Open Graph",
@@ -36653,6 +36653,14 @@
       "count": 53,
       "sources": [
         "official_docs"
+      ]
+    },
+    {
+      "tech": "Zeeg",
+      "file": "Zeeg.txt",
+      "count": 67,
+      "sources": [
+        "official_spec"
       ]
     },
     {
