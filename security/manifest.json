@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797864525,
+  "at": 1797865377,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35364,6 +35364,14 @@
       "count": 5,
       "sources": [
         "official_source"
+      ]
+    },
+    {
+      "tech": "Afosto",
+      "file": "Afosto.txt",
+      "count": 83,
+      "sources": [
+        "official_spec"
       ]
     },
     {
