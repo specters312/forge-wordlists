@@ -1,3 +1,4 @@
+/api/v2/kms/cse/archival/datakey/decrypt
 /v2/devices/zpa/settings
 /v2/groups/{groupId}/admins
 /v2/groups/{groupId}/admins/{userId}
@@ -40,6 +41,13 @@
 /v2/groups/{groupId}/members/{memberId}
 /v2/h323/devices
 /v2/h323/devices/{deviceId}
+/v2/hub/file_duplicate_tasks/{taskId}
+/v2/hub/files
+/v2/hub/files/{fileId}/content
+/v2/hub/files/{fileId}/duplicate
+/v2/hub/files/{fileId}/move
+/v2/hub/shared_folders
+/v2/hub/shared_folders/{sharedFolderId}
 /v2/live_meetings/{meetingId}/chat/messages/{messageId}
 /v2/live_meetings/{meetingId}/events
 /v2/live_meetings/{meetingId}/rtms_app/status
@@ -77,6 +85,8 @@
 /v2/meetings/{meetingId}/token
 /v2/meetings/{meetingId}/transcript
 /v2/meetings/{meetingUUID}/recordings/status
+/v2/my_notes/notes
+/v2/my_notes/notes/{noteId}/content
 /v2/past_meetings/{meetingId}
 /v2/past_meetings/{meetingId}/instances
 /v2/past_meetings/{meetingId}/participants
