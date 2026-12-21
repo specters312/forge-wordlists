@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797873764,
+  "at": 1797874316,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34860,7 +34860,7 @@
     {
       "tech": "Zabbix",
       "file": "Zabbix.txt",
-      "count": 29,
+      "count": 34,
       "sources": [
         "official_source"
       ],

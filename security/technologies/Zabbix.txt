@@ -1,5 +1,10 @@
 /api_jsonrpc.php
 /api_scim.php
+/api_scim.php/Groups
+/api_scim.php/Groups/{id}
+/api_scim.php/ServiceProviderConfig
+/api_scim.php/Users
+/api_scim.php/Users/{id}
 /index_sso.php
 /setup.php
 /browserwarning.php
