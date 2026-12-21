@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797874924,
+  "at": 1797875858,
   "lists": [
     {
       "tech": "Open Graph",
@@ -36629,6 +36629,14 @@
       "count": 39,
       "sources": [
         "official_docs"
+      ]
+    },
+    {
+      "tech": "Zoho SalesIQ",
+      "file": "Zoho_SalesIQ.txt",
+      "count": 250,
+      "sources": [
+        "official_spec"
       ]
     },
     {
