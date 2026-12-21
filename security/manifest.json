@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797361902,
+  "at": 1797842671,
   "lists": [
     {
       "tech": "Open Graph",
@@ -36269,6 +36269,14 @@
       "count": 111,
       "sources": [
         "official_client"
+      ]
+    },
+    {
+      "tech": "Spiffy Stores",
+      "file": "Spiffy_Stores.txt",
+      "count": 104,
+      "sources": [
+        "official_docs"
       ]
     },
     {
