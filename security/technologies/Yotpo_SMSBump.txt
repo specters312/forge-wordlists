@@ -1,0 +1,10 @@
+/core/v3/stores/{store_id}/lists
+/core/v3/stores/{store_id}/lists/{list_id}/add-contacts
+/core/v3/stores/{store_id}/lists/{list_id}/remove-contacts
+/messaging/v3/stores/{store_id}/analytics/explore/dimensions
+/messaging/v3/stores/{store_id}/analytics/explore/measures
+/messaging/v3/stores/{store_id}/analytics/query/aggregations
+/messaging/v3/stores/{store_id}/analytics/source/automations
+/messaging/v3/stores/{store_id}/analytics/source/campaigns
+/messaging/v3/stores/{store_id}/analytics/source/flows
+/messaging/v3/stores/{store_id}/subscribers
