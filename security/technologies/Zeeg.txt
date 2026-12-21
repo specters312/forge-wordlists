@@ -1,4 +1,8 @@
+/.well-known/oauth-authorization-server
+/.well-known/oauth-protected-resource/mcp
+/oauth/register
 /v2/webhooks/{uuid}/test
+/mcp
 /v2/agent-calls/{callId}
 /v2/agents
 /v2/agents/{agentUuid}/calls
