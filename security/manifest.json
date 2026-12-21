@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797853863,
+  "at": 1797854689,
   "lists": [
     {
       "tech": "Open Graph",
@@ -22233,9 +22233,10 @@
     {
       "tech": "eZ Publish",
       "file": "eZ_Publish.txt",
-      "count": 10,
+      "count": 85,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",
