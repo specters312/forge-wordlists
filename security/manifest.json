@@ -15,7 +15,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797868271,
+  "at": 1797869350,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35549,6 +35549,14 @@
       "count": 59,
       "sources": [
         "official_sdk"
+      ]
+    },
+    {
+      "tech": "Ciklik",
+      "file": "Ciklik.txt",
+      "count": 24,
+      "sources": [
+        "official_spec"
       ]
     },
     {
