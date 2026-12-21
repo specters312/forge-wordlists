@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797881113,
+  "at": 1797881965,
   "lists": [
     {
       "tech": "Open Graph",
@@ -36675,6 +36675,14 @@
       "tech": "Zoho Commerce",
       "file": "Zoho_Commerce.txt",
       "count": 39,
+      "sources": [
+        "official_docs"
+      ]
+    },
+    {
+      "tech": "Zoho Recruit",
+      "file": "Zoho_Recruit.txt",
+      "count": 74,
       "sources": [
         "official_docs"
       ]
