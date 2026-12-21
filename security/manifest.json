@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797876534,
+  "at": 1797877210,
   "lists": [
     {
       "tech": "Open Graph",
@@ -36613,6 +36613,14 @@
       "count": 104,
       "sources": [
         "official_source"
+      ]
+    },
+    {
+      "tech": "Yuno",
+      "file": "Yuno.txt",
+      "count": 146,
+      "sources": [
+        "official_spec"
       ]
     },
     {
