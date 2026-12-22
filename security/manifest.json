@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797909221,
+  "at": 1797910603,
   "lists": [
     {
       "tech": "Open Graph",
@@ -20064,9 +20064,10 @@
     {
       "tech": "Commerce7",
       "file": "Commerce7.txt",
-      "count": 24,
+      "count": 87,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_docs"
       ],
       "adoption": {
         "month": "2026-11-01",
