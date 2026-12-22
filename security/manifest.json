@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797917431,
+  "at": 1797918415,
   "lists": [
     {
       "tech": "Open Graph",
@@ -25309,9 +25309,10 @@
     {
       "tech": "Intershop",
       "file": "Intershop.txt",
-      "count": 23,
+      "count": 131,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_client"
       ],
       "adoption": {
         "month": "2026-11-01",
