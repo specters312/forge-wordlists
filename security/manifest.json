@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797926408,
+  "at": 1797927273,
   "lists": [
     {
       "tech": "Open Graph",
@@ -27545,9 +27545,10 @@
     {
       "tech": "Better Stack",
       "file": "Better_Stack.txt",
-      "count": 20,
+      "count": 503,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_spec"
       ],
       "adoption": {
         "month": "2026-11-01",
