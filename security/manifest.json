@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797919719,
+  "at": 1797920990,
   "lists": [
     {
       "tech": "Open Graph",
@@ -23873,9 +23873,10 @@
     {
       "tech": "FullContact",
       "file": "FullContact.txt",
-      "count": 22,
+      "count": 42,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_client"
       ],
       "adoption": {
         "month": "2026-11-01",
