@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797935731,
+  "at": 1797937111,
   "lists": [
     {
       "tech": "Open Graph",
@@ -17452,9 +17452,10 @@
     {
       "tech": "Aniview Ad Server",
       "file": "Aniview_Ad_Server.txt",
-      "count": 20,
+      "count": 51,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_docs"
       ],
       "adoption": {
         "month": "2026-11-01",
