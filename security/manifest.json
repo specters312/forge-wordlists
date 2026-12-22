@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797929091,
+  "at": 1797930137,
   "lists": [
     {
       "tech": "Open Graph",
@@ -17777,9 +17777,10 @@
     {
       "tech": "Bubble",
       "file": "Bubble.txt",
-      "count": 20,
+      "count": 26,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_docs"
       ],
       "adoption": {
         "month": "2026-11-01",

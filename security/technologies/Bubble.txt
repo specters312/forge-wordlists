@@ -1,4 +1,10 @@
 /api/1.1/init/data
+/api/1.1/obj/{typename}
+/api/1.1/obj/{typename}/bulk
+/api/1.1/obj/{typename}/{id}
+/api/1.1/wf/{workflow}
+/version-test/api/1.1/obj/{typename}
+/version-test/api/1.1/wf/{workflow}
 /apiservice/doapicallfromserver
 /login
 /api/1.1/geolocation/google_proxy
