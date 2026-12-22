@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797907658,
+  "at": 1797909221,
   "lists": [
     {
       "tech": "Open Graph",
@@ -28823,9 +28823,10 @@
     {
       "tech": "ButterCMS",
       "file": "ButterCMS.txt",
-      "count": 24,
+      "count": 43,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_docs"
       ],
       "adoption": {
         "month": "2026-11-01",
