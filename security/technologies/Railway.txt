@@ -1,2 +1,14 @@
+/.well-known/api-catalog
+/.well-known/oauth-protected-resource
 /graphql/internal
 /graphql/v2
+/oauth/.well-known/openid-configuration
+/oauth/auth
+/oauth/device/auth
+/oauth/jwks
+/oauth/me
+/oauth/register
+/oauth/request
+/oauth/token
+/openapi.json
+/.well-known/mcp/server-card.json
