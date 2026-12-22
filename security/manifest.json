@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797915637,
+  "at": 1797916516,
   "lists": [
     {
       "tech": "Open Graph",
@@ -30300,9 +30300,10 @@
     {
       "tech": "CDN77",
       "file": "CDN77.txt",
-      "count": 23,
+      "count": 38,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_spec"
       ],
       "adoption": {
         "month": "2026-11-01",
