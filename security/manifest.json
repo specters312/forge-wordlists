@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797933083,
+  "at": 1797934728,
   "lists": [
     {
       "tech": "Open Graph",
@@ -19951,9 +19951,10 @@
     {
       "tech": "Simple Machines Forum",
       "file": "Simple_Machines_Forum.txt",
-      "count": 22,
+      "count": 26,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",

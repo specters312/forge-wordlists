@@ -1,9 +1,13 @@
 /cron.php
+/other/install.php
 /forum/cron.php
 /index.php
+/proxy.php
+/SSI.php
+/other/upgrade.php
+/subscriptions.php
 /forum/index.php
 /agd/talkbox/refresh.txt
-/proxy.php
 /manifest.json
 /smf/index.php
 /openx/www/delivery/ajs.php
