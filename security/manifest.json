@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797902282,
+  "at": 1797903213,
   "lists": [
     {
       "tech": "Open Graph",
@@ -36159,7 +36159,7 @@
     {
       "tech": "Microsoft Azure",
       "file": "Microsoft_Azure.txt",
-      "count": 16,
+      "count": 39,
       "sources": [
         "official_spec"
       ]
