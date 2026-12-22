@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797913783,
+  "at": 1797914926,
   "lists": [
     {
       "tech": "Open Graph",
@@ -17306,9 +17306,10 @@
     {
       "tech": "Beehiiv",
       "file": "Beehiiv.txt",
-      "count": 23,
+      "count": 151,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_spec"
       ],
       "adoption": {
         "month": "2026-11-01",
