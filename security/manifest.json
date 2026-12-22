@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797923483,
+  "at": 1797924611,
   "lists": [
     {
       "tech": "Open Graph",
@@ -13120,9 +13120,10 @@
     {
       "tech": "Haravan",
       "file": "Haravan.txt",
-      "count": 22,
+      "count": 80,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_docs"
       ],
       "adoption": {
         "month": "2026-11-01",
