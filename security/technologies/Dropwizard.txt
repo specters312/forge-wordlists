@@ -1,4 +1,8 @@
 /healthcheck
+/metrics
+/ping
+/pprof
 /tasks/gc
 /tasks/log-level
 /tasks/ssl-reload
+/threads

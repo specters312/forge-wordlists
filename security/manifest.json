@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797899710,
+  "at": 1797900845,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35775,7 +35775,7 @@
     {
       "tech": "Dropwizard",
       "file": "Dropwizard.txt",
-      "count": 4,
+      "count": 8,
       "sources": [
         "official_docs"
       ]
