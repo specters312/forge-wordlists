@@ -7,6 +7,11 @@
 /api/employees
 /api/employees/{id}
 /api/employees/{id}/send_invite
+/api/job_posting_fields
+/api/job_postings
+/api/job_postings/{id}
+/api/job_postings/{id}/applicant_fields
+/api/job_postings/{id}/applicants
 /api/levels
 /api/new_hires
 /api/new_hires/{id}

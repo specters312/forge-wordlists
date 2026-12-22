@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797931924,
+  "at": 1797933083,
   "lists": [
     {
       "tech": "Open Graph",
@@ -31080,7 +31080,7 @@
     {
       "tech": "Freshteam",
       "file": "Freshteam.txt",
-      "count": 21,
+      "count": 26,
       "sources": [
         "official_docs"
       ],
