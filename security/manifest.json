@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797903213,
+  "at": 1797904437,
   "lists": [
     {
       "tech": "Open Graph",
@@ -34462,9 +34462,9 @@
     {
       "tech": "Rollbar",
       "file": "Rollbar.txt",
-      "count": 14,
+      "count": 96,
       "sources": [
-        "community_client"
+        "official_docs"
       ],
       "adoption": {
         "month": "2026-11-01",
