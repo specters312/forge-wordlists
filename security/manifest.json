@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797925526,
+  "at": 1797926408,
   "lists": [
     {
       "tech": "Open Graph",
@@ -25810,9 +25810,10 @@
     {
       "tech": "Meilisearch",
       "file": "Meilisearch.txt",
-      "count": 21,
+      "count": 94,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_spec"
       ],
       "adoption": {
         "month": "2026-11-01",
