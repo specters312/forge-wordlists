@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797934728,
+  "at": 1797935731,
   "lists": [
     {
       "tech": "Open Graph",
@@ -22114,9 +22114,10 @@
     {
       "tech": "XOOPS",
       "file": "XOOPS.txt",
-      "count": 21,
+      "count": 44,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_source"
       ],
       "adoption": {
         "month": "2026-11-01",
