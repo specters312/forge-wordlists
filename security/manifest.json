@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797939167,
+  "at": 1797939988,
   "lists": [
     {
       "tech": "Open Graph",
@@ -21371,9 +21371,10 @@
     {
       "tech": "Tiqets",
       "file": "Tiqets.txt",
-      "count": 20,
+      "count": 30,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_spec"
       ],
       "adoption": {
         "month": "2026-11-01",

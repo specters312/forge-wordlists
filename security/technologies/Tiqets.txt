@@ -7,6 +7,16 @@
 /banners_200x164.asp
 /page-data/index/page-data.json
 /bq/k.php
+/v1/booking
+/v1/products
+/v1/products/{product_id}/reservation
+/v1/products/{product_id}/timeslots
+/v1/products/{product_id}/variants
+/v2/booking
+/v2/booking/{booking_id}
+/v2/products
+/v2/products/{product_id}/availability
+/v2/products/{product_id}/reservation
 /cdn-cgi/rum
 /en/
 /en
