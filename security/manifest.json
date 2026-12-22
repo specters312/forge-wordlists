@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797930137,
+  "at": 1797931924,
   "lists": [
     {
       "tech": "Open Graph",
@@ -36650,7 +36650,7 @@
     {
       "tech": "Weblogic Server",
       "file": "Weblogic_Server.txt",
-      "count": 22,
+      "count": 1757,
       "sources": [
         "official_docs"
       ]
