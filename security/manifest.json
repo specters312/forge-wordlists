@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797939988,
+  "at": 1797940598,
   "lists": [
     {
       "tech": "Open Graph",
@@ -36648,7 +36648,7 @@
     {
       "tech": "WebSphere",
       "file": "WebSphere.txt",
-      "count": 4,
+      "count": 34,
       "sources": [
         "official_docs"
       ]
