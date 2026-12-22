@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797924611,
+  "at": 1797925526,
   "lists": [
     {
       "tech": "Open Graph",
@@ -24280,9 +24280,10 @@
     {
       "tech": "Statsig",
       "file": "Statsig.txt",
-      "count": 22,
+      "count": 265,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_spec"
       ],
       "adoption": {
         "month": "2026-11-01",
