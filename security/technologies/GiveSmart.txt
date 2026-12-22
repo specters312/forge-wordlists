@@ -1,3 +1,13 @@
+/api/v2/fundraisers.json
+/api/v2/fundraisers/results.json
+/api/v2/fundraisers/{id}
+/api/v2/reports/people.json
+/api/v2/reports/people_available_fields
+/api/v2/reports/results.json
+/api/v2/reports/transactions.json
+/api/v2/subscriptions/subscribe.json
+/api/v2/teams
+/api/v2/teams/add_peer_fundraisers_to_teams
 /api/census/render-batch
 /_api/v1/access-tokens
 /wp-admin/admin-ajax.php

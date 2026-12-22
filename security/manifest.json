@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797912248,
+  "at": 1797913068,
   "lists": [
     {
       "tech": "Open Graph",
@@ -21612,9 +21612,10 @@
     {
       "tech": "GiveSmart",
       "file": "GiveSmart.txt",
-      "count": 24,
+      "count": 34,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_docs"
       ],
       "adoption": {
         "month": "2026-11-01",
