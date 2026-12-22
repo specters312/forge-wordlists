@@ -1,11 +1,15 @@
 /threaddump
 /beans
+/caches
+/caches/{name}
+/caches/{name}/{key}
 /env
 /health
 /health/liveness
 /health/readiness
 /info
 /loggers
+/loggers/{name}
 /metrics
 /refresh
 /routes

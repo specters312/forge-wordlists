@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797898812,
+  "at": 1797899710,
   "lists": [
     {
       "tech": "Open Graph",
@@ -36151,7 +36151,7 @@
     {
       "tech": "Micronaut",
       "file": "Micronaut.txt",
-      "count": 13,
+      "count": 17,
       "sources": [
         "official_docs"
       ]
