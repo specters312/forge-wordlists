@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797916516,
+  "at": 1797917431,
   "lists": [
     {
       "tech": "Open Graph",
@@ -24695,9 +24695,10 @@
     {
       "tech": "Beamer",
       "file": "Beamer.txt",
-      "count": 23,
+      "count": 53,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_docs"
       ],
       "adoption": {
         "month": "2026-11-01",
