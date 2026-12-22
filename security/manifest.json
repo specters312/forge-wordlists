@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797918415,
+  "at": 1797919719,
   "lists": [
     {
       "tech": "Open Graph",
@@ -35369,7 +35369,7 @@
     {
       "tech": "7Shifts",
       "file": "7Shifts.txt",
-      "count": 22,
+      "count": 100,
       "sources": [
         "official_docs"
       ]
