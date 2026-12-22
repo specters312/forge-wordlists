@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797897149,
+  "at": 1797897931,
   "lists": [
     {
       "tech": "Open Graph",
@@ -36079,7 +36079,7 @@
     {
       "tech": "Kubernetes",
       "file": "Kubernetes.txt",
-      "count": 68,
+      "count": 588,
       "sources": [
         "official_spec"
       ]
