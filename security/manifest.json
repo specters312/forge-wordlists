@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797927273,
+  "at": 1797928152,
   "lists": [
     {
       "tech": "Open Graph",
@@ -24228,9 +24228,10 @@
     {
       "tech": "Instatus",
       "file": "Instatus.txt",
-      "count": 20,
+      "count": 83,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_spec"
       ],
       "adoption": {
         "month": "2026-11-01",
