@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797910603,
+  "at": 1797911317,
   "lists": [
     {
       "tech": "Open Graph",
@@ -22903,9 +22903,10 @@
     {
       "tech": "Conekta",
       "file": "Conekta.txt",
-      "count": 24,
+      "count": 107,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_spec"
       ],
       "adoption": {
         "month": "2026-11-01",
