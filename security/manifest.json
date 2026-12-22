@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797938157,
+  "at": 1797939167,
   "lists": [
     {
       "tech": "Open Graph",
@@ -28884,9 +28884,10 @@
     {
       "tech": "Tebex",
       "file": "Tebex.txt",
-      "count": 20,
+      "count": 55,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_spec"
       ],
       "adoption": {
         "month": "2026-11-01",
