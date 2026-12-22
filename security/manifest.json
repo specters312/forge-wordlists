@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797920990,
+  "at": 1797923483,
   "lists": [
     {
       "tech": "Open Graph",
@@ -21836,9 +21836,10 @@
     {
       "tech": "Bloomreach",
       "file": "Bloomreach.txt",
-      "count": 22,
+      "count": 92,
       "sources": [
-        "httparchive"
+        "httparchive",
+        "official_docs"
       ],
       "adoption": {
         "month": "2026-11-01",
