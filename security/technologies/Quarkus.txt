@@ -1,4 +1,6 @@
 /q/openapi
+/q/swagger-ui
+/q/dev-mcp
 /q/health
 /q/health-ui/
 /q/health/group

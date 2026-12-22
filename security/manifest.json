@@ -16,7 +16,7 @@
     "sdk_package"
   ],
   "date": "2026-11-01",
-  "at": 1797897931,
+  "at": 1797898812,
   "lists": [
     {
       "tech": "Open Graph",
@@ -36375,7 +36375,7 @@
     {
       "tech": "Quarkus",
       "file": "Quarkus.txt",
-      "count": 13,
+      "count": 15,
       "sources": [
         "official_docs"
       ]
